@@ -1,0 +1,52 @@
+name: Bug report
+description: dibs crashed, printed an error, or did something it shouldn't.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For a wrong Free / Claimed / Stale verdict, use the **Wrong verdict** template instead.
+        Never paste tokens or API keys.
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened
+      description: Include the full error output if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. dibs scan owner/repo --only free
+        2. ...
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: dibs version
+      description: Output of `dibs --version`.
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version and OS
+      placeholder: Python 3.12, Ubuntu 24.04
+    validations:
+      required: true
+  - type: dropdown
+    id: classifier
+    attributes:
+      label: Classifier
+      options: ["patterns (default, no API key)", "llm (OpenAI)", "llm (Anthropic)", "Not sure"]
