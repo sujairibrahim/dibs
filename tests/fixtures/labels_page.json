@@ -1,0 +1,44 @@
+{
+ "data": {
+  "repository": {
+   "labels": {
+    "pageInfo": {
+     "hasNextPage": false,
+     "endCursor": null
+    },
+    "nodes": [
+     {
+      "name": "bug"
+     },
+     {
+      "name": "good first issue"
+     },
+     {
+      "name": "\ud83c\udf31 Good first issue"
+     },
+     {
+      "name": "good-first-issue"
+     },
+     {
+      "name": "Easy"
+     },
+     {
+      "name": "Easy to Fix"
+     },
+     {
+      "name": "good first PR to review"
+     },
+     {
+      "name": "Difficulty: Medium"
+     },
+     {
+      "name": "help wanted"
+     },
+     {
+      "name": "Good First Documentation Issue"
+     }
+    ]
+   }
+  }
+ }
+}

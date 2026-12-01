@@ -1,0 +1,518 @@
+{
+ "data": {
+  "rateLimit": {
+   "cost": 1,
+   "remaining": 4983,
+   "resetAt": "2026-12-01T09:45:10Z"
+  },
+  "repository": {
+   "issues": {
+    "totalCount": 10,
+    "pageInfo": {
+     "hasNextPage": false,
+     "endCursor": null
+    },
+    "nodes": [
+     {
+      "number": 22803,
+      "title": "[Bug]: Large file size when using fill_between()",
+      "url": "https://github.com/matplotlib/matplotlib/issues/22803",
+      "createdAt": "2022-04-08T15:05:54Z",
+      "labels": {
+       "nodes": [
+        {
+         "name": "Difficulty: Medium"
+        },
+        {
+         "name": "\ud83c\udf31 Good first issue"
+        }
+       ]
+      },
+      "assignees": {
+       "nodes": []
+      },
+      "closedByPullRequestsReferences": {
+       "nodes": [
+        {
+         "number": 30875,
+         "url": "https://github.com/matplotlib/matplotlib/pull/30875",
+         "state": "CLOSED",
+         "isDraft": false,
+         "createdAt": "2025-12-17T17:27:27Z",
+         "updatedAt": "2025-12-17T18:23:55Z",
+         "author": {
+          "login": "DavidAGInnovation"
+         },
+         "repository": {
+          "nameWithOwner": "matplotlib/matplotlib"
+         }
+        },
+        {
+         "number": 31361,
+         "url": "https://github.com/matplotlib/matplotlib/pull/31361",
+         "state": "OPEN",
+         "isDraft": false,
+         "createdAt": "2026-03-24T05:17:31Z",
+         "updatedAt": "2026-03-29T07:51:35Z",
+         "author": {
+          "login": "saitejaponnam12"
+         },
+         "repository": {
+          "nameWithOwner": "matplotlib/matplotlib"
+         }
+        },
+        {
+         "number": 31795,
+         "url": "https://github.com/matplotlib/matplotlib/pull/31795",
+         "state": "CLOSED",
+         "isDraft": true,
+         "createdAt": "2026-05-31T12:23:48Z",
+         "updatedAt": "2026-05-31T12:40:28Z",
+         "author": {
+          "login": "evanscastonguay"
+         },
+         "repository": {
+          "nameWithOwner": "matplotlib/matplotlib"
+         }
+        },
+        {
+         "number": 31796,
+         "url": "https://github.com/matplotlib/matplotlib/pull/31796",
+         "state": "CLOSED",
+         "isDraft": true,
+         "createdAt": "2026-05-31T13:26:30Z",
+         "updatedAt": "2026-06-01T17:28:57Z",
+         "author": {
+          "login": "evanscastonguay"
+         },
+         "repository": {
+          "nameWithOwner": "matplotlib/matplotlib"
+         }
+        }
+       ]
+      },
+      "timelineItems": {
+       "nodes": [
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2025-01-14T18:01:52Z",
+         "source": {
+          "__typename": "Issue"
+         }
+        },
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2025-01-16T13:14:01Z",
+         "source": {
+          "__typename": "PullRequest",
+          "number": 122,
+          "url": "https://github.com/RatInABox-Lab/RatInABox/pull/122",
+          "state": "MERGED",
+          "isDraft": false,
+          "createdAt": "2025-01-16T13:14:00Z",
+          "updatedAt": "2025-02-05T03:32:35Z",
+          "author": {
+           "login": "colleenjg"
+          },
+          "repository": {
+           "nameWithOwner": "RatInABox-Lab/RatInABox"
+          }
+         }
+        },
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2025-12-17T17:27:28Z",
+         "source": {
+          "__typename": "PullRequest",
+          "number": 30875,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30875",
+          "state": "CLOSED",
+          "isDraft": false,
+          "createdAt": "2025-12-17T17:27:27Z",
+          "updatedAt": "2025-12-17T18:23:55Z",
+          "author": {
+           "login": "DavidAGInnovation"
+          },
+          "repository": {
+           "nameWithOwner": "matplotlib/matplotlib"
+          }
+         }
+        },
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2026-01-23T16:21:50Z",
+         "source": {
+          "__typename": "PullRequest",
+          "number": 31022,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31022",
+          "state": "CLOSED",
+          "isDraft": false,
+          "createdAt": "2026-01-23T16:21:49Z",
+          "updatedAt": "2026-01-24T03:01:45Z",
+          "author": {
+           "login": "definus6-dev"
+          },
+          "repository": {
+           "nameWithOwner": "matplotlib/matplotlib"
+          }
+         }
+        },
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2026-03-23T18:34:13Z",
+         "source": {
+          "__typename": "PullRequest",
+          "number": 31354,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31354",
+          "state": "CLOSED",
+          "isDraft": false,
+          "createdAt": "2026-03-23T18:34:11Z",
+          "updatedAt": "2026-03-23T18:53:49Z",
+          "author": null,
+          "repository": {
+           "nameWithOwner": "matplotlib/matplotlib"
+          }
+         }
+        },
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2026-03-24T01:29:06Z",
+         "source": {
+          "__typename": "PullRequest",
+          "number": 31359,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31359",
+          "state": "CLOSED",
+          "isDraft": false,
+          "createdAt": "2026-03-24T01:19:38Z",
+          "updatedAt": "2026-08-14T00:39:43Z",
+          "author": null,
+          "repository": {
+           "nameWithOwner": "matplotlib/matplotlib"
+          }
+         }
+        },
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2026-03-25T16:54:08Z",
+         "source": {
+          "__typename": "PullRequest",
+          "number": 31361,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31361",
+          "state": "OPEN",
+          "isDraft": false,
+          "createdAt": "2026-03-24T05:17:31Z",
+          "updatedAt": "2026-03-29T07:51:35Z",
+          "author": {
+           "login": "saitejaponnam12"
+          },
+          "repository": {
+           "nameWithOwner": "matplotlib/matplotlib"
+          }
+         }
+        },
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2026-05-31T12:23:49Z",
+         "source": {
+          "__typename": "PullRequest",
+          "number": 31795,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31795",
+          "state": "CLOSED",
+          "isDraft": true,
+          "createdAt": "2026-05-31T12:23:48Z",
+          "updatedAt": "2026-05-31T12:40:28Z",
+          "author": {
+           "login": "evanscastonguay"
+          },
+          "repository": {
+           "nameWithOwner": "matplotlib/matplotlib"
+          }
+         }
+        },
+        {
+         "__typename": "CrossReferencedEvent",
+         "createdAt": "2026-05-31T13:26:31Z",
+         "source": {
+          "__typename": "PullRequest",
+          "number": 31796,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31796",
+          "state": "CLOSED",
+          "isDraft": true,
+          "createdAt": "2026-05-31T13:26:30Z",
+          "updatedAt": "2026-06-01T17:28:57Z",
+          "author": {
+           "login": "evanscastonguay"
+          },
+          "repository": {
+           "nameWithOwner": "matplotlib/matplotlib"
+          }
+         }
+        }
+       ]
+      },
+      "comments": {
+       "totalCount": 42,
+       "nodes": [
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tacaswell"
+         },
+         "createdAt": "2022-04-28T23:36:30Z",
+         "body": "@wannieman98 The first step is to sort out if we need to do any implementation or just document how to opt-into the optimizations.   If we already have the functionality, then it is just documentation.  If not, then it needs to be both implemented and documented.",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1112748556"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tgrohens"
+         },
+         "createdAt": "2022-04-29T16:42:57Z",
+         "body": "Hi,\r\n\r\nI've tried to investigate why the `Line2D` path gets simplified but not the `Patch` one, and I believe there's two different knobs that need to be turned in order to get the Patch path simplified.\r\n\r\nFirst, the `_should_simplify` attribute of the `Path` object representing the patch is set to `False` during its construction, because the path ends with a `Path.CLOSEPOLY` command, which is greater than `Path.LINETO`:\r\nhttps://github.com/matplotlib/matplotlib/blob/e26efa5d9ee0ed99e0e7180df04d6091581ef4c5/lib/matplotlib/path.py#L193-L198\r\nI'm not too familiar with the matplotlib internals, but I believe that tweaking this snippet to allow paths that end with a `CLOSEPOLY` command should make sense, as it could essentially be replaced by a `LINETO` back to the first vertex.\r\n\r\nSecond, when a backend is drawing the path, it decides whether it should really simplify it, by looking at the `_should_simplify` attribute of the path but also by deciding whether to clip it (?), using its `rgbFace` attribute.\r\nFor the SVG backend:\r\nhttps://github.com/matplotlib/matplotlib/blob/e26efa5d9ee0ed99e0e7180df04d6091581ef4c5/lib/matplotlib/backends/backend_svg.py#L677-L678\r\nAnd the PDF backend:\r\nhttps://github.com/matplotlib/matplotlib/blob/e26efa5d9ee0ed99e0e7180df04d6091581ef4c5/lib/matplotlib/backends/backend_pdf.py#L1846-L1852\r\nhttps://github.com/matplotlib/matplotlib/blob/e26efa5d9ee0ed99e0e7180df04d6091581ef4c5/lib/matplotlib/backends/backend_pdf.py#L1983-L1986\r\n\r\nI'm not too sure why a path should not be simplified if it has an `rgbFace`?\r\n\r\nIn any case, by both making `_should_simplify` `True` for paths that have `CLOSEPOLY` codes and removing the `rgbFace` dependency in deciding whether to actually simplify paths the backends, I've been able to obtain the desired behavior and have a file size for the file generated with `fill_between()` similar to the one obtained with `plot()`, but at the cost of breaking some tests in the `test_axes.py` test suite.\r\n\r\nLet me know if I should try to turn this into a proper patch!",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1113515592"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tacaswell"
+         },
+         "createdAt": "2022-04-29T20:44:07Z",
+         "body": "> I'm not too familiar with the matplotlib internals, but I believe that tweaking this snippet to allow paths that end with a CLOSEPOLY command should make sense, as it could essentially be replaced by a LINETO back to the first vertex.\r\n\r\nNot entirely because at the next layer down a `LINETO` back to the origin strokes it as a line (which end caps) that just happen to be at the same point.  This means if you look closely you can which junction in in the path is the first one.  Where as if you use `CLOSEPOLY` it will be rendered as a contentious line like any other junction in the path.  I suspect if we were to relax this condition here, we would need to also adjust the simplification logic (which is in c++) to make sure it does not mess up the last point.\r\n\r\nIt looks like we actually already did the c++ side work: https://github.com/matplotlib/matplotlib/pull/21387 and just missed enabling it everywhere?\r\n\r\n> I'm not too sure why a path should not be simplified if it has an rgbFace?\r\n\r\nAt least with clipping, being filled makes everything harder (because you have to care about the area \"inside\" the path, not just the points in the path).  It is possible that there is a matching issues with simplification or we may have just been being cautious.  This will probably require some investigation, but conceptually seems less problematic than clipping....\r\n\r\nIf you look through git-blame on those lines is there anything suggestive?\r\n\r\n-----\r\n\r\nThe next step is to make sure the test suite passes and open a PR with your changes!",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1113711771"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tgrohens"
+         },
+         "createdAt": "2022-05-02T16:00:22Z",
+         "body": "Following your suggestion, I've tried to split the work by first enabling paths that finish with a `CLOSEPOLY` to be simplified, which could make sense as a first-step PR.\r\n\r\nWhen doing only this, the `imshow_clip`, `contour_colorbar` and `arc_ellipse` tests break.\r\nFor the first two tests, this the result of a Path being simplified that was not simplified before, and so I believe that the expected image could be updated in order to make the test pass (I'm attaching the result images of `contour_colorbar` as an example).\r\n\r\nOriginal image:\r\n![contour_colorbar-expected_pdf](https://user-images.githubusercontent.com/302936/166264975-9133998e-f9b5-49fb-94ce-2a4bf76e4c5d.png)\r\nWith simplification:\r\n![contour_colorbar_pdf](https://user-images.githubusercontent.com/302936/166264972-2dd273cd-1f32-4d40-b860-afc002704fe6.png)\r\nDiff:\r\n![contour_colorbar_pdf-failed-diff](https://user-images.githubusercontent.com/302936/166264970-033daf55-2df4-485b-8444-b8142a33fde0.png)\r\n\r\nHowever, for the `arc_ellipse` test, I get this result, when running the test from the test suite:\r\nOriginal:\r\n![arc_ellipse_pdf](https://user-images.githubusercontent.com/302936/166265433-2fb893b8-f4d8-441c-b116-08b2c3b11f15.png)\r\nExpected:\r\n![arc_ellipse-expected_pdf](https://user-images.githubusercontent.com/302936/166265435-3acb3c0a-056e-4078-9932-9844e8badef8.png)\r\nDiff (more obvious this time):\r\n![arc_ellipse_pdf-failed-diff](https://user-images.githubusercontent.com/302936/166265432-a80acc77-08d6-4a99-bba2-52c9ff7578b0.png)\r\n\r\nBut when running the corresponding function directly from a script, I get a resulting image where the ellipse is correctly positioned and not cropped, so I'm not sure what is causing the problem in this case?\r\n\r\nFinally, when also changing the backends as in my previous message, I get the following image for the `contour_colorbar` test, which indeed looks related to the problem mentioned in https://github.com/matplotlib/matplotlib/pull/21387.\r\n![contour_colorbar_pdf](https://user-images.githubusercontent.com/302936/166266104-481dfe88-c63e-498d-9794-ed33c2c69183.png)\r\n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1115066393"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tacaswell"
+         },
+         "createdAt": "2022-05-03T02:50:00Z",
+         "body": "> But when running the corresponding function directly from a script, I get a resulting image where the ellipse is correctly positioned and not cropped, so I'm not sure what is causing the problem in this case?\r\n\r\nAre you running with the right style?  We set a bunch of rcparams to \"old\" values so we do not need to change the images!  That looks like auto-scaling going funny....",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1115561167"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tgrohens"
+         },
+         "createdAt": "2022-05-04T10:48:39Z",
+         "body": "I've sorted out the problem for the `arc_ellipse` test: without simplification, the topmost point on the ellipse path was at y=0.65+\u03b5, leading to a tick at 0.7 at the top of the figure (ticks here have a step size of 0.05).\r\nWith simplification, this point is removed and the new topmost point is at y=0.65-\u03b5, leading to a top tick at 0.65 that doesn't allow for the whole width of the line to be drawn.\r\nI have fixed it by changing the ellipse coordinates so that they aren't as close to the border and it works fine; for those examples, path simplification does reduce the size of the generated PDF and SVG files.\r\n\r\nDo you think it's worth doing a first PR with this bit of work before sorting out how to work with the `rgbFace` in the backends?",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1117171407"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "jklymak"
+         },
+         "createdAt": "2022-05-04T13:49:07Z",
+         "body": "Do we have enough dev feedback on whether we want path simplification here?   I tend to think path simplification is a bad idea, leading to aliasing and weird effects.  If the user cannot handle all the data in the plot then they should either simplify or rasterize.  ",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1117337425"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tacaswell"
+         },
+         "createdAt": "2022-05-04T14:17:55Z",
+         "body": "We do simplification by default on Line2D, independent if that is a good idea or not, if we do it in one place it makes sense we should do it in the other.\r\n\r\nThe path simplification we are talking about here is done at a very low level in the backends to drop points that \"have no effect\" (with a knob for what \"no effect\" means).  We only know how to evaluate this at the last possible moment (the \"right\" simplification for a given data set depends on the number actual output pixel density which we are working on hiding the even from the user!) and I do not think we should (or really can) push that back up to the user.  At the bottom this is fundamentally a performance feature (it can massively speed up Agg rendering / reduce file size) and should be an available option everywhere we can technically implement it.\r\n\r\n\r\n-----\r\n> With simplification, this point is removed and the new topmost point is at y=0.65-\u03b5, leading to a top tick at 0.65 that doesn't allow for the whole width of the line to be drawn.\r\n\r\nThis is worrying that the tick selection is that sensitive.  It may be the case that we are applying this simplification too high in the stack (the renderer should see the simplified path, the auto limit code should not).\r\n\r\n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1117370343"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "jklymak"
+         },
+         "createdAt": "2022-05-04T17:01:11Z",
+         "body": "OK< I guess that is right for zoom-ability.  I remove my objection!",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1117590155"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tgrohens"
+         },
+         "createdAt": "2022-05-05T16:46:04Z",
+         "body": "> This is worrying that the tick selection is that sensitive.\r\n\r\nIn this particular case, I think that the settings used in this specific test do not help: `axes.autolimit_mode` is set to `round_numbers` but the `axes.xmargin` and `axes.ymargin` are 0, so the ticks are very sensitive; with `axes.autolimit_mode` set to `\r\ndata`, I believe the issue vanishes.\r\n\r\n> It may be the case that we are applying this simplification too high in the stack (the renderer should see the simplified path, the auto limit code should not).\r\n\r\nThe path is being simplified through a call to `Path.cleaned()`, via the original `ax.fill()` call:\r\n```\r\n  File \"/Users/tgrohens/Work/Code/mpl-test/test.py\", line 110, in <module>\r\n    test_arc_ellipse()\r\n  File \"/Users/tgrohens/Work/Code/mpl-test/test.py\", line 88, in test_arc_ellipse\r\n    ax.fill(x, y, alpha=0.2, facecolor='yellow', edgecolor='yellow',\r\n  File \"/Users/tgrohens/Work/Code/matplotlib/lib/matplotlib/axes/_axes.py\", line 5057, in fill\r\n    self.add_patch(poly)\r\n  File \"/Users/tgrohens/Work/Code/matplotlib/lib/matplotlib/axes/_base.py\", line 2376, in add_patch\r\n    self._update_patch_limits(p)\r\n  File \"/Users/tgrohens/Work/Code/matplotlib/lib/matplotlib/axes/_base.py\", line 2398, in _update_patch_limits\r\n    for curve, code in p.iter_bezier():\r\n  File \"/Users/tgrohens/Work/Code/matplotlib/lib/matplotlib/path.py\", line 456, in iter_bezier\r\n    for verts, code in self.iter_segments(**kwargs):\r\n  File \"/Users/tgrohens/Work/Code/matplotlib/lib/matplotlib/path.py\", line 410, in iter_segments\r\n    cleaned = self.cleaned(transform=transform,\r\n                           remove_nans=remove_nans, clip=clip,\r\n                           snap=snap, stroke_width=stroke_width,\r\n                           simplify=simplify, curves=curves,\r\n                           sketch=sketch)\r\n```\r\n\r\nIn this case, a workaround could be to set the `simplify` parameter to `False` here, to prevent the path from being simplified too high in the stack, if that makes sense.\r\nMoreover, the resulting simplified path created by this specific call is very small (the original path has 361 vertices, and the simplified path only 5), so I'm wondering if the C++ simplification code is called with too aggressive parameters at that stage?",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1118811168"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tacaswell"
+         },
+         "createdAt": "2022-05-06T02:19:10Z",
+         "body": "> In this case, a workaround could be to set the simplify parameter to False here, to prevent the path from being simplified too high in the stack, if that makes sense.\r\n\r\nKnee-jerk that makes sense to me, but that may not survive contact with code...\r\n\r\n\r\n> so I'm wondering if the C++ simplification code is called with too aggressive parameters at that stage?\r\n\r\nThis may come back to what DPI it things is using.  If it is doing this at 72 then it very likely is being too aggressively simplified.\r\n\r\n-----\r\n\r\n@tgrohens Thank you for your work so far on this :)",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1119202250"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tgrohens"
+         },
+         "createdAt": "2022-05-06T16:20:36Z",
+         "body": "> This may come back to what DPI it things is using. If it is doing this at 72 then it very likely is being too aggressively simplified.\r\n\r\nOK, I think I've understood the issue here.\r\nThe path simplification logic in `PathSimplifier` works with points expressed in display coordinates (ie in pixels).\r\n\r\nWhen computing the bounding box for a patch (in `_update_patch_limits()`), the `Path.cleaned()` method is being called, and simplifies the path of the patch.\r\nHowever, at this stage, the path is expressed in data coordinates (the `transform` parameter is `None`), which have much smaller absolute values: hence, most of the points are flushed out.\r\n\r\nHowever, when calling `draw_path()` inside one of the backends, `cleaned()` is called again but this time the transform is not `None`, and the points are correctly expressed in display coordinates, resulting in the expected level of simplification.\r\n\r\nInterestingly, when calling `ax.plot()` on a `Line2D` containing the same points, `cleaned()` is not being called in the computation of the bounding box (in `_update_line_limits()`), and so there is no clipping due to aggressive path simplification.\r\n\r\nI think the best course of action is therefore to switch off path simplification in `_update_patch_limits()` by passing `simplify=False` here:\r\nhttps://github.com/matplotlib/matplotlib/blob/357276b7fe89d53dd1708ac1495d6fee1bb8173e/lib/matplotlib/axes/_base.py#L2398",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1119785903"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tacaswell"
+         },
+         "createdAt": "2022-05-06T23:00:05Z",
+         "body": "> I think the best course of action is therefore to switch off path simplification in _update_patch_limits() by passing simplify=False here:\r\n\r\n\ud83d\udc4d\ud83c\udffb ",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1120065085"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tgrohens"
+         },
+         "createdAt": "2022-05-09T15:32:01Z",
+         "body": "> I think the best course of action is therefore to switch off path simplification in `_update_patch_limits()` by passing `simplify=False` here:\r\n\r\nSo, this bit sorted out the problem with tick selection.\r\nHowever, in order to be actually able to simplify Patch paths, the issue remains that they are not currently simplified because they have a non-`None` `rgbFace` (as I mentioned in the second part of that message https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1113515592).\r\n\r\nI've tried removing the `rgbFace` from deciding whether the path should be simplified, but this results in some really failing tests, such as this one (the W at the bottom right-hand corner is misdrawn):\r\n![patheffect3_pdf](https://user-images.githubusercontent.com/302936/167444087-e741b843-a43d-4fb2-a49b-1f5652782bdd.png)\r\nExpected:\r\n![patheffect3-expected_pdf](https://user-images.githubusercontent.com/302936/167444090-f1432a22-0dab-451b-a0b8-3c7dd428d775.png)\r\n\r\n\r\n\r\nI'm not sure that not considering the `rgbFace` is something that would make sense anyway, as it is code that has been in every backend for quite some time.\r\nThis makes me wonder whether it's really possible to simplify those paths in the end?\r\n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1121255696"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "SHRISHTISHUKLA-0"
+         },
+         "createdAt": "2025-01-30T17:42:21Z",
+         "body": "hello does this issue is open to contribute???",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-2625164898"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "niteshver"
+         },
+         "createdAt": "2025-10-06T09:51:39Z",
+         "body": "Hlo, Is this issue is open??",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3370795267"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tacaswell"
+         },
+         "createdAt": "2025-10-07T05:30:18Z",
+         "body": "Yes, feel free to work on this issue.",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3375266048"
+        },
+        {
+         "author": null,
+         "createdAt": "2025-11-19T08:38:05Z",
+         "body": "Hi, following this input\n\n\n> and I do not think we should (or really can) push that back up to the user. At the bottom this is fundamentally a performance feature (it can massively speed up Agg rendering / reduce file size)\n\n\nis it ok to (n)either:\n\n1- change path.simplify_threshold in rcsetup.py -> any script that doesn't modify rcParams it's simplified by default (plt.plot, fill_between + patches on backend would use it directly) and the user is still able to override it at runtime if they will?\n\n\n2- leave rcParams as it is and just patch the backend, in that case simplify would be user unconditional and done internally?",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3551440241"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "tacaswell"
+         },
+         "createdAt": "2025-11-19T15:07:44Z",
+         "body": "@cinocefalia Please see https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-1094132389 for the broad path of work here.  I would add the additional first step of summarizing all of @tgrohens 's comments into a single post. \n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3553232442"
+        },
+        {
+         "author": null,
+         "createdAt": "2025-11-23T16:35:34Z",
+         "body": "Quick summary of tgrohen's comments, contextualized, for newcomers to this issue. Tell me if images are welcome, if it's too verbose etc\n\n**April 8, 2022 - Issue Opening**\n\ntgrohens discovers that fill_between() generates huge SVGs compared to plot().\n\nIt\u2019s noticed that:\n\nI. Two curves -> small file.\nII. fill_between() -> giant file.\n\nInitial diagnosis:\n\na. fill_between() writes a complete polygon with all points, while plot() uses simplification.\nb. file grows linearly with the number of points.\n\nVisually there is no extra complexity.\n\n**April 9, 2022 - Additional tests**\n\ntgrohens identifies that fill_between():\n\na. duplicates the path (outbound + return), \nb. generates 2xN vertices,\nc. writes redundant coordinates.\n\nIt's also confirmed that the SVG backend does not simplify these polygons.\n\n**April 10, 2022 - Matplotlib source investigation**\n\nFindings:\n\na. fill_between() generates a PolyCollection without simplification\nb. plot() benefits from PathSimplify by default.\nc. plot() -> undergoes simplification.\nd. fill_between() -> does not.\n\n**April 11, 2022 - Suggested Path**\n\nSuggestion:\n\napply path simplification to the polygon of fill_between().\n\nThe backend could generate large polygons, and perhaps a change in the API/PR is needed.\n\nThe question should be resolved in:\n\na. documentation\nb. backend\nc. PolyCollection\n\n**April 29, 2022 - New Tests**\n\nCompares plot(), fill_between(), PolyCollection manual.\n\nFindings:\n\na. only fill_between() causes explosion in SVG.\nb. Visually identical graphs -> drastically different files.\nc. fill_between() always generates a closed polygon with 2N vertices.\n\n**May 2, 2022 - Attempt with CLOSEPOLY (linked to PR #21387)**\n\nImplements the devs' suggestion:\n\nto allow simplification for paths that end in CLOSEPOLY.\n\n(this activates the mechanism partially introduced in **PR #21387**)\n\nSeveral tests break:\n\nimshow_clip\ncontour_colorbar\n arc_ellipse\n\nFor the first 2 of them, it explains that there is now simplification and the expected images need to be updated.\n\nCritical case:\n\narc_ellipse gets cut off in the test suite, but perfect when rotated manually.\n\nWhen messing with the back-end, user gets additional failures related to PR #21387.\n\n==Important to notice that==:\n\nThe knobs (the parameters/\u201cadjustment buttons\u201d) of the simplification\u2014especially:\n\n1. path.simplify\n2. path.simplify_threshold\n3. DPI used by the simplifier\n4. time of the Path.cleaned(transform=...) call\n\nare the direct cause of the differences between which tests failed and why.\n\nThe knob issue:\n\n1. **imshow_clip** - fails due to \"normal\" simplification activation\n\nWhen path.simplify=True (Matplotlib default) and when threshold(path.simplify_threshold) allows removing straight segments without visual effect, the patch/clip path in imshow is simplified for the first time.\n\nIn older tests, the path was not simplified, therefore:\n\nExpected image = old, more \"raw\" version\nNew image = simplified version, with fewer vertices\n\nThis test fails only because simplification was enabled (it's an \"expected value that needs to be updated\".)\n\n2. **contour_colorbar** - fails for the same reason\n\nThe contour + colorbar generates patches and internal polygons.\n\nWith:\n\npath.simplify=True\n\nsimplify_threshold=1.0 (which allows for significant simplification), the color bar gains slight differences in its internal contours.\n\nBefore: no simplification\nThen: simplification reduces vertices\n\nHence, the difference is purely aesthetic and caused by activating simplification; expected needs to be updated.\n\n3. arc_ellipse - case unrelated to expected -> problem with knobs applied in the wrong place\n\nThis was the critical case where the knobs were applied in the wrong place in the pipeline.\n\nPath.cleaned() was called during the limit calculation, with:\n\ntransform=None\n\nCoordinates in data-space, with very small values, cause the simplifier to remove too many points.\n\n**May 4, 2022 - arc_ellipse Solution**\n\nBreakthrough, discovery of why the test failed:\n\nThe maximum point of the ellipse was subtly removed by the simplification.\nThis changed the graph boundary -> tick changed -> ellipse cut off.\n\nSolution:\n\nAdjust the ellipse coordinates to be further away from the boundary.\n\nEffect:\n\nWith this, the simplification works and reduces the PDF/SVG size.\n\ntgrohens asks the devs if you should open an initial PR with only CLOSEPOLY.\n\n**May 5, 2022 - In-depth pipeline investigation**\n\ntgrohens finds the root cause of the biggest problem:\n\nSimplification is being applied too early in the method:\n\n_update_patch_limits()\n\nAt this point:\n\ntransform=None; coordinates still in data-space, too small, ergo, simplification removes too many points.\n\nExplanation:\n\nLine2D does not go through the same process. Patch does, so it is affected.\n\nSuggestion:\n\nDisable simplification in _update_patch_limits().\n\n**May 6, 2022 - Final Technical Diagnosis**\n\nDetails thoroughly:\n\nPathSimplifier operates on display coordinates.\nIn _update_patch_limits() the path is in data coordinates, causing excessive point removal.\nIn the backend, with the correct transformation, simplification works as expected.\n\nConclusion:\n\nLine2D avoids this problem. Patches do not -> therefore polygons are corrupted if simplified early.\n\nOfficially recommendations:\n\na. Disable simplification in limit calculation.\nb. Allow simplification to happen only in the backend.\n\n**May 9, 2022 - Return to the rgbFace problem**\n\nEven after fixing the limits part, there is still a block:\n\nPatches with rgbFace != None cannot be simplified because the backend depends on it; removing this behavior breaks several tests, such as the path effect of the letter \"W\".\n\nTrying to ignore rgbFace results in serious rendering errors.\n\ntgrohens\u2019 conclusion:\n\nPerhaps it's not possible to apply simplification to populated patches without deeply altering the back-end.\n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3568134837"
+        },
+        {
+         "author": null,
+         "createdAt": "2025-11-26T01:58:29Z",
+         "body": "Regarding the issue, a few updates on my attempts and suggestions. Feedback obviously appreciated, specially if this comment might prompt newcomers to enter unwelcome loophole or anything of the sort.\n\nSo, originally, I had only modified backend_svg.py and backend_pdf.py (specifically backend_svg._convert_path and backend_pdf.pathCollectionObject/writePath). Why? Because, in general, less is better. And I was hopeful this wouldn't be too intrusive. Turns out that...\n\n1. Line2D (already passing through simplify=True/False) was passed directly to the backend, so the simplification worked for plot() immediately.\n\n   However, fill_between generated a FillBetweenPolyCollection, which turned into a bunch of generic Paths for the backend, and the             render always returned false in these collections. Due to this, plot min_mx shrank, but plot_fill remained the same even with path.simplify_threshold at 1.0\n\n\n2. Another problem was FillBetweenPolyCollection: since it constructs the verts and PolyCollection creates the paths internally in _paths, --often using lazy init--, these final paths did not always exist yet or weren't the same ones used later and the backend continued to receive paths without should_simplify=True.\n\n\n3.  And the final third thing was that even if we had:\n\n\n    paths marked with should_simplify=True,\n    pathCollectionObject knowing how to simplify in display-space\n\n    for fill_between, since each polygon was usually used only once (uses_per_path == 1), and the original draw_path_collection heuristic in PDF only uses the \"optimized\" path (XObject, pathCollectionObject) if\n\n    `(len_path + 3) + 9 * uses_per_path < (len_path + 5) * uses_per_path `\n    \n    we had another issue: with uses_per_path == 1, this inequality was almost never satisfied, so RendererBase.draw_path_collection(...) was used instead and pathCollectionObject was never called. As a result, simplification for collections did not ran.\n\n    \n  \n**New changes:** \n\nI. FillBetween now marks its Path as simplifiable\n\n<path.should_simplify = True> inside FillBetweenPolyCollection construction.\n\nII. Backend PDF/SVG now simplifies only if should_simplify=True\n\nOnly fill_between polygons gets simplification and text/glyphs/markers/hatches/clips remain untouched, lthough that doesn't seem to be a problem since a while ago, anyway, just a check.\n\nIII. PDF backend adjusted its optimization heuristic\n\noriginal behavior blocked simplification path for collections with only one use-per-path\n\n**Proposed changes (in short, will post full code on follow up if there isn't anything wrong with my suggestions so far):**\n\n1. collections.py\n\njust marks FillBetween paths as simplifiable\n\n```\n    def set_verts(self, verts, closed=True):\n        super().set_verts(verts, closed=closed)\n        if self._paths is not None:\n            for p in self._paths:\n                setattr(p, \"should_simplify\", True)\n\n    # make sure set_paths also uses this version of set_verts\n    set_paths = set_verts\n\n```\n\n**2. backend_svg.py**\n\n_convert_path now decides simplification based on rcParams and the new flag:\n\n```\n        if simplify is None:\n            simplify = (\n                mpl.rcParams.get(\"path.simplify\", False)\n                and mpl.rcParams.get(\"path.simplify_threshold\", 0) > 0\n                # default = False, only simplifies what's already marked\n                and getattr(path, \"should_simplify\", False)\n            )\n\n        return _path.convert_to_string(\n            path, transform, clip, simplify, sketch, 6,\n            [b'M', b'L', b'Q', b'C', b'z'], False\n        ).decode('ascii')\n\n```\n\nIn draw_path, the flag is used directly:\n\n```\nshould = getattr(path, \"should_simplify\", False)\nsimplify = should\n```\n\nCollections pass simplify=None so the backend decides using the flag:\n```\n\nsimplify = None  # backend decides\nd = self._convert_path(path, transform, simplify=simplify\n)\n```\n\nThis ensures:\n\na) plot() behaves exactly as before (because Line2D already sets simplify flags).\nb) fill_between() now gets properly simplified in SVG export.\n\n\n**3. backend_pdf.py**\n\n```\n    def pathCollectionObject(self, gc, path, trans, padding, filled, stroked):\n        simplify = (\n            mpl.rcParams.get(\"path.simplify\", False)\n            and mpl.rcParams.get(\"path.simplify_threshold\", 0) > 0\n            # default False: s\u00f3 simplifica quem for marcado\n            and getattr(path, \"should_simplify\", False)\n        )\n\n        if simplify and trans is not None:\n            try:\n                cleaned = path.cleaned(transform=trans, simplify=True)\n                path = cleaned\n                trans = mtransforms.IdentityTransform()\n            except Exception:\n                pass\n```\n[...]\n\nIn writePath, clip-paths only simplify if they have the flag:\n\n```\n    def writePath(self, path, transform, clip=False, sketch=None):\n        if clip:\n            clip = (0.0, 0.0, self.width * 72, self.height * 72)\n            simplify = getattr(path, \"should_simplify\", False)\n        else:\n            clip = None\n            simplify = False\n        cmds = self.pathOperations(path, transform, clip, simplify=simplify,\n                                   sketch=sketch)\n        self.output(*cmds)\n```\n\nmain fix was the XObject optimization now using simplification as a forcing condition:\n\n```\nany_should_simplify = any(getattr(p, \"should_simplify\", False) for p in paths)\nif any_should_simplify:\n    should_do_optimization = True\n\n```\n\n**Preliminary test result (using a script with a large dataset and comparing thr=0.0 vs thr=1.0:):**\n\n=== size (bytes) ===\nsvg_min: thr=0.0 -> 5143075,  thr=1.0 -> 67005\npdf_min: thr=0.0 -> 1830863,  thr=1.0 -> 28768\nsvg_fill: thr=0.0 -> 5142892,  thr=1.0 -> 66761\npdf_fill: thr=0.0 -> 1828793,  thr=1.0 -> 27925\n\n=== ratios (thr=1.0/thr=0.0) ===\nsvg_min: ratio = 0.013  (reduction (approx)= 98.7%)\npdf_min: ratio = 0.016  (reduction (approx)= 98.4%)\nsvg_fill: ratio = 0.013  (reduction (approx)= 98.7%)\npdf_fill: ratio = 0.015  (reduction (approx)= 98.5%)\n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3578494795"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "gigoiy"
+         },
+         "createdAt": "2025-12-09T16:02:06Z",
+         "body": "Thank you @cinocefalia for the summarization of the thread for newcomers. I'll happily take this issue if it's still in limbo with no PR or contributors actively working on it. I'm starting work on it now. Actually, just read through the whole summary, is this issue about to be resolved?",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3633033045"
+        },
+        {
+         "author": null,
+         "createdAt": "2025-12-11T00:18:50Z",
+         "body": "Hi, @gigoiy, feedback is yet to be received, but if you have enough time, feel free to work on an alternative path, test this one, make suggestions etc. I might try to open a PR next week, just need to check if my proposed solution is \"clean\" and non-disruptive enough",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3639473572"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "gigoiy"
+         },
+         "createdAt": "2025-12-12T17:47:34Z",
+         "body": "@cinocefalia I actually picked up a different issue that I've been working on, but I may try and tackle this one afterwards",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3647528974"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "Silvio-Re"
+         },
+         "createdAt": "2026-02-27T00:09:20Z",
+         "body": "Hello,\n\nThank you very much [cinocefalia](https://github.com/cinocefalia) for providing a fix.\nAs I needed it now (some publication plots and the resulting files were really heavy), I made an AI make a monkey patch, and as it seems to work, I feel like I had to share if others need it now.\nThe test is made by hand and also tested on other plots. Not tested on pdf.\nBelow the \"after.svg\" (175.8 Kio), whereas the \"before.svg\" is 4.8 Mio and nearly identical (I will not upload it here, enough wasted resources for today).\n\n![Image](https://github.com/user-attachments/assets/12bd554e-3f5b-497c-8990-5372784dc17a)\n\n<details>\n<summary>Code </summary>\n\n\n``` python\nimport matplotlib as mpl\nfrom matplotlib.collections import FillBetweenPolyCollection\nfrom matplotlib.backends.backend_svg import RendererSVG\nfrom matplotlib.backends.backend_pdf import RendererPdf\nfrom matplotlib import transforms as mtransforms\n\ndef apply_matplotlib_simplify_patches():\n    \"\"\"\n    Apply monkeypatches to matplotlib to enable path simplification for fill_between in SVG/PDF backends.\n    /!\\ : AI generated :( \n    \"\"\"\n\n    # =============================================================================\n    # 1. Patch FillBetweenPolyCollection to mark paths as simplifiable\n    # =============================================================================\n    def patched_set_verts(self, verts, closed=True):\n        super(FillBetweenPolyCollection, self).set_verts(verts, closed=closed)\n        if self._paths is not None:\n            for p in self._paths:\n                setattr(p, \"should_simplify\", True)\n\n    if not hasattr(FillBetweenPolyCollection, \"_is_patched\"):\n        FillBetweenPolyCollection.set_verts = patched_set_verts\n        FillBetweenPolyCollection.set_paths = FillBetweenPolyCollection.set_verts\n        FillBetweenPolyCollection._is_patched = True\n\n    # =============================================================================\n    # 2. Patch SVG backend's draw_path in RendererSVG to use should_simplify flag\n    # =============================================================================\n    def patched_draw_path(self, gc, path, transform, rgbFace=None):\n        should = getattr(path, \"should_simplify\", False)\n        simplify = (\n            should\n            and mpl.rcParams.get(\"path.simplify\", False)\n            and mpl.rcParams.get(\"path.simplify_threshold\", 0) > 0\n        )\n\n        if simplify:\n            try:\n                path = path.cleaned(transform=transform, simplify=True)\n                transform = mtransforms.IdentityTransform()\n            except Exception:\n                pass\n\n        return RendererSVG.draw_path_original(self, gc, path, transform, rgbFace)\n\n    if not hasattr(RendererSVG, \"_is_draw_path_patched\"):\n        RendererSVG.draw_path_original = RendererSVG.draw_path\n        RendererSVG.draw_path = patched_draw_path\n        RendererSVG._is_draw_path_patched = True\n\n    # =============================================================================\n    # 3. Patch PDF backend's draw_path_collection to respect should_simplify flag\n    # =============================================================================\n    def patched_draw_path_collection(self, gc, path_collection, transform):\n        paths = path_collection.get_paths()\n        transforms = path_collection.get_transforms()\n        if transforms is None:\n            transforms = [transform] * len(paths)\n\n        any_should_simplify = any(getattr(p, \"should_simplify\", False) for p in paths)\n        if any_should_simplify:\n            simplify = (\n                mpl.rcParams.get(\"path.simplify\", False)\n                and mpl.rcParams.get(\"path.simplify_threshold\", 0) > 0\n            )\n            for i, path in enumerate(paths):\n                if getattr(path, \"should_simplify\", False):\n                    try:\n                        cleaned = path.cleaned(transform=transforms[i], simplify=simplify)\n                        paths[i] = cleaned\n                        transforms[i] = mtransforms.IdentityTransform()\n                    except Exception:\n                        pass\n            path_collection.set_paths(paths)\n            path_collection.set_transforms(transforms)\n\n        return RendererPdf.draw_path_collection_original(self, gc, path_collection, transform)\n\n    if not hasattr(RendererPdf, \"_is_draw_path_collection_patched\"):\n        RendererPdf.draw_path_collection_original = RendererPdf.draw_path_collection\n        RendererPdf.draw_path_collection = patched_draw_path_collection\n        RendererPdf._is_draw_path_collection_patched = True\n\n    print(\"Monkeypatches applied to matplotlib SVG/PDF backends.\")\n\nimport numpy as np\nimport matplotlib.pyplot as plt\n\ndef test(name):\n    x = np.linspace(0, 2, 50000)\n    y = np.sin(x**10)\n    \n    fig, ax = plt.subplots(figsize=(10, 4))\n    \n    theta = x*np.pi/4\n    r = y + 1.5 \n    x_spiral = r * np.cos(theta)\n    y_spiral = r * np.sin(theta)\n    \n    ax.plot(x, y,)\n    ax.plot(x, y+1)\n    ax.plot(x_spiral,y_spiral )\n    ax.fill_betweenx(y_spiral, x_spiral, 0, alpha=0.5)\n    x_spiral\n    \n    ax.fill_between(x, y,y+1, alpha=0.2)\n    ax.set_xlabel(\"x\")\n    ax.set_ylabel(\"y\")\n    ax.set_title(\"test\")\n    ax.grid(True)\n    # ax.set_xlim([0, ])\n    fig.savefig(name+\".svg\")\n\ntest(\"before\")\napply_matplotlib_simplify_patches()\ntest(\"after\")\n```\n</details>",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-3969968609"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "saitejaponnam12"
+         },
+         "createdAt": "2026-03-23T17:47:29Z",
+         "body": "Hi, I'd like to work on this issue.\nI can start by reproducing the problem and investigating a possible fix.\nPlease let me know if it's available.\n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-4112561453"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "saitejaponnam12"
+         },
+         "createdAt": "2026-03-25T07:19:50Z",
+         "body": "Thanks for the feedback and discussion.\n\nI noticed there are ongoing PRs (#31354, #31359) addressing similar path simplification\nfor `fill_between` in the vector backends.\n\nIf those approaches are preferred, I\u2019m happy to step back or adjust this PR accordingly.\nThis was a useful exploration for me to understand how collections and path simplification\nwork in Matplotlib.\n\nPlease let me know if there\u2019s a related follow-up or smaller improvement I could work on.\n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-4124328736"
+        },
+        {
+         "author": null,
+         "createdAt": "2026-03-25T21:51:36Z",
+         "body": "Hi, @saitejaponnam12 . No worries, my #31354 PR came from a polluted branch that was pushed by mistake and it's already closed. GitHub doesn't allow for PRs to be deleted, so yeah, it's still appearing. The other one is a draft, just experimentation. I'm trying to run more tests on my .env but some seem to work only to fail during the final checks. Something is buggy on my end and your solution seems less intrusive, so keep going.",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-4130066990"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "saitejaponnam12"
+         },
+         "createdAt": "2026-03-26T03:13:05Z",
+         "body": "Thanks for the clarification!\nGlad to hear the approach looks less intrusive. I'll continue refining the solution and ensure it passes the full checks. Let me know if you'd like me to adjust anything specific.\n",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-4131321871"
+        },
+        {
+         "author": {
+          "__typename": "User",
+          "login": "Abhijeet-Kanungo"
+         },
+         "createdAt": "2026-03-29T07:34:25Z",
+         "body": "Hi! I am a 3rd-year Mechanical Engineering student from OUTR Bhubaneswar, and I am currently drafting a GSoC 2026 proposal to enhance mplot3d. I would like to work on this issue to familiarize myself with the 3D axis rendering logic. Is it okay if I take this up?",
+         "url": "https://github.com/matplotlib/matplotlib/issues/22803#issuecomment-4149630227"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  }
+ }
+}
