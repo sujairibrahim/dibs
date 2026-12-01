@@ -50,6 +50,7 @@ See `evaluation_output.md` and `analysis_output.txt` for the full output.
 
 | Classifier | Precision | Recall | F1 |
 |---|---:|---:|---:|
+<!-- "v0.1" / "v0.2" below are internal prototype names; the pattern classifier ships in release 0.1.0. -->
 | keyword v0.1 (old) | 0.94 | 0.33 | 0.49 |
 | **patterns v0.2 (new)** | **0.97** | **0.87** | **0.92** |
 

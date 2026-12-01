@@ -1,4 +1,4 @@
-    matplotlib/matplotlib  ·  labels: Difficulty: Easy, 🌱 Good first issue     
+    matplotlib/matplotlib  ·  labels: Difficulty: Easy, 🌱 Good first issue
 ┏━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃     # ┃ Status  ┃ Title                        ┃ Why                         ┃
 ┡━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
@@ -78,5 +78,5 @@
 │       │         │                              │ partly fixed); 1 earlier    │
 │       │         │                              │ attempt(s) closed: #31381   │
 └───────┴─────────┴──────────────────────────────┴─────────────────────────────┘
-                              classifier: patterns                              
+                              classifier: patterns
 0 free  ·  9 stale  ·  1 claimed  (of 10 open labelled issues)

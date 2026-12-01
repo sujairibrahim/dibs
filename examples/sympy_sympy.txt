@@ -1,4 +1,4 @@
-             sympy/sympy  ·  labels: Easy to Fix, good first issue              
+             sympy/sympy  ·  labels: Easy to Fix, good first issue
 ┏━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃     # ┃ Status  ┃ Title                        ┃ Why                         ┃
 ┡━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
@@ -290,5 +290,5 @@
 │       │         │                              │ 1 earlier attempt(s)        │
 │       │         │                              │ closed: #16517              │
 └───────┴─────────┴──────────────────────────────┴─────────────────────────────┘
-                              classifier: patterns                              
+                              classifier: patterns
 5 free  ·  24 stale  ·  15 claimed  (of 44 open labelled issues)

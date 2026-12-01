@@ -1,4 +1,4 @@
-          scikit-learn/scikit-learn  ·  labels: Easy, good first issue          
+          scikit-learn/scikit-learn  ·  labels: Easy, good first issue
 ┏━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃     # ┃ Status  ┃ Title                       ┃ Why                          ┃
 ┡━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
@@ -12,5 +12,5 @@
 │       │         │                             │ #35573, #35574, #35575,      │
 │       │         │                             │ #35576                       │
 └───────┴─────────┴─────────────────────────────┴──────────────────────────────┘
-                              classifier: patterns                              
+                              classifier: patterns
 0 free  ·  0 stale  ·  1 claimed  (of 1 open labelled issues)
