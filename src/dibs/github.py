@@ -57,7 +57,7 @@ query($owner: String!, $name: String!, $labels: [String!], $first: Int!, $after:
         }}
         comments(last: 30) {{
           totalCount
-          nodes {{ author {{ __typename login }} createdAt body url }}
+          nodes {{ author {{ __typename login }} authorAssociation createdAt body url }}
         }}
       }}
     }}
@@ -286,6 +286,7 @@ def parse_issue(repo: str, node: dict) -> Issue:
                 body=c.get("body") or "",
                 is_bot=_is_bot(author),
                 url=c.get("url", ""),
+                author_association=c.get("authorAssociation") or "",
             )
         )
     return Issue(

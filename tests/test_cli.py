@@ -24,7 +24,7 @@ def test_scan_json(monkeypatch):
     result = runner.invoke(cli.app, ["scan", "acme/widgets", "--json", "--no-cache"])
     assert result.exit_code == 0, result.output
     data = json.loads(result.stdout)
-    assert data["classifier"] == "keyword"
+    assert data["classifier"] == "patterns"
     assert sum(data["counts"].values()) == 12
     statuses = [i["status"] for i in data["issues"]]
     assert statuses == sorted(statuses, key=["free", "stale", "claimed"].index)

@@ -40,3 +40,7 @@ select = ["E", "F", "I", "B", "UP", "SIM"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+
+[tool.ruff.lint.per-file-ignores]
+# regexes read better unwrapped
+"src/dibs/patterns.py" = ["E501"]

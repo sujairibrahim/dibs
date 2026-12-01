@@ -15,7 +15,7 @@ from .classify import get_classifier
 from .github import GitHubClient, GitHubError
 from .models import Status
 from .scan import ScanReport, scan_repo
-from .verdict import PR_STALE_AFTER_DAYS, STALE_AFTER_DAYS
+from .verdict import ASSIGN_STALE_AFTER_DAYS, PR_STALE_AFTER_DAYS, STALE_AFTER_DAYS
 
 app = typer.Typer(
     add_completion=False,
@@ -99,14 +99,17 @@ def scan(
         typer.Option(help="Only show one status: free, stale or claimed."),
     ] = None,
     classifier: Annotated[
-        str, typer.Option(help="auto (LLM if an API key is set), keyword, or llm.")
+        str, typer.Option(help="auto (LLM if an API key is set), patterns, or llm.")
     ] = "auto",
     stale_days: Annotated[
-        int, typer.Option(help="Claims/assignments older than this are 'stale'.")
+        int, typer.Option(help="Claim comments older than this (no PR) are 'stale'.")
     ] = STALE_AFTER_DAYS,
     pr_stale_days: Annotated[
         int, typer.Option(help="Open PRs with no activity for this long count as abandoned.")
     ] = PR_STALE_AFTER_DAYS,
+    assign_stale_days: Annotated[
+        int, typer.Option(help="Assignments older than this (no PR) are 'stale'.")
+    ] = ASSIGN_STALE_AFTER_DAYS,
     ttl: Annotated[int, typer.Option(help="Cache lifetime in seconds.")] = 3600,
     no_cache: Annotated[bool, typer.Option("--no-cache", help="Skip the SQLite cache.")] = False,
     notes: Annotated[bool, typer.Option("--notes/--no-notes", help="Show extra notes.")] = True,
@@ -127,6 +130,7 @@ def scan(
                 limit=limit,
                 stale_after_days=stale_days,
                 pr_stale_after_days=pr_stale_days,
+                assign_stale_after_days=assign_stale_days,
             )
     except (GitHubError, RuntimeError) as e:
         err.print(f"[red]error:[/] {e}")

@@ -15,8 +15,28 @@ class Status(str, Enum):
 
 class CommentIntent(str, Enum):
     CLAIM = "claim"  # "can I work on this?", "/assign", "I'm on it"
-    RELEASE = "release"  # "I'm no longer working on this", "feel free to take it"
+    RELEASE = "release"  # "I'm no longer working on this", "feel free to take it over"
+    GRANT = "grant"  # a maintainer gives the issue to someone: "@x it's all yours"
+    QUESTION = "question"  # "is this still open?" with no stated intent
     NONE = "none"
+
+
+MAINTAINER_ASSOCIATIONS = frozenset({"OWNER", "MEMBER", "COLLABORATOR"})
+
+
+@dataclass(frozen=True)
+class Signal:
+    """What one comment says about who is working on the issue."""
+
+    intent: CommentIntent
+    strength: str = ""  # "strong" | "weak" for claims, "" otherwise
+    category: str = ""  # which pattern family fired, e.g. "command", "ask", "progress"
+    target: str | None = None  # for grants/releases aimed at someone else: their login
+    evidence: str = ""  # the matched text, for explanations and debugging
+
+    @classmethod
+    def none(cls) -> Signal:
+        return cls(CommentIntent.NONE)
 
 
 @dataclass(frozen=True)
@@ -26,6 +46,11 @@ class Comment:
     body: str
     is_bot: bool = False
     url: str = ""
+    author_association: str = ""  # OWNER | MEMBER | COLLABORATOR | CONTRIBUTOR | NONE | ...
+
+    @property
+    def is_maintainer(self) -> bool:
+        return self.author_association in MAINTAINER_ASSOCIATIONS
 
 
 @dataclass(frozen=True)
