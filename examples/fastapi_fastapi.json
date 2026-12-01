@@ -3,7 +3,7 @@
   "labels": [
     "good first issue"
   ],
-  "classifier": "keyword",
+  "classifier": "patterns",
   "counts": {
     "free": 0,
     "claimed": 0,

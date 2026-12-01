@@ -9,13 +9,14 @@
 │       │         │                              │ 6 earlier attempt(s)        │
 │       │         │                              │ closed: #30875, #31022,     │
 │       │         │                              │ #31354, #31359, #31795,     │
-│       │         │                              │ #31796; 3 people asked to   │
-│       │         │                              │ work on it                  │
+│       │         │                              │ #31796; @saitejaponnam12    │
+│       │         │                              │ released it 8 months ago; 3 │
+│       │         │                              │ people asked to work on it  │
 │ 20355 │ STALE   │ PowerNorm should have a      │ open PR #20532 by @yacth    │
 │       │         │ scale...                     │ looks abandoned (last       │
 │       │         │                              │ activity 3 months ago)      │
 │       │         │                              │ 2 earlier attempt(s)        │
-│       │         │                              │ closed: #30542, #31612; 4   │
+│       │         │                              │ closed: #30542, #31612; 5   │
 │       │         │                              │ people asked to work on it  │
 │ 20243 │ STALE   │ matplotlib eventplot not     │ claimed by                  │
 │       │         │ shows all the binary data    │ @Shubham-21-coder 3 months  │
@@ -26,7 +27,7 @@
 │       │         │                              │ work on it                  │
 │ 18050 │ STALE   │ WXCairo backend not          │ claimed by @jmoraleda 31    │
 │       │         │ rendering nicely on retina   │ months ago, no open PR      │
-│       │         │                              │ 2 people asked to work on   │
+│       │         │                              │ 3 people asked to work on   │
 │       │         │                              │ it                          │
 │ 17775 │ STALE   │ clone more legend settings   │ open PR #30127 by           │
 │       │         │ when regenerating in Qt      │ @onkyponky looks abandoned  │
@@ -48,7 +49,7 @@
 │       │         │                              │ closed: #30888, #30905,     │
 │       │         │                              │ #30940, #31224, #31367,     │
 │       │         │                              │ #31377, #31380, #31502,     │
-│       │         │                              │ #31686, #31687, #32092; 8   │
+│       │         │                              │ #31686, #31687, #32092; 12  │
 │       │         │                              │ people asked to work on it  │
 │ 11797 │ STALE   │ About linestyles: tuple not  │ open PR #31047 by           │
 │       │         │ accepted in rc param file    │ @maederan201 looks          │
@@ -64,7 +65,9 @@
 │       │         │                              │ months ago)                 │
 │       │         │                              │ 1 earlier attempt(s)        │
 │       │         │                              │ closed: #32015; 2 people    │
-│       │         │                              │ asked to work on it         │
+│       │         │                              │ asked to work on it; 1 'is  │
+│       │         │                              │ this still open?'           │
+│       │         │                              │ question(s)                 │
 │  6724 │ STALE   │ Inconsistent behavior of     │ open PR #31234 by @MaddieM4 │
 │       │         │ backends when rendering      │ looks abandoned (last       │
 │       │         │ latex colors                 │ activity 7 months ago)      │
@@ -75,5 +78,5 @@
 │       │         │                              │ partly fixed); 1 earlier    │
 │       │         │                              │ attempt(s) closed: #31381   │
 └───────┴─────────┴──────────────────────────────┴─────────────────────────────┘
-                              classifier: keyword                               
+                              classifier: patterns                              
 0 free  ·  9 stale  ·  1 claimed  (of 10 open labelled issues)

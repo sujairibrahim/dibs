@@ -4,7 +4,7 @@
     "Easy",
     "good first issue"
   ],
-  "classifier": "keyword",
+  "classifier": "patterns",
   "counts": {
     "free": 0,
     "claimed": 1,
@@ -76,11 +76,11 @@
         {
           "number": 35574,
           "url": "https://github.com/scikit-learn/scikit-learn/pull/35574",
-          "state": "OPEN",
+          "state": "CLOSED",
           "author": "j2608",
           "repo": "scikit-learn/scikit-learn",
           "created_at": "2026-11-30T17:08:39+00:00",
-          "updated_at": "2026-11-30T17:16:47+00:00",
+          "updated_at": "2026-12-01T09:00:19+00:00",
           "is_draft": false
         },
         {
@@ -140,16 +140,16 @@
           "author": "sujairibrahim",
           "repo": "scikit-learn/scikit-learn",
           "created_at": "2026-12-01T08:22:16+00:00",
-          "updated_at": "2026-12-01T08:22:39+00:00",
+          "updated_at": "2026-12-01T08:58:31+00:00",
           "is_draft": false
         }
       ],
       "comments": 11,
       "status": "claimed",
-      "reason": "open PR #35582 by @sujairibrahim, just now (+5 more)",
+      "reason": "open PR #35582 by @sujairibrahim, just now (+4 more)",
       "notes": [
         "merged PR(s) #35542, #35568 reference this (may be partly fixed)",
-        "4 earlier attempt(s) closed: #35569, #35573, #35575, #35576"
+        "5 earlier attempt(s) closed: #35569, #35573, #35574, #35575, #35576"
       ]
     }
   ]

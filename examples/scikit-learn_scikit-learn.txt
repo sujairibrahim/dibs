@@ -3,13 +3,14 @@
 ┃     # ┃ Status  ┃ Title                       ┃ Why                          ┃
 ┡━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
 │ 35497 │ CLAIMED │ Fix broken links in the     │ open PR #35582 by            │
-│       │         │ documentation               │ @sujairibrahim, just now (+5 │
+│       │         │ documentation               │ @sujairibrahim, just now (+4 │
 │       │         │                             │ more)                        │
 │       │         │                             │ merged PR(s) #35542, #35568  │
 │       │         │                             │ reference this (may be       │
-│       │         │                             │ partly fixed); 4 earlier     │
+│       │         │                             │ partly fixed); 5 earlier     │
 │       │         │                             │ attempt(s) closed: #35569,   │
-│       │         │                             │ #35573, #35575, #35576       │
+│       │         │                             │ #35573, #35574, #35575,      │
+│       │         │                             │ #35576                       │
 └───────┴─────────┴─────────────────────────────┴──────────────────────────────┘
-                              classifier: keyword                               
+                              classifier: patterns                              
 0 free  ·  0 stale  ·  1 claimed  (of 1 open labelled issues)

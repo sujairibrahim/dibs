@@ -8,15 +8,11 @@
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed); 1 earlier    │
 │       │         │                              │ attempt(s) closed: #30595   │
-│ 12910 │ FREE    │ Run the tests with the cache │ no claim, but check the     │
-│       │         │ off                          │ merged PR first             │
-│       │         │                              │ merged PR(s) #17704, #17805 │
-│       │         │                              │ reference this (may be      │
-│       │         │                              │ partly fixed)               │
 │  6271 │ FREE    │ KroneckerDelta contains      │ no assignee, open PR or     │
 │       │         │ secondquant-specific stuff   │ claim comment               │
 │       │         │                              │ 1 earlier attempt(s)        │
-│       │         │                              │ closed: #29931              │
+│       │         │                              │ closed: #29931; 1 'is this  │
+│       │         │                              │ still open?' question(s)    │
 │  5916 │ FREE    │ Make sure all the built-in   │ no claim, but check the     │
 │       │         │ __methods__ are defined      │ merged PR first             │
 │       │         │                              │ merged PR(s) #20064         │
@@ -38,25 +34,41 @@
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed); 3 earlier    │
 │       │         │                              │ attempt(s) closed: #22315,  │
-│       │         │                              │ #28587, #31304              │
+│       │         │                              │ #28587, #31304; 1 'is this  │
+│       │         │                              │ still open?' question(s)    │
 │ 15166 │ STALE   │ Don't change the case of     │ open PR #26441 by @aquazod  │
 │       │         │ autolev variables            │ looks abandoned (last       │
 │       │         │                              │ activity 9 months ago)      │
 │       │         │                              │ 2 earlier attempt(s)        │
-│       │         │                              │ closed: #16580, #16584; 3   │
+│       │         │                              │ closed: #16580, #16584; 4   │
 │       │         │                              │ people asked to work on it  │
 │ 13520 │ STALE   │ To see issues good to start  │ claimed by @tosalonijain    │
 │       │         │ with, click "Easy to Fix" 🡪  │ 110 months ago, no open PR  │
 │       │         │                              │ 1 earlier attempt(s)        │
 │       │         │                              │ closed: #29945              │
+│ 12910 │ STALE   │ Run the tests with the cache │ claimed by @oscarbenjamin   │
+│       │         │ off                          │ 87 months ago, no open PR   │
+│       │         │                              │ merged PR(s) #17704, #17805 │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 'is this   │
+│       │         │                              │ still open?' question(s)    │
+│ 12623 │ STALE   │ Weird results for 2nd order  │ open PR #26311 by           │
+│       │         │ ode                          │ @invigorzz313 looks         │
+│       │         │                              │ abandoned (last activity 33 │
+│       │         │                              │ months ago)                 │
+│       │         │                              │ merged PR(s) #18836         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #18831;  │
+│       │         │                              │ 2 people asked to work on   │
+│       │         │                              │ it                          │
 │ 12602 │ STALE   │ count_roots is extremely     │ claimed by @MohamedElhagry  │
 │       │         │ slow with Python ground      │ 33 months ago, no open PR   │
 │       │         │ types                        │ merged PR(s) #12644, #12656 │
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed); 2 earlier    │
 │       │         │                              │ attempt(s) closed: #26037,  │
-│       │         │                              │ #30358; 2 people asked to   │
-│       │         │                              │ work on it                  │
+│       │         │                              │ #30358                      │
 │ 12463 │ STALE   │ dummify argument in lambdify │ open PR #29614 by           │
 │       │         │ should be smarter            │ @vasanthkumargr looks       │
 │       │         │                              │ abandoned (last activity 8  │
@@ -65,7 +77,7 @@
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed); 4 earlier    │
 │       │         │                              │ attempt(s) closed: #11457,  │
-│       │         │                              │ #12468, #23723, #27804; 3   │
+│       │         │                              │ #12468, #23723, #27804; 5   │
 │       │         │                              │ people asked to work on it  │
 │ 12267 │ STALE   │ Codegen: sign function in    │ open PR #29610 by           │
 │       │         │ Fortran                      │ @vasanthkumargr looks       │
@@ -84,8 +96,10 @@
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed); 3 earlier    │
 │       │         │                              │ attempt(s) closed: #11392,  │
-│       │         │                              │ #13797, #20595; 6 people    │
-│       │         │                              │ asked to work on it         │
+│       │         │                              │ #13797, #20595; 3 people    │
+│       │         │                              │ asked to work on it; 2 'is  │
+│       │         │                              │ this still open?'           │
+│       │         │                              │ question(s)                 │
 │ 11024 │ STALE   │ dsolve should allow to pass  │ open PR #11040 by @certik   │
 │       │         │ in iterator for arbitrary    │ looks abandoned (last       │
 │       │         │ constants                    │ activity 49 months ago)     │
@@ -93,7 +107,16 @@
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed); 1 earlier    │
 │       │         │                              │ attempt(s) closed: #30857;  │
-│       │         │                              │ 4 people asked to work on   │
+│       │         │                              │ 3 people asked to work on   │
+│       │         │                              │ it; 1 'is this still open?' │
+│       │         │                              │ question(s)                 │
+│ 10456 │ STALE   │ Reorganize documentation to  │ claimed by @yasirgitub 17   │
+│       │         │ separate API references from │ days ago, no open PR        │
+│       │         │ prose.                       │ merged PR(s) #10341         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #28550;  │
+│       │         │                              │ 3 people asked to work on   │
 │       │         │                              │ it                          │
 │ 10243 │ STALE   │ Run the examples during      │ claimed by @tokencolour 133 │
 │       │         │ automated testing or at      │ months ago, no open PR      │
@@ -111,6 +134,16 @@
 │       │         │                              │ attempt(s) closed: #13657,  │
 │       │         │                              │ #13660, #16551; 3 people    │
 │       │         │                              │ asked to work on it         │
+│ 10070 │ STALE   │ Vector package needs         │ open PR #10116 by           │
+│       │         │ printers                     │ @kevalds51 looks abandoned  │
+│       │         │                              │ (last activity 49 months    │
+│       │         │                              │ ago)                        │
+│       │         │                              │ merged PR(s) #10059         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #10103;  │
+│       │         │                              │ @kevalds51 released it 133  │
+│       │         │                              │ months ago                  │
 │  6751 │ STALE   │ Make sure classes play nice  │ claimed by @shiprabanga 155 │
 │       │         │ with potential subclasses    │ months ago, no open PR      │
 │       │         │                              │ merged PR(s) #11002         │
@@ -120,8 +153,12 @@
 │       │         │ continuous distribution      │ @brandondavid looks         │
 │       │         │ classes/docstrings           │ abandoned (last activity 49 │
 │       │         │                              │ months ago)                 │
+│       │         │                              │ 2 people asked to work on   │
+│       │         │                              │ it                          │
 │  6698 │ STALE   │ Apply 2to3 "idioms" fixer to │ claimed by @librarianmage   │
 │       │         │ code base                    │ 56 months ago, no open PR   │
+│       │         │                              │ 2 people asked to work on   │
+│       │         │                              │ it                          │
 │  6518 │ STALE   │ Advertise SymPy Gamma on the │ claimed by @mvnnn 130       │
 │       │         │ website and at SymPy Live    │ months ago, no open PR      │
 │       │         │                              │ 2 people asked to work on   │
@@ -151,13 +188,13 @@
 │       │         │                              │ this (may be partly fixed); │
 │       │         │                              │ 5 earlier attempt(s)        │
 │       │         │                              │ closed: #23390, #23394,     │
-│       │         │                              │ #23396, #26529, #26535; 2   │
+│       │         │                              │ #23396, #26529, #26535; 4   │
 │       │         │                              │ people asked to work on it  │
-│  2806 │ STALE   │ Clean up Sphinx              │ claimed by @Psycho-Pirate   │
-│       │         │ documentation                │ 83 months ago, no open PR   │
+│  2806 │ STALE   │ Clean up Sphinx              │ claimed by @Nibba2018 84    │
+│       │         │ documentation                │ months ago, no open PR      │
 │       │         │                              │ 3 earlier attempt(s)        │
 │       │         │                              │ closed: #2807, #10330,      │
-│       │         │                              │ #28552; 3 people asked to   │
+│       │         │                              │ #28552; 2 people asked to   │
 │       │         │                              │ work on it                  │
 │ 20031 │ CLAIMED │ Issues with Geometric random │ open PR #30795 by           │
 │       │         │ variables                    │ @hemang3156, 40 days ago    │
@@ -203,17 +240,6 @@
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed); 1 earlier    │
 │       │         │                              │ attempt(s) closed: #26342   │
-│ 12623 │ CLAIMED │ Weird results for 2nd order  │ claimed by @yasirgitub 17   │
-│       │         │ ode                          │ days ago: "Hi! Is this      │
-│       │         │                              │ issue still open for        │
-│       │         │                              │ contribution? I'd love to   │
-│       │         │                              │ …"                          │
-│       │         │                              │ merged PR(s) #18836         │
-│       │         │                              │ reference this (may be      │
-│       │         │                              │ partly fixed); 1 earlier    │
-│       │         │                              │ attempt(s) closed: #18831;  │
-│       │         │                              │ 3 people asked to work on   │
-│       │         │                              │ it                          │
 │ 11166 │ CLAIMED │ Clean up periodic_argument   │ open PR #30440 by           │
 │       │         │                              │ @shkusaid, 2 months ago     │
 │       │         │                              │ merged PR(s) #28684, #29930 │
@@ -228,28 +254,6 @@
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed); 1 earlier    │
 │       │         │                              │ attempt(s) closed: #10729   │
-│ 10456 │ CLAIMED │ Reorganize documentation to  │ claimed by @yasirgitub 17   │
-│       │         │ separate API references from │ days ago: "Hi! Is this      │
-│       │         │ prose.                       │ documentation               │
-│       │         │                              │ reorganization issue still  │
-│       │         │                              │ open f…"                    │
-│       │         │                              │ merged PR(s) #10341         │
-│       │         │                              │ reference this (may be      │
-│       │         │                              │ partly fixed); 1 earlier    │
-│       │         │                              │ attempt(s) closed: #28550;  │
-│       │         │                              │ 2 people asked to work on   │
-│       │         │                              │ it                          │
-│ 10070 │ CLAIMED │ Vector package needs         │ claimed by @yasirgitub 17   │
-│       │         │ printers                     │ days ago: "Hi! Is this      │
-│       │         │                              │ still open? I'm a new       │
-│       │         │                              │ contributor and would lov…" │
-│       │         │                              │ merged PR(s) #10059         │
-│       │         │                              │ reference this (may be      │
-│       │         │                              │ partly fixed); 1 earlier    │
-│       │         │                              │ attempt(s) closed: #10103;  │
-│       │         │                              │ @kevalds51 released it 133  │
-│       │         │                              │ months ago; 2 people asked  │
-│       │         │                              │ to work on it               │
 │  9339 │ CLAIMED │ Better message for NameError │ open PR #30657 by           │
 │       │         │ in lambdify                  │ @anshurajbisoyi98-ctrl, 58  │
 │       │         │                              │ days ago                    │
@@ -264,7 +268,7 @@
 │       │         │                              │ reference this (may be      │
 │       │         │                              │ partly fixed)               │
 │  6588 │ CLAIMED │ Docstring formatting for     │ open PR #31431 by           │
-│       │         │ section titles               │ @pethapixels-create, 17h    │
+│       │         │ section titles               │ @pethapixels-create, 18h    │
 │       │         │                              │ ago                         │
 │       │         │                              │ merged PR(s) #7297          │
 │       │         │                              │ reference this (may be      │
@@ -286,5 +290,5 @@
 │       │         │                              │ 1 earlier attempt(s)        │
 │       │         │                              │ closed: #16517              │
 └───────┴─────────┴──────────────────────────────┴─────────────────────────────┘
-                              classifier: keyword                               
-6 free  ·  20 stale  ·  18 claimed  (of 44 open labelled issues)
+                              classifier: patterns                              
+5 free  ·  24 stale  ·  15 claimed  (of 44 open labelled issues)

@@ -4,7 +4,7 @@
     "Difficulty: Easy",
     "\ud83c\udf31 Good first issue"
   ],
-  "classifier": "keyword",
+  "classifier": "patterns",
   "counts": {
     "free": 0,
     "claimed": 1,
@@ -109,6 +109,7 @@
       "reason": "open PR #31361 by @saitejaponnam12 looks abandoned (last activity 8 months ago)",
       "notes": [
         "6 earlier attempt(s) closed: #30875, #31022, #31354, #31359, #31795, #31796",
+        "@saitejaponnam12 released it 8 months ago",
         "3 people asked to work on it"
       ]
     },
@@ -172,7 +173,7 @@
       "reason": "open PR #20532 by @yacth looks abandoned (last activity 3 months ago)",
       "notes": [
         "2 earlier attempt(s) closed: #30542, #31612",
-        "4 people asked to work on it"
+        "5 people asked to work on it"
       ]
     },
     {
@@ -246,7 +247,7 @@
       "status": "stale",
       "reason": "claimed by @jmoraleda 31 months ago, no open PR",
       "notes": [
-        "2 people asked to work on it"
+        "3 people asked to work on it"
       ]
     },
     {
@@ -549,7 +550,7 @@
       "notes": [
         "merged PR(s) #31275, #31308, #31365 reference this (may be partly fixed)",
         "11 earlier attempt(s) closed: #30888, #30905, #30940, #31224, #31367, #31377, #31380, #31502, #31686, #31687, #32092",
-        "8 people asked to work on it"
+        "12 people asked to work on it"
       ]
     },
     {
@@ -644,7 +645,8 @@
       "reason": "open PR #30128 by @ritvi-alagusankar looks abandoned (last activity 14 months ago)",
       "notes": [
         "1 earlier attempt(s) closed: #32015",
-        "2 people asked to work on it"
+        "2 people asked to work on it",
+        "1 'is this still open?' question(s)"
       ]
     },
     {

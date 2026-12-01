@@ -4,11 +4,11 @@
     "Easy to Fix",
     "good first issue"
   ],
-  "classifier": "keyword",
+  "classifier": "patterns",
   "counts": {
-    "free": 6,
-    "claimed": 18,
-    "stale": 20
+    "free": 5,
+    "claimed": 15,
+    "stale": 24
   },
   "issues": [
     {
@@ -53,46 +53,6 @@
     },
     {
       "repo": "sympy/sympy",
-      "number": 12910,
-      "title": "Run the tests with the cache off",
-      "url": "https://github.com/sympy/sympy/issues/12910",
-      "created_at": "2017-07-08T01:10:06+00:00",
-      "labels": [
-        "Easy to Fix",
-        "core.cache"
-      ],
-      "assignees": [],
-      "linked_prs": [
-        {
-          "number": 17704,
-          "url": "https://github.com/sympy/sympy/pull/17704",
-          "state": "MERGED",
-          "author": "oscarbenjamin",
-          "repo": "sympy/sympy",
-          "created_at": "2019-10-05T16:28:47+00:00",
-          "updated_at": "2020-01-09T01:54:54+00:00",
-          "is_draft": false
-        },
-        {
-          "number": 17805,
-          "url": "https://github.com/sympy/sympy/pull/17805",
-          "state": "MERGED",
-          "author": "oscarbenjamin",
-          "repo": "sympy/sympy",
-          "created_at": "2019-10-26T20:19:21+00:00",
-          "updated_at": "2020-01-09T01:56:07+00:00",
-          "is_draft": false
-        }
-      ],
-      "comments": 35,
-      "status": "free",
-      "reason": "no claim, but check the merged PR first",
-      "notes": [
-        "merged PR(s) #17704, #17805 reference this (may be partly fixed)"
-      ]
-    },
-    {
-      "repo": "sympy/sympy",
       "number": 6271,
       "title": "KroneckerDelta contains secondquant-specific stuff",
       "url": "https://github.com/sympy/sympy/issues/6271",
@@ -120,7 +80,8 @@
       "status": "free",
       "reason": "no assignee, open PR or claim comment",
       "notes": [
-        "1 earlier attempt(s) closed: #29931"
+        "1 earlier attempt(s) closed: #29931",
+        "1 'is this still open?' question(s)"
       ]
     },
     {
@@ -324,7 +285,8 @@
       "reason": "open PR #29412 by @Adarshsharath looks abandoned (last activity 8 months ago)",
       "notes": [
         "merged PR(s) #18200 reference this (may be partly fixed)",
-        "3 earlier attempt(s) closed: #22315, #28587, #31304"
+        "3 earlier attempt(s) closed: #22315, #28587, #31304",
+        "1 'is this still open?' question(s)"
       ]
     },
     {
@@ -376,7 +338,7 @@
       "reason": "open PR #26441 by @aquazod looks abandoned (last activity 9 months ago)",
       "notes": [
         "2 earlier attempt(s) closed: #16580, #16584",
-        "3 people asked to work on it"
+        "4 people asked to work on it"
       ]
     },
     {
@@ -407,6 +369,99 @@
       "reason": "claimed by @tosalonijain 110 months ago, no open PR",
       "notes": [
         "1 earlier attempt(s) closed: #29945"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 12910,
+      "title": "Run the tests with the cache off",
+      "url": "https://github.com/sympy/sympy/issues/12910",
+      "created_at": "2017-07-08T01:10:06+00:00",
+      "labels": [
+        "Easy to Fix",
+        "core.cache"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 17704,
+          "url": "https://github.com/sympy/sympy/pull/17704",
+          "state": "MERGED",
+          "author": "oscarbenjamin",
+          "repo": "sympy/sympy",
+          "created_at": "2019-10-05T16:28:47+00:00",
+          "updated_at": "2020-01-09T01:54:54+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 17805,
+          "url": "https://github.com/sympy/sympy/pull/17805",
+          "state": "MERGED",
+          "author": "oscarbenjamin",
+          "repo": "sympy/sympy",
+          "created_at": "2019-10-26T20:19:21+00:00",
+          "updated_at": "2020-01-09T01:56:07+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 35,
+      "status": "stale",
+      "reason": "claimed by @oscarbenjamin 87 months ago, no open PR",
+      "notes": [
+        "merged PR(s) #17704, #17805 reference this (may be partly fixed)",
+        "1 'is this still open?' question(s)"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 12623,
+      "title": "Weird results for 2nd order ode",
+      "url": "https://github.com/sympy/sympy/issues/12623",
+      "created_at": "2017-05-05T23:17:15+00:00",
+      "labels": [
+        "Easy to Fix",
+        "solvers.dsolve"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 18831,
+          "url": "https://github.com/sympy/sympy/pull/18831",
+          "state": "CLOSED",
+          "author": "Psycho-Pirate",
+          "repo": "sympy/sympy",
+          "created_at": "2020-03-11T18:10:29+00:00",
+          "updated_at": "2020-03-12T00:04:45+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 18836,
+          "url": "https://github.com/sympy/sympy/pull/18836",
+          "state": "MERGED",
+          "author": "Psycho-Pirate",
+          "repo": "sympy/sympy",
+          "created_at": "2020-03-12T00:27:16+00:00",
+          "updated_at": "2020-03-12T10:47:43+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26311,
+          "url": "https://github.com/sympy/sympy/pull/26311",
+          "state": "OPEN",
+          "author": "invigorzz313",
+          "repo": "sympy/sympy",
+          "created_at": "2024-03-05T19:37:48+00:00",
+          "updated_at": "2024-03-09T09:12:52+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 8,
+      "status": "stale",
+      "reason": "open PR #26311 by @invigorzz313 looks abandoned (last activity 33 months ago)",
+      "notes": [
+        "merged PR(s) #18836 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #18831",
+        "2 people asked to work on it"
       ]
     },
     {
@@ -468,8 +523,7 @@
       "reason": "claimed by @MohamedElhagry 33 months ago, no open PR",
       "notes": [
         "merged PR(s) #12644, #12656 reference this (may be partly fixed)",
-        "2 earlier attempt(s) closed: #26037, #30358",
-        "2 people asked to work on it"
+        "2 earlier attempt(s) closed: #26037, #30358"
       ]
     },
     {
@@ -562,7 +616,7 @@
       "notes": [
         "merged PR(s) #14691, #14713 reference this (may be partly fixed)",
         "4 earlier attempt(s) closed: #11457, #12468, #23723, #27804",
-        "3 people asked to work on it"
+        "5 people asked to work on it"
       ]
     },
     {
@@ -705,7 +759,8 @@
       "notes": [
         "merged PR(s) #13773 reference this (may be partly fixed)",
         "3 earlier attempt(s) closed: #11392, #13797, #20595",
-        "6 people asked to work on it"
+        "3 people asked to work on it",
+        "2 'is this still open?' question(s)"
       ]
     },
     {
@@ -767,7 +822,50 @@
       "notes": [
         "merged PR(s) #16012, #31228 reference this (may be partly fixed)",
         "1 earlier attempt(s) closed: #30857",
-        "4 people asked to work on it"
+        "3 people asked to work on it",
+        "1 'is this still open?' question(s)"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 10456,
+      "title": "Reorganize documentation to separate API references from prose.",
+      "url": "https://github.com/sympy/sympy/issues/10456",
+      "created_at": "2016-01-24T16:54:14+00:00",
+      "labels": [
+        "Easy to Fix",
+        "Documentation"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 10341,
+          "url": "https://github.com/sympy/sympy/pull/10341",
+          "state": "MERGED",
+          "author": "tokencolour",
+          "repo": "sympy/sympy",
+          "created_at": "2015-12-31T10:19:38+00:00",
+          "updated_at": "2016-01-27T03:48:39+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28550,
+          "url": "https://github.com/sympy/sympy/pull/28550",
+          "state": "CLOSED",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-05T16:41:30+00:00",
+          "updated_at": "2025-11-11T09:37:51+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 11,
+      "status": "stale",
+      "reason": "claimed by @yasirgitub 17 days ago, no open PR",
+      "notes": [
+        "merged PR(s) #10341 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #28550",
+        "3 people asked to work on it"
       ]
     },
     {
@@ -884,6 +982,59 @@
     },
     {
       "repo": "sympy/sympy",
+      "number": 10070,
+      "title": "Vector package needs printers",
+      "url": "https://github.com/sympy/sympy/issues/10070",
+      "created_at": "2015-10-29T16:58:25+00:00",
+      "labels": [
+        "Easy to Fix",
+        "printing",
+        "vector"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 10059,
+          "url": "https://github.com/sympy/sympy/pull/10059",
+          "state": "MERGED",
+          "author": "SilentFlame",
+          "repo": "sympy/sympy",
+          "created_at": "2015-10-28T19:22:15+00:00",
+          "updated_at": "2015-10-29T16:58:33+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 10103,
+          "url": "https://github.com/sympy/sympy/pull/10103",
+          "state": "CLOSED",
+          "author": "manipalsingh013",
+          "repo": "sympy/sympy",
+          "created_at": "2015-11-02T23:24:03+00:00",
+          "updated_at": "2015-12-17T17:42:05+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 10116,
+          "url": "https://github.com/sympy/sympy/pull/10116",
+          "state": "OPEN",
+          "author": "kevalds51",
+          "repo": "sympy/sympy",
+          "created_at": "2015-11-04T19:25:56+00:00",
+          "updated_at": "2022-10-26T18:40:03+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 10,
+      "status": "stale",
+      "reason": "open PR #10116 by @kevalds51 looks abandoned (last activity 49 months ago)",
+      "notes": [
+        "merged PR(s) #10059 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #10103",
+        "@kevalds51 released it 133 months ago"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
       "number": 6751,
       "title": "Make sure classes play nice with potential subclasses",
       "url": "https://github.com/sympy/sympy/issues/6751",
@@ -941,7 +1092,9 @@
       "comments": 9,
       "status": "stale",
       "reason": "open PR #19863 by @brandondavid looks abandoned (last activity 49 months ago)",
-      "notes": []
+      "notes": [
+        "2 people asked to work on it"
+      ]
     },
     {
       "repo": "sympy/sympy",
@@ -960,7 +1113,9 @@
       "comments": 9,
       "status": "stale",
       "reason": "claimed by @librarianmage 56 months ago, no open PR",
-      "notes": []
+      "notes": [
+        "2 people asked to work on it"
+      ]
     },
     {
       "repo": "sympy/sympy",
@@ -1253,7 +1408,7 @@
       "notes": [
         "merged PR(s) #11852, #12485, #26530, #26536, #27979, #27981 reference this (may be partly fixed)",
         "5 earlier attempt(s) closed: #23390, #23394, #23396, #26529, #26535",
-        "2 people asked to work on it"
+        "4 people asked to work on it"
       ]
     },
     {
@@ -1301,10 +1456,10 @@
       ],
       "comments": 7,
       "status": "stale",
-      "reason": "claimed by @Psycho-Pirate 83 months ago, no open PR",
+      "reason": "claimed by @Nibba2018 84 months ago, no open PR",
       "notes": [
         "3 earlier attempt(s) closed: #2807, #10330, #28552",
-        "3 people asked to work on it"
+        "2 people asked to work on it"
       ]
     },
     {
@@ -1937,58 +2092,6 @@
     },
     {
       "repo": "sympy/sympy",
-      "number": 12623,
-      "title": "Weird results for 2nd order ode",
-      "url": "https://github.com/sympy/sympy/issues/12623",
-      "created_at": "2017-05-05T23:17:15+00:00",
-      "labels": [
-        "Easy to Fix",
-        "solvers.dsolve"
-      ],
-      "assignees": [],
-      "linked_prs": [
-        {
-          "number": 18831,
-          "url": "https://github.com/sympy/sympy/pull/18831",
-          "state": "CLOSED",
-          "author": "Psycho-Pirate",
-          "repo": "sympy/sympy",
-          "created_at": "2020-03-11T18:10:29+00:00",
-          "updated_at": "2020-03-12T00:04:45+00:00",
-          "is_draft": false
-        },
-        {
-          "number": 18836,
-          "url": "https://github.com/sympy/sympy/pull/18836",
-          "state": "MERGED",
-          "author": "Psycho-Pirate",
-          "repo": "sympy/sympy",
-          "created_at": "2020-03-12T00:27:16+00:00",
-          "updated_at": "2020-03-12T10:47:43+00:00",
-          "is_draft": false
-        },
-        {
-          "number": 26311,
-          "url": "https://github.com/sympy/sympy/pull/26311",
-          "state": "OPEN",
-          "author": "invigorzz313",
-          "repo": "sympy/sympy",
-          "created_at": "2024-03-05T19:37:48+00:00",
-          "updated_at": "2024-03-09T09:12:52+00:00",
-          "is_draft": false
-        }
-      ],
-      "comments": 8,
-      "status": "claimed",
-      "reason": "claimed by @yasirgitub 17 days ago: \"Hi! Is this issue still open for contribution? I'd love to \u2026\"",
-      "notes": [
-        "merged PR(s) #18836 reference this (may be partly fixed)",
-        "1 earlier attempt(s) closed: #18831",
-        "3 people asked to work on it"
-      ]
-    },
-    {
-      "repo": "sympy/sympy",
       "number": 11166,
       "title": "Clean up periodic_argument",
       "url": "https://github.com/sympy/sympy/issues/11166",
@@ -2130,102 +2233,6 @@
       "notes": [
         "merged PR(s) #17244 reference this (may be partly fixed)",
         "1 earlier attempt(s) closed: #10729"
-      ]
-    },
-    {
-      "repo": "sympy/sympy",
-      "number": 10456,
-      "title": "Reorganize documentation to separate API references from prose.",
-      "url": "https://github.com/sympy/sympy/issues/10456",
-      "created_at": "2016-01-24T16:54:14+00:00",
-      "labels": [
-        "Easy to Fix",
-        "Documentation"
-      ],
-      "assignees": [],
-      "linked_prs": [
-        {
-          "number": 10341,
-          "url": "https://github.com/sympy/sympy/pull/10341",
-          "state": "MERGED",
-          "author": "tokencolour",
-          "repo": "sympy/sympy",
-          "created_at": "2015-12-31T10:19:38+00:00",
-          "updated_at": "2016-01-27T03:48:39+00:00",
-          "is_draft": false
-        },
-        {
-          "number": 28550,
-          "url": "https://github.com/sympy/sympy/pull/28550",
-          "state": "CLOSED",
-          "author": "FazeelUsmani",
-          "repo": "sympy/sympy",
-          "created_at": "2025-11-05T16:41:30+00:00",
-          "updated_at": "2025-11-11T09:37:51+00:00",
-          "is_draft": false
-        }
-      ],
-      "comments": 11,
-      "status": "claimed",
-      "reason": "claimed by @yasirgitub 17 days ago: \"Hi! Is this documentation reorganization issue still open f\u2026\"",
-      "notes": [
-        "merged PR(s) #10341 reference this (may be partly fixed)",
-        "1 earlier attempt(s) closed: #28550",
-        "2 people asked to work on it"
-      ]
-    },
-    {
-      "repo": "sympy/sympy",
-      "number": 10070,
-      "title": "Vector package needs printers",
-      "url": "https://github.com/sympy/sympy/issues/10070",
-      "created_at": "2015-10-29T16:58:25+00:00",
-      "labels": [
-        "Easy to Fix",
-        "printing",
-        "vector"
-      ],
-      "assignees": [],
-      "linked_prs": [
-        {
-          "number": 10059,
-          "url": "https://github.com/sympy/sympy/pull/10059",
-          "state": "MERGED",
-          "author": "SilentFlame",
-          "repo": "sympy/sympy",
-          "created_at": "2015-10-28T19:22:15+00:00",
-          "updated_at": "2015-10-29T16:58:33+00:00",
-          "is_draft": false
-        },
-        {
-          "number": 10103,
-          "url": "https://github.com/sympy/sympy/pull/10103",
-          "state": "CLOSED",
-          "author": "manipalsingh013",
-          "repo": "sympy/sympy",
-          "created_at": "2015-11-02T23:24:03+00:00",
-          "updated_at": "2015-12-17T17:42:05+00:00",
-          "is_draft": false
-        },
-        {
-          "number": 10116,
-          "url": "https://github.com/sympy/sympy/pull/10116",
-          "state": "OPEN",
-          "author": "kevalds51",
-          "repo": "sympy/sympy",
-          "created_at": "2015-11-04T19:25:56+00:00",
-          "updated_at": "2022-10-26T18:40:03+00:00",
-          "is_draft": false
-        }
-      ],
-      "comments": 10,
-      "status": "claimed",
-      "reason": "claimed by @yasirgitub 17 days ago: \"Hi! Is this still open? I'm a new contributor and would lov\u2026\"",
-      "notes": [
-        "merged PR(s) #10059 reference this (may be partly fixed)",
-        "1 earlier attempt(s) closed: #10103",
-        "@kevalds51 released it 133 months ago",
-        "2 people asked to work on it"
       ]
     },
     {
@@ -2418,7 +2425,7 @@
       ],
       "comments": 10,
       "status": "claimed",
-      "reason": "open PR #31431 by @pethapixels-create, 17h ago",
+      "reason": "open PR #31431 by @pethapixels-create, 18h ago",
       "notes": [
         "merged PR(s) #7297 reference this (may be partly fixed)",
         "2 earlier attempt(s) closed: #10267, #29543"
