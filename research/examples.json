@@ -1,0 +1,210 @@
+{
+ "soft_intent": [
+  {
+   "url": "https://github.com/react/react/issues/24283#issuecomment-1096053436",
+   "text": "I'd like to take it, if it's possible."
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-824103933",
+   "text": "@gaearon I can have a look at this"
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-1277436805",
+   "text": "hi, I want to work on any good first issue but cannot find any unassigned isue, can anyone help with it?"
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-1550385813",
+   "text": "Hello @gzzo, I'm here first time and would like to contribute this project."
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-2002352521",
+   "text": "Hello , I'm here for the first time and would like to contribute this project."
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-2948485219",
+   "text": "Hi, I\u2019d like to work on this issue. Thanks!"
+  }
+ ],
+ "question_only": [
+  {
+   "url": "https://github.com/react/react/issues/24283#issuecomment-1135368366",
+   "text": "any progress?"
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-2568247915",
+   "text": "any updates?"
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-2606570636",
+   "text": "any updates? same issue in browser Firefox 127.0 and react@18.2.0"
+  },
+  {
+   "url": "https://github.com/react/react/issues/20061#issuecomment-715798960",
+   "text": "Hi, is this issue still open for contribution, I am new to the open-source community and looking forward to opportunities to contribute. Thanks in advance!"
+  },
+  {
+   "url": "https://github.com/react/react/issues/20061#issuecomment-744220698",
+   "text": "Is this issue fixed?"
+  },
+  {
+   "url": "https://github.com/react/react/issues/18843#issuecomment-631083026",
+   "text": "Hey @sktguha! Just following up to see if there's been any progress on this issue. Still working on it? If not, that's okay too. I can un-assign it. :smile:"
+  }
+ ],
+ "progress": [
+  {
+   "url": "https://github.com/react/react/issues/25228#issuecomment-1245969453",
+   "text": "@lunaruan Created PR for this issue https://github.com/facebook/react/pull/25257"
+  },
+  {
+   "url": "https://github.com/react/react/issues/14362#issuecomment-457150560",
+   "text": "I've opened a PR with a possible solution on top of the awesome work @LosYear did. Thanks!"
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/5354#issuecomment-4458877612",
+   "text": "I've done a PR #8198 for this issue. I have made some changes in arrow_writer.py. Please let me know if everything sits okay."
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/5046#issuecomment-1282018604",
+   "text": "@mariosasko Some tests failed (see my PR). Any thoughts on that?"
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/5075#issuecomment-1268547262",
+   "text": "@mariosasko I've raised a PR #5076 against this issue. Please help to review. Thanks."
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/4917#issuecomment-1233872090",
+   "text": "Hi @daspartho I\u2019ve opened a PR #4919 I don\u2019t think there\u2019s much left to do"
+  }
+ ],
+ "ask": [
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-1644967393",
+   "text": "Hello, this is going to be my first contribution and also it's a good first issue. I am exciting to work on it. Can u assign this task to me @gzzo"
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-2565171118",
+   "text": "I would like to work on this issue. Could you please assign it to me?"
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-2906781444",
+   "text": "Is this issue still open to contributors? If yes, may I work on it? Are there any contribution guidelines or community channels I should know about?"
+  },
+  {
+   "url": "https://github.com/react/react/issues/17355#issuecomment-2988953742",
+   "text": "I'd like to investigate this issue. Please assign it to me if no body is actively working on it"
+  },
+  {
+   "url": "https://github.com/react/react/issues/24358#issuecomment-1444994937",
+   "text": "hi there is the issue resloved or still there can you assign me the task if in case not done"
+  },
+  {
+   "url": "https://github.com/react/react/issues/29674#issuecomment-2160752477",
+   "text": "can i give it a try?"
+  }
+ ],
+ "declaration": [
+  {
+   "url": "https://github.com/react/react/issues/10085#issuecomment-312747162",
+   "text": "Hey, @sebmarkbage I'm trying to work on it. I'll probably have some questions, but overall it looks manageable."
+  },
+  {
+   "url": "https://github.com/react/react/issues/10085#issuecomment-427578097",
+   "text": "I can work on this issue, if it's still open. Please let me know"
+  },
+  {
+   "url": "https://github.com/react/react/issues/24279#issuecomment-1089273242",
+   "text": "I will work on this."
+  },
+  {
+   "url": "https://github.com/react/react/issues/16469#issuecomment-600170269",
+   "text": "@bvaughn No worries. I'll spend some time over this weekend so I can try and get this figured out. I'll update you again when I have more info. Thanks!"
+  },
+  {
+   "url": "https://github.com/react/react/issues/16469#issuecomment-842810663",
+   "text": "Great to hear! Looking forward to this feature \ud83d\udc4d . I'll take a look @bvaughn, thankyou!"
+  },
+  {
+   "url": "https://github.com/react/react/issues/24096#issuecomment-1087288155",
+   "text": "hey is this issue still open so that i can work on it , pls help i am new to open source"
+  }
+ ],
+ "question_with_intent": [
+  {
+   "url": "https://github.com/react/react/issues/24358#issuecomment-1128003858",
+   "text": "Is this issue still available? I'd like to to take a look into it if possible :)"
+  },
+  {
+   "url": "https://github.com/react/react/issues/29674#issuecomment-2149171892",
+   "text": "Is this issue resolved ? If not i want to work on it"
+  },
+  {
+   "url": "https://github.com/react/react/issues/26352#issuecomment-1499265020",
+   "text": "is it still open if yes i want to work on this"
+  },
+  {
+   "url": "https://github.com/react/react/issues/20117#issuecomment-721307675",
+   "text": "Is anybody working on this issue? I will love to take it."
+  },
+  {
+   "url": "https://github.com/react/react/issues/20061#issuecomment-735254570",
+   "text": "Hi, is this issue still open for contribution as I intend to work on this?"
+  },
+  {
+   "url": "https://github.com/react/react/issues/19020#issuecomment-678034984",
+   "text": "Hi! Is this issue still open and available? I would be happy to take it up if no one is working on it ATM. Thanks"
+  }
+ ],
+ "question_then_claim": [
+  {
+   "url": "https://github.com/huggingface/transformers/issues/30718#issuecomment-2615684725",
+   "text": "Hello @nileshkokane01 @NielsRogge , any update on this ? Thank you"
+  },
+  {
+   "url": "https://github.com/huggingface/transformers/issues/20815#issuecomment-1746166074",
+   "text": "Any update on this?"
+  },
+  {
+   "url": "https://github.com/huggingface/transformers/issues/20055#issuecomment-1599632552",
+   "text": "Hi. Is ALBERT still available?"
+  },
+  {
+   "url": "https://github.com/matplotlib/matplotlib/issues/28750#issuecomment-2625012847",
+   "text": "@ammar-quzi Hello does Second task still open ?? pls let me know am looking for good first issue."
+  },
+  {
+   "url": "https://github.com/matplotlib/matplotlib/issues/22338#issuecomment-1535866883",
+   "text": "Hi all, is it still open?"
+  },
+  {
+   "url": "https://github.com/microsoft/vscode/issues/151151#issuecomment-1207459093",
+   "text": "is this issue still open?"
+  }
+ ],
+ "command": [
+  {
+   "url": "https://github.com/huggingface/datasets/issues/5806#issuecomment-4961325140",
+   "text": "#self-assign"
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/5806#issuecomment-5265850204",
+   "text": "#self-assign"
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/5354#issuecomment-4945726630",
+   "text": "#self-assign"
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/5354#issuecomment-5504057519",
+   "text": "Hi! Opening a PR for this issue. Switches `path_or_paths` annotations to `Sequence` for mypy covariance compatibility. #self-assign"
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/4709#issuecomment-1324980344",
+   "text": "#self-assign"
+  },
+  {
+   "url": "https://github.com/huggingface/datasets/issues/4709#issuecomment-1597785441",
+   "text": "#self-assign"
+  }
+ ]
+}

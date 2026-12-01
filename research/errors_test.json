@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/26927#issuecomment-2273855241",
+  "body": "PR https://github.com/scikit-learn/scikit-learn/pull/29636# takes care of examples/linear_model/plot_ransac.py"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/3846#issuecomment-541302849",
+  "body": "I'm on `feature_extraction.text.TfidfTransformer`. Wish me good luck!"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/microsoft/vscode/issues/198975#issuecomment-1826299999",
+  "body": "Hi @lszomoru , it would be great if I could work on this as my first open source contribution. I have done some initial analysis and looks like this is where the issue is https://github.com/microsoft/"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/react/react/issues/19726#issuecomment-683394817",
+  "body": "@gaearon I could give a shot on this!"
+ },
+ {
+  "kind": "FP",
+  "gold": "release",
+  "pred": "claim",
+  "category": "declaration",
+  "evidence": "working on",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/14312#issuecomment-524578425",
+  "body": "working on AdaBoostClassifier, [base_estimator_] Update: was already fixed in https://github.com/scikit-learn/scikit-learn/pull/14477"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/numpy/numpy/issues/1468#issuecomment-1186239009",
+  "body": "PR is in preparation. Intended behavior: * `numpy.asarray(..., dtype=X)` always produces an object with [type](https://numpy.org/devdocs/reference/arrays.scalars.html#built-in-scalar-types) as specifi"
+ },
+ {
+  "kind": "FP",
+  "gold": "none",
+  "pred": "claim",
+  "category": "soft_intent",
+  "evidence": "i'll try",
+  "url": "https://github.com/react/react/issues/16485#issuecomment-535668171",
+  "body": "sounds good, I'll try that tonight."
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/microsoft/vscode/issues/214481#issuecomment-2379729523",
+  "body": "Hey @bpasero I have it working in a rough state (no tests, no settings). Where would I create the new setting? I can't find any settings for speech, would it be chat setting?"
+ },
+ {
+  "kind": "FP",
+  "gold": "none",
+  "pred": "claim",
+  "category": "ask",
+  "evidence": "please assign me",
+  "url": "https://github.com/microsoft/vscode/issues/175763#issuecomment-1483964113",
+  "body": "Hey, @connor4312 I am new to programming and use vs code for my projects. I would love to contribute to this project. But I don't know much programming currently learning OOP in java. Please assign me"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/14312#issuecomment-579272806",
+  "body": "A group of data science majors and I will begin working on the BayesianRidge, [X_offset_, X_scale_] attribute documentation."
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/9827#issuecomment-334978668",
+  "body": "Pushed a PR #9883. Please take a look @jnothman"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/24862#issuecomment-1343244348",
+  "body": "Hi all, working on [metrics.confusion_matrix](https://scikit-learn.org/dev/modules/generated/sklearn.metrics.confusion_matrix.html#sklearn.metrics.confusion_matrix)"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/20308#issuecomment-869028885",
+  "body": "@mattnp and I are starting off with the `StandardScaler`"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/30621#issuecomment-2724013031",
+  "body": "Hello @StefanieSenger , thank you for your confirmation. May I know below are available? plot_iris_svc.py plot_kde_1d.py plot_set_output.py"
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/scikit-learn/scikit-learn/issues/21350#issuecomment-983955827",
+  "body": "I am working on sklearn.linear_model._ridge.ridge_regression . Thank you."
+ },
+ {
+  "kind": "FN",
+  "gold": "claim",
+  "pred": "none",
+  "category": "",
+  "evidence": "",
+  "url": "https://github.com/react/react/issues/18010#issuecomment-592086053",
+  "body": "heads up was a little sick the past couple of weeks but will be looking into getting a pr in by end of week"
+ }
+]

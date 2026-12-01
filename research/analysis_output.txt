@@ -1,0 +1,33 @@
+corpus: 15913 comments, 1562 issues
+first claim/question per person: 3865 (3692 older than 120 days)
+
+| Category | n | has a linked PR by them | ...within 30 days | median days to PR |
+|---|---:|---:|---:|---:|
+| soft_intent | 1352 | 34% | 33% | 1.0 |
+| declaration | 919 | 62% | 62% | 0.1 |
+| ask | 688 | 30% | 29% | 1.1 |
+| progress | 220 | 69% | 67% | 0.2 |
+| command | 181 | 64% | 64% | 0.1 |
+| question_only | 168 | 4% | 4% | 7.7 |
+| question_with_intent | 146 | 16% | 16% | 1.4 |
+| question_then_claim | 18 | 33% | 33% | 1.9 |
+
+Claims made before any PR of theirs: 1293/3288 = 39% went on to open a linked PR
+Days from claim to PR (converted only): p50=0.3 p75=2.5 p90=9.1 p95=14.3
+
+If no PR after d days, chance the claimant still opens one:
+  d=  3: 13.1% still convert  (77% of all eventual PRs already opened by then)
+  d=  7:  7.4% still convert  (88% of all eventual PRs already opened by then)
+  d= 14:  3.3% still convert  (95% of all eventual PRs already opened by then)
+  d= 21:  2.1% still convert  (97% of all eventual PRs already opened by then)
+  d= 30:  1.2% still convert  (98% of all eventual PRs already opened by then)
+  d= 45:  0.8% still convert  (99% of all eventual PRs already opened by then)
+  d= 60:  0.5% still convert  (99% of all eventual PRs already opened by then)
+  d= 90:  0.2% still convert  (100% of all eventual PRs already opened by then)
+
+Issues with a claim: 1156; with two different claimants within 30 days: 444 (38%)
+After a claim that never became a PR, the next person claimed after p25=1 / p50=14 / p75=86 days
+
+Maintainer grants: 272 (240 mature with a target); 37% of targets opened a linked PR. Releases: 52
+
+Assignments (before any PR): 687; 27% led to a PR by the assignee; days to PR p50=0.5 p75=2.2 p90=18.7 p95=149.1

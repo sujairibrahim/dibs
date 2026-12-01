@@ -1,0 +1,78 @@
+{
+  "hand_labeled": {
+    "keyword v0.1 (old)": {
+      "precision": 0.944,
+      "recall": 0.33,
+      "f1": 0.489,
+      "tp": 34,
+      "fp": 2,
+      "fn": 69
+    },
+    "patterns v0.2 (new)": {
+      "precision": 0.968,
+      "recall": 0.874,
+      "f1": 0.918,
+      "tp": 90,
+      "fp": 3,
+      "fn": 13
+    },
+    "patterns v0.2, strong only": {
+      "precision": 0.969,
+      "recall": 0.602,
+      "f1": 0.743,
+      "tp": 62,
+      "fp": 2,
+      "fn": 41
+    },
+    "confusion_new": {
+      "claim->claim": 90,
+      "claim->none": 13,
+      "grant->grant": 1,
+      "grant->none": 3,
+      "none->claim": 2,
+      "none->none": 86,
+      "none->question": 1,
+      "question->question": 2,
+      "release->claim": 1,
+      "release->none": 1
+    }
+  },
+  "weak_labels": {
+    "train": {
+      "n": 855,
+      "old_recall": 0.533,
+      "new_recall": 0.853
+    },
+    "test": {
+      "n": 660,
+      "old_recall": 0.302,
+      "new_recall": 0.773
+    }
+  },
+  "hand_labeled_random_strata": {
+    "keyword v0.1 (old)": {
+      "precision": 0.923,
+      "recall": 0.324,
+      "f1": 0.48,
+      "tp": 12,
+      "fp": 1,
+      "fn": 25
+    },
+    "patterns v0.2 (new)": {
+      "precision": 0.969,
+      "recall": 0.838,
+      "f1": 0.899,
+      "tp": 31,
+      "fp": 1,
+      "fn": 6
+    },
+    "patterns v0.2, strong only": {
+      "precision": 0.957,
+      "recall": 0.595,
+      "f1": 0.733,
+      "tp": 22,
+      "fp": 1,
+      "fn": 15
+    }
+  }
+}

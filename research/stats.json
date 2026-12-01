@@ -1,0 +1,123 @@
+{
+  "n_comments": 15913,
+  "n_issues": 1562,
+  "n_first_signals": 3865,
+  "n_mature": 3692,
+  "releases": 52,
+  "by_category": {
+    "soft_intent": {
+      "n": 1352,
+      "pr_rate": 0.336,
+      "pr_rate_30d": 0.328,
+      "median_days_to_pr": 1.0
+    },
+    "declaration": {
+      "n": 919,
+      "pr_rate": 0.621,
+      "pr_rate_30d": 0.617,
+      "median_days_to_pr": 0.1
+    },
+    "ask": {
+      "n": 688,
+      "pr_rate": 0.302,
+      "pr_rate_30d": 0.294,
+      "median_days_to_pr": 1.1
+    },
+    "progress": {
+      "n": 220,
+      "pr_rate": 0.686,
+      "pr_rate_30d": 0.673,
+      "median_days_to_pr": 0.2
+    },
+    "command": {
+      "n": 181,
+      "pr_rate": 0.635,
+      "pr_rate_30d": 0.635,
+      "median_days_to_pr": 0.1
+    },
+    "question_only": {
+      "n": 168,
+      "pr_rate": 0.036,
+      "pr_rate_30d": 0.036,
+      "median_days_to_pr": 7.7
+    },
+    "question_with_intent": {
+      "n": 146,
+      "pr_rate": 0.164,
+      "pr_rate_30d": 0.158,
+      "median_days_to_pr": 1.4
+    },
+    "question_then_claim": {
+      "n": 18,
+      "pr_rate": 0.333,
+      "pr_rate_30d": 0.333,
+      "median_days_to_pr": 1.9
+    }
+  },
+  "all_claims": {
+    "n": 3288,
+    "pr_rate": 0.393,
+    "latency_days": {
+      "p50": 0.3,
+      "p75": 2.5,
+      "p90": 9.1,
+      "p95": 14.3
+    }
+  },
+  "still_converts_after": {
+    "3": {
+      "p_later_pr": 0.131,
+      "share_of_prs_already_opened": 0.768
+    },
+    "7": {
+      "p_later_pr": 0.074,
+      "share_of_prs_already_opened": 0.876
+    },
+    "14": {
+      "p_later_pr": 0.033,
+      "share_of_prs_already_opened": 0.947
+    },
+    "21": {
+      "p_later_pr": 0.021,
+      "share_of_prs_already_opened": 0.967
+    },
+    "30": {
+      "p_later_pr": 0.012,
+      "share_of_prs_already_opened": 0.981
+    },
+    "45": {
+      "p_later_pr": 0.008,
+      "share_of_prs_already_opened": 0.987
+    },
+    "60": {
+      "p_later_pr": 0.005,
+      "share_of_prs_already_opened": 0.992
+    },
+    "90": {
+      "p_later_pr": 0.003,
+      "share_of_prs_already_opened": 0.996
+    }
+  },
+  "issues_with_claims": 1156,
+  "issues_with_collision_30d": 444,
+  "days_until_next_claim_after_unconverted_claim": {
+    "p50": 14,
+    "p25": 1,
+    "p75": 86
+  },
+  "grants": {
+    "n": 272,
+    "n_mature_with_target": 240,
+    "target_opened_pr": 0.367
+  },
+  "assignments": {
+    "n": 687,
+    "pr_rate": 0.269,
+    "latency_days": {
+      "p50": 0.5,
+      "p75": 2.2,
+      "p90": 18.7,
+      "p95": 149.1
+    }
+  }
+}
