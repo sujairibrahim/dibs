@@ -1,0 +1,13 @@
+{
+  "repo": "fastapi/fastapi",
+  "labels": [
+    "good first issue"
+  ],
+  "classifier": "keyword",
+  "counts": {
+    "free": 0,
+    "claimed": 0,
+    "stale": 0
+  },
+  "issues": []
+}

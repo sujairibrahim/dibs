@@ -1,0 +1,2573 @@
+{
+  "repo": "sympy/sympy",
+  "labels": [
+    "Easy to Fix",
+    "good first issue"
+  ],
+  "classifier": "keyword",
+  "counts": {
+    "free": 6,
+    "claimed": 18,
+    "stale": 20
+  },
+  "issues": [
+    {
+      "repo": "sympy/sympy",
+      "number": 23161,
+      "title": "misc nits",
+      "url": "https://github.com/sympy/sympy/issues/23161",
+      "created_at": "2022-02-24T14:50:49+00:00",
+      "labels": [
+        "good first issue"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 23220,
+          "url": "https://github.com/sympy/sympy/pull/23220",
+          "state": "MERGED",
+          "author": "gjain-7",
+          "repo": "sympy/sympy",
+          "created_at": "2022-03-09T04:52:02+00:00",
+          "updated_at": "2022-10-13T03:22:56+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30595,
+          "url": "https://github.com/sympy/sympy/pull/30595",
+          "state": "CLOSED",
+          "author": "sumit-chaubey-dev",
+          "repo": "sympy/sympy",
+          "created_at": "2026-09-26T10:11:57+00:00",
+          "updated_at": "2026-10-01T00:04:10+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 1,
+      "status": "free",
+      "reason": "no claim, but check the merged PR first",
+      "notes": [
+        "merged PR(s) #23220 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #30595"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 12910,
+      "title": "Run the tests with the cache off",
+      "url": "https://github.com/sympy/sympy/issues/12910",
+      "created_at": "2017-07-08T01:10:06+00:00",
+      "labels": [
+        "Easy to Fix",
+        "core.cache"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 17704,
+          "url": "https://github.com/sympy/sympy/pull/17704",
+          "state": "MERGED",
+          "author": "oscarbenjamin",
+          "repo": "sympy/sympy",
+          "created_at": "2019-10-05T16:28:47+00:00",
+          "updated_at": "2020-01-09T01:54:54+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 17805,
+          "url": "https://github.com/sympy/sympy/pull/17805",
+          "state": "MERGED",
+          "author": "oscarbenjamin",
+          "repo": "sympy/sympy",
+          "created_at": "2019-10-26T20:19:21+00:00",
+          "updated_at": "2020-01-09T01:56:07+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 35,
+      "status": "free",
+      "reason": "no claim, but check the merged PR first",
+      "notes": [
+        "merged PR(s) #17704, #17805 reference this (may be partly fixed)"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6271,
+      "title": "KroneckerDelta contains secondquant-specific stuff",
+      "url": "https://github.com/sympy/sympy/issues/6271",
+      "created_at": "2012-03-21T17:34:55+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug",
+        "physics.quantum"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 29931,
+          "url": "https://github.com/sympy/sympy/pull/29931",
+          "state": "CLOSED",
+          "author": "vaibhav-patel",
+          "repo": "sympy/sympy",
+          "created_at": "2026-06-22T21:20:36+00:00",
+          "updated_at": "2026-11-12T16:10:42+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 8,
+      "status": "free",
+      "reason": "no assignee, open PR or claim comment",
+      "notes": [
+        "1 earlier attempt(s) closed: #29931"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 5916,
+      "title": "Make sure all the built-in __methods__ are defined",
+      "url": "https://github.com/sympy/sympy/issues/5916",
+      "created_at": "2011-11-02T10:45:00+00:00",
+      "labels": [
+        "Easy to Fix",
+        "core",
+        "imported",
+        "Bug"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 20064,
+          "url": "https://github.com/sympy/sympy/pull/20064",
+          "state": "MERGED",
+          "author": "eric-wieser",
+          "repo": "sympy/sympy",
+          "created_at": "2020-09-09T18:11:41+00:00",
+          "updated_at": "2020-09-10T15:36:52+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 16,
+      "status": "free",
+      "reason": "no claim, but check the merged PR first",
+      "notes": [
+        "merged PR(s) #20064 reference this (may be partly fixed)"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 5899,
+      "title": "Flesh out the SymPy Papers wiki page",
+      "url": "https://github.com/sympy/sympy/issues/5899",
+      "created_at": "2011-10-27T09:04:54+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug",
+        "Uncategorised"
+      ],
+      "assignees": [],
+      "linked_prs": [],
+      "comments": 18,
+      "status": "free",
+      "reason": "no assignee, open PR or claim comment",
+      "notes": []
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 5113,
+      "title": "use ordered_iter or iterable instead of checking for literal container",
+      "url": "https://github.com/sympy/sympy/issues/5113",
+      "created_at": "2010-08-10T19:35:55+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 7431,
+          "url": "https://github.com/sympy/sympy/pull/7431",
+          "state": "CLOSED",
+          "author": "debugger22",
+          "repo": "sympy/sympy",
+          "created_at": "2014-04-23T19:47:58+00:00",
+          "updated_at": "2014-07-18T03:45:18+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 7451,
+          "url": "https://github.com/sympy/sympy/pull/7451",
+          "state": "MERGED",
+          "author": "smichr",
+          "repo": "sympy/sympy",
+          "created_at": "2014-04-28T15:33:24+00:00",
+          "updated_at": "2014-06-30T13:08:34+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 21941,
+          "url": "https://github.com/sympy/sympy/pull/21941",
+          "state": "MERGED",
+          "author": "mkoeppe",
+          "repo": "sympy/sympy",
+          "created_at": "2021-08-25T02:47:38+00:00",
+          "updated_at": "2021-08-31T17:10:45+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 22,
+      "status": "free",
+      "reason": "no claim, but check the merged PR first",
+      "notes": [
+        "merged PR(s) #7451, #21941 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #7431"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 18081,
+      "title": "Incorrect result for Intersection; `diophantine` should handle simple cases with no solutions",
+      "url": "https://github.com/sympy/sympy/issues/18081",
+      "created_at": "2019-12-19T16:10:48+00:00",
+      "labels": [
+        "Easy to Fix",
+        "sets"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 18200,
+          "url": "https://github.com/sympy/sympy/pull/18200",
+          "state": "MERGED",
+          "author": "gschintgen",
+          "repo": "sympy/sympy",
+          "created_at": "2020-01-01T22:13:06+00:00",
+          "updated_at": "2020-01-04T21:37:33+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 21801,
+          "url": "https://github.com/sympy/sympy/pull/21801",
+          "state": "OPEN",
+          "author": "praneethratna",
+          "repo": "sympy/sympy",
+          "created_at": "2021-07-30T13:18:08+00:00",
+          "updated_at": "2022-10-26T22:12:54+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 22315,
+          "url": "https://github.com/sympy/sympy/pull/22315",
+          "state": "CLOSED",
+          "author": "AdvaitPote",
+          "repo": "sympy/sympy",
+          "created_at": "2021-10-18T17:51:33+00:00",
+          "updated_at": "2021-10-19T07:08:22+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28586,
+          "url": "https://github.com/sympy/sympy/pull/28586",
+          "state": "OPEN",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-11T11:24:19+00:00",
+          "updated_at": "2026-02-15T09:40:41+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28587,
+          "url": "https://github.com/sympy/sympy/pull/28587",
+          "state": "CLOSED",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-11T15:32:55+00:00",
+          "updated_at": "2025-11-11T15:44:17+00:00",
+          "is_draft": true
+        },
+        {
+          "number": 28859,
+          "url": "https://github.com/sympy/sympy/pull/28859",
+          "state": "OPEN",
+          "author": "3brooms",
+          "repo": "sympy/sympy",
+          "created_at": "2025-12-30T09:30:41+00:00",
+          "updated_at": "2026-01-10T10:57:48+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29412,
+          "url": "https://github.com/sympy/sympy/pull/29412",
+          "state": "OPEN",
+          "author": "Adarshsharath",
+          "repo": "sympy/sympy",
+          "created_at": "2026-03-14T17:50:38+00:00",
+          "updated_at": "2026-03-19T13:12:30+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31304,
+          "url": "https://github.com/sympy/sympy/pull/31304",
+          "state": "CLOSED",
+          "author": "raman118",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-24T12:04:23+00:00",
+          "updated_at": "2026-11-28T15:13:45+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 9,
+      "status": "stale",
+      "reason": "open PR #29412 by @Adarshsharath looks abandoned (last activity 8 months ago)",
+      "notes": [
+        "merged PR(s) #18200 reference this (may be partly fixed)",
+        "3 earlier attempt(s) closed: #22315, #28587, #31304"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 15166,
+      "title": "Don't change the case of autolev variables",
+      "url": "https://github.com/sympy/sympy/issues/15166",
+      "created_at": "2018-08-29T18:49:23+00:00",
+      "labels": [
+        "Easy to Fix",
+        "physics.mechanics",
+        "parsing"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 16580,
+          "url": "https://github.com/sympy/sympy/pull/16580",
+          "state": "CLOSED",
+          "author": "vorabrijesh",
+          "repo": "sympy/sympy",
+          "created_at": "2019-04-07T10:50:00+00:00",
+          "updated_at": "2026-11-09T19:29:13+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 16584,
+          "url": "https://github.com/sympy/sympy/pull/16584",
+          "state": "CLOSED",
+          "author": "Sc0rpi0n101",
+          "repo": "sympy/sympy",
+          "created_at": "2019-04-07T14:16:55+00:00",
+          "updated_at": "2019-04-14T11:19:42+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26441,
+          "url": "https://github.com/sympy/sympy/pull/26441",
+          "state": "OPEN",
+          "author": "aquazod",
+          "repo": "sympy/sympy",
+          "created_at": "2024-04-02T04:47:44+00:00",
+          "updated_at": "2026-02-15T15:46:45+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 15,
+      "status": "stale",
+      "reason": "open PR #26441 by @aquazod looks abandoned (last activity 9 months ago)",
+      "notes": [
+        "2 earlier attempt(s) closed: #16580, #16584",
+        "3 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 13520,
+      "title": "To see issues good to start with, click \"Easy to Fix\" \ud83e\udc6a",
+      "url": "https://github.com/sympy/sympy/issues/13520",
+      "created_at": "2017-10-23T07:07:35+00:00",
+      "labels": [
+        "Easy to Fix",
+        "good first issue"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 29945,
+          "url": "https://github.com/sympy/sympy/pull/29945",
+          "state": "CLOSED",
+          "author": "mothman01",
+          "repo": "sympy/sympy",
+          "created_at": "2026-06-24T17:51:37+00:00",
+          "updated_at": "2026-06-24T20:22:23+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 6,
+      "status": "stale",
+      "reason": "claimed by @tosalonijain 110 months ago, no open PR",
+      "notes": [
+        "1 earlier attempt(s) closed: #29945"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 12602,
+      "title": "count_roots is extremely slow with Python ground types",
+      "url": "https://github.com/sympy/sympy/issues/12602",
+      "created_at": "2017-04-29T00:00:20+00:00",
+      "labels": [
+        "Easy to Fix",
+        "polys",
+        "Performance"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 12644,
+          "url": "https://github.com/sympy/sympy/pull/12644",
+          "state": "MERGED",
+          "author": "jksuom",
+          "repo": "sympy/sympy",
+          "created_at": "2017-05-16T04:56:07+00:00",
+          "updated_at": "2017-05-20T06:40:29+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 12656,
+          "url": "https://github.com/sympy/sympy/pull/12656",
+          "state": "MERGED",
+          "author": "asmeurer",
+          "repo": "sympy/sympy",
+          "created_at": "2017-05-19T20:48:16+00:00",
+          "updated_at": "2017-06-28T16:53:12+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26037,
+          "url": "https://github.com/sympy/sympy/pull/26037",
+          "state": "CLOSED",
+          "author": "Ravindu-Hirimuthugoda",
+          "repo": "sympy/sympy",
+          "created_at": "2024-01-02T17:28:21+00:00",
+          "updated_at": "2024-01-03T16:53:00+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30358,
+          "url": "https://github.com/sympy/sympy/pull/30358",
+          "state": "CLOSED",
+          "author": "ayushsaini1-1",
+          "repo": "sympy/sympy",
+          "created_at": "2026-08-28T11:05:31+00:00",
+          "updated_at": "2026-11-07T20:25:10+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 24,
+      "status": "stale",
+      "reason": "claimed by @MohamedElhagry 33 months ago, no open PR",
+      "notes": [
+        "merged PR(s) #12644, #12656 reference this (may be partly fixed)",
+        "2 earlier attempt(s) closed: #26037, #30358",
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 12463,
+      "title": "dummify argument in lambdify should be smarter",
+      "url": "https://github.com/sympy/sympy/issues/12463",
+      "created_at": "2017-03-30T22:22:29+00:00",
+      "labels": [
+        "Easy to Fix",
+        "utilities.lambdify",
+        "codegen"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 11457,
+          "url": "https://github.com/sympy/sympy/pull/11457",
+          "state": "CLOSED",
+          "author": "moorepants",
+          "repo": "sympy/sympy",
+          "created_at": "2016-08-01T07:46:34+00:00",
+          "updated_at": "2026-06-06T18:52:28+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 12468,
+          "url": "https://github.com/sympy/sympy/pull/12468",
+          "state": "CLOSED",
+          "author": "mohit3011",
+          "repo": "sympy/sympy",
+          "created_at": "2017-03-31T22:13:28+00:00",
+          "updated_at": "2020-01-17T18:47:19+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 14691,
+          "url": "https://github.com/sympy/sympy/pull/14691",
+          "state": "MERGED",
+          "author": "caley",
+          "repo": "sympy/sympy",
+          "created_at": "2018-05-03T06:18:08+00:00",
+          "updated_at": "2018-05-11T00:17:33+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 14713,
+          "url": "https://github.com/sympy/sympy/pull/14713",
+          "state": "MERGED",
+          "author": "caley",
+          "repo": "sympy/sympy",
+          "created_at": "2018-05-13T12:39:38+00:00",
+          "updated_at": "2018-09-01T12:08:21+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 23723,
+          "url": "https://github.com/sympy/sympy/pull/23723",
+          "state": "CLOSED",
+          "author": "cocolato",
+          "repo": "sympy/sympy",
+          "created_at": "2022-07-04T14:42:18+00:00",
+          "updated_at": "2022-07-19T16:07:06+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 27804,
+          "url": "https://github.com/sympy/sympy/pull/27804",
+          "state": "CLOSED",
+          "author": "voyager-jhk",
+          "repo": "sympy/sympy",
+          "created_at": "2025-03-21T17:02:25+00:00",
+          "updated_at": "2025-04-14T11:46:23+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29614,
+          "url": "https://github.com/sympy/sympy/pull/29614",
+          "state": "OPEN",
+          "author": "vasanthkumargr",
+          "repo": "sympy/sympy",
+          "created_at": "2026-03-30T12:29:55+00:00",
+          "updated_at": "2026-03-30T16:02:50+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 18,
+      "status": "stale",
+      "reason": "open PR #29614 by @vasanthkumargr looks abandoned (last activity 8 months ago)",
+      "notes": [
+        "merged PR(s) #14691, #14713 reference this (may be partly fixed)",
+        "4 earlier attempt(s) closed: #11457, #12468, #23723, #27804",
+        "3 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 12267,
+      "title": "Codegen: sign function in Fortran",
+      "url": "https://github.com/sympy/sympy/issues/12267",
+      "created_at": "2017-03-07T20:26:06+00:00",
+      "labels": [
+        "Easy to Fix",
+        "codegen"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 12298,
+          "url": "https://github.com/sympy/sympy/pull/12298",
+          "state": "CLOSED",
+          "author": "SatyaPrakashDwibedi",
+          "repo": "sympy/sympy",
+          "created_at": "2017-03-12T17:22:26+00:00",
+          "updated_at": "2017-03-14T12:27:54+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 12307,
+          "url": "https://github.com/sympy/sympy/pull/12307",
+          "state": "MERGED",
+          "author": "SatyaPrakashDwibedi",
+          "repo": "sympy/sympy",
+          "created_at": "2017-03-14T05:25:07+00:00",
+          "updated_at": "2017-03-15T00:10:48+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 12351,
+          "url": "https://github.com/sympy/sympy/pull/12351",
+          "state": "CLOSED",
+          "author": "SatyaPrakashDwibedi",
+          "repo": "sympy/sympy",
+          "created_at": "2017-03-19T02:38:36+00:00",
+          "updated_at": "2019-09-30T19:13:05+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 12357,
+          "url": "https://github.com/sympy/sympy/pull/12357",
+          "state": "CLOSED",
+          "author": "bjodah",
+          "repo": "sympy/sympy",
+          "created_at": "2017-03-19T15:05:04+00:00",
+          "updated_at": "2017-12-07T16:19:30+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29610,
+          "url": "https://github.com/sympy/sympy/pull/29610",
+          "state": "OPEN",
+          "author": "vasanthkumargr",
+          "repo": "sympy/sympy",
+          "created_at": "2026-03-30T11:04:18+00:00",
+          "updated_at": "2026-03-30T12:32:18+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 33,
+      "status": "stale",
+      "reason": "open PR #29610 by @vasanthkumargr looks abandoned (last activity 8 months ago)",
+      "notes": [
+        "merged PR(s) #12307 reference this (may be partly fixed)",
+        "3 earlier attempt(s) closed: #12298, #12351, #12357"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 11345,
+      "title": "Add Support for ellipsis in slicing matrices.",
+      "url": "https://github.com/sympy/sympy/issues/11345",
+      "created_at": "2016-07-04T20:07:12+00:00",
+      "labels": [
+        "Easy to Fix",
+        "matrices"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 11392,
+          "url": "https://github.com/sympy/sympy/pull/11392",
+          "state": "CLOSED",
+          "author": "arihantparsoya",
+          "repo": "sympy/sympy",
+          "created_at": "2016-07-13T20:11:42+00:00",
+          "updated_at": "2023-07-22T16:23:13+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 13773,
+          "url": "https://github.com/sympy/sympy/pull/13773",
+          "state": "MERGED",
+          "author": "abhigyank",
+          "repo": "sympy/sympy",
+          "created_at": "2017-12-19T10:44:38+00:00",
+          "updated_at": "2017-12-27T02:57:14+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 13797,
+          "url": "https://github.com/sympy/sympy/pull/13797",
+          "state": "CLOSED",
+          "author": "arighnac",
+          "repo": "sympy/sympy",
+          "created_at": "2017-12-26T08:16:11+00:00",
+          "updated_at": "2019-06-11T19:34:57+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 20595,
+          "url": "https://github.com/sympy/sympy/pull/20595",
+          "state": "CLOSED",
+          "author": "nickcotton89",
+          "repo": "sympy/sympy",
+          "created_at": "2020-12-13T05:58:26+00:00",
+          "updated_at": "2022-07-06T02:14:37+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29735,
+          "url": "https://github.com/sympy/sympy/pull/29735",
+          "state": "OPEN",
+          "author": "getharshil",
+          "repo": "sympy/sympy",
+          "created_at": "2026-05-03T17:53:08+00:00",
+          "updated_at": "2026-05-04T10:42:42+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 12,
+      "status": "stale",
+      "reason": "open PR #29735 by @getharshil looks abandoned (last activity 7 months ago)",
+      "notes": [
+        "merged PR(s) #13773 reference this (may be partly fixed)",
+        "3 earlier attempt(s) closed: #11392, #13797, #20595",
+        "6 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 11024,
+      "title": "dsolve should allow to pass in iterator for arbitrary constants",
+      "url": "https://github.com/sympy/sympy/issues/11024",
+      "created_at": "2016-04-18T18:42:29+00:00",
+      "labels": [
+        "Easy to Fix",
+        "solvers.dsolve"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 11040,
+          "url": "https://github.com/sympy/sympy/pull/11040",
+          "state": "OPEN",
+          "author": "certik",
+          "repo": "sympy/sympy",
+          "created_at": "2016-04-20T22:19:01+00:00",
+          "updated_at": "2022-10-26T18:40:17+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 16012,
+          "url": "https://github.com/sympy/sympy/pull/16012",
+          "state": "MERGED",
+          "author": "oscarbenjamin",
+          "repo": "sympy/sympy",
+          "created_at": "2019-02-17T12:34:59+00:00",
+          "updated_at": "2019-03-06T22:19:12+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30857,
+          "url": "https://github.com/sympy/sympy/pull/30857",
+          "state": "CLOSED",
+          "author": "VaishnaviMishra9",
+          "repo": "sympy/sympy",
+          "created_at": "2026-10-27T03:54:39+00:00",
+          "updated_at": "2026-11-21T18:02:50+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31228,
+          "url": "https://github.com/sympy/sympy/pull/31228",
+          "state": "MERGED",
+          "author": "VaishnaviMishra9",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-21T13:14:12+00:00",
+          "updated_at": "2026-11-22T03:58:15+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 11,
+      "status": "stale",
+      "reason": "open PR #11040 by @certik looks abandoned (last activity 49 months ago)",
+      "notes": [
+        "merged PR(s) #16012, #31228 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #30857",
+        "4 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 10243,
+      "title": "Run the examples during automated testing or at release",
+      "url": "https://github.com/sympy/sympy/issues/10243",
+      "created_at": "2015-12-11T19:12:21+00:00",
+      "labels": [
+        "Easy to Fix"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 10316,
+          "url": "https://github.com/sympy/sympy/pull/10316",
+          "state": "MERGED",
+          "author": "tokencolour",
+          "repo": "sympy/sympy",
+          "created_at": "2015-12-25T17:34:11+00:00",
+          "updated_at": "2015-12-27T05:37:19+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28551,
+          "url": "https://github.com/sympy/sympy/pull/28551",
+          "state": "CLOSED",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-05T16:59:33+00:00",
+          "updated_at": "2025-11-11T09:37:48+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 11,
+      "status": "stale",
+      "reason": "claimed by @tokencolour 133 months ago, no open PR",
+      "notes": [
+        "merged PR(s) #10316 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #28551"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 10190,
+      "title": "Make atan work with rs_series",
+      "url": "https://github.com/sympy/sympy/issues/10190",
+      "created_at": "2015-12-03T05:54:36+00:00",
+      "labels": [
+        "Easy to Fix",
+        "ringseries"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 10320,
+          "url": "https://github.com/sympy/sympy/pull/10320",
+          "state": "OPEN",
+          "author": "tokencolour",
+          "repo": "sympy/sympy",
+          "created_at": "2015-12-26T14:25:29+00:00",
+          "updated_at": "2022-10-26T18:40:08+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 13657,
+          "url": "https://github.com/sympy/sympy/pull/13657",
+          "state": "CLOSED",
+          "author": "Krashcan",
+          "repo": "sympy/sympy",
+          "created_at": "2017-12-01T07:31:02+00:00",
+          "updated_at": "2017-12-01T12:23:21+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 13660,
+          "url": "https://github.com/sympy/sympy/pull/13660",
+          "state": "CLOSED",
+          "author": "Krashcan",
+          "repo": "sympy/sympy",
+          "created_at": "2017-12-01T12:20:47+00:00",
+          "updated_at": "2020-02-29T16:55:21+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 16551,
+          "url": "https://github.com/sympy/sympy/pull/16551",
+          "state": "CLOSED",
+          "author": "dnabanita7",
+          "repo": "sympy/sympy",
+          "created_at": "2019-04-04T02:19:41+00:00",
+          "updated_at": "2020-02-29T16:54:34+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 27669,
+          "url": "https://github.com/sympy/sympy/pull/27669",
+          "state": "MERGED",
+          "author": "Jatinbhardwaj-093",
+          "repo": "sympy/sympy",
+          "created_at": "2025-02-27T14:44:09+00:00",
+          "updated_at": "2025-07-04T15:33:01+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 14,
+      "status": "stale",
+      "reason": "open PR #10320 by @tokencolour looks abandoned (last activity 49 months ago)",
+      "notes": [
+        "merged PR(s) #27669 reference this (may be partly fixed)",
+        "3 earlier attempt(s) closed: #13657, #13660, #16551",
+        "3 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6751,
+      "title": "Make sure classes play nice with potential subclasses",
+      "url": "https://github.com/sympy/sympy/issues/6751",
+      "created_at": "2013-02-17T11:17:25+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug",
+        "Uncategorised",
+        "Code quality"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 11002,
+          "url": "https://github.com/sympy/sympy/pull/11002",
+          "state": "MERGED",
+          "author": "isuruf",
+          "repo": "sympy/sympy",
+          "created_at": "2016-04-13T01:25:08+00:00",
+          "updated_at": "2016-09-29T01:13:06+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 8,
+      "status": "stale",
+      "reason": "claimed by @shiprabanga 155 months ago, no open PR",
+      "notes": [
+        "merged PR(s) #11002 reference this (may be partly fixed)"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6702,
+      "title": "Automate construction of continuous distribution classes/docstrings",
+      "url": "https://github.com/sympy/sympy/issues/6702",
+      "created_at": "2013-01-23T05:02:03+00:00",
+      "labels": [
+        "Easy to Fix",
+        "stats"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 19863,
+          "url": "https://github.com/sympy/sympy/pull/19863",
+          "state": "OPEN",
+          "author": "brandondavid",
+          "repo": "sympy/sympy",
+          "created_at": "2020-07-31T09:48:33+00:00",
+          "updated_at": "2022-10-26T18:47:01+00:00",
+          "is_draft": true
+        }
+      ],
+      "comments": 9,
+      "status": "stale",
+      "reason": "open PR #19863 by @brandondavid looks abandoned (last activity 49 months ago)",
+      "notes": []
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6698,
+      "title": "Apply 2to3 \"idioms\" fixer to code base",
+      "url": "https://github.com/sympy/sympy/issues/6698",
+      "created_at": "2013-01-20T18:04:18+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Dropping Python 2",
+        "Code quality"
+      ],
+      "assignees": [],
+      "linked_prs": [],
+      "comments": 9,
+      "status": "stale",
+      "reason": "claimed by @librarianmage 56 months ago, no open PR",
+      "notes": []
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6518,
+      "title": "Advertise SymPy Gamma on the website and at SymPy Live",
+      "url": "https://github.com/sympy/sympy/issues/6518",
+      "created_at": "2012-10-02T14:10:55+00:00",
+      "labels": [
+        "Easy to Fix",
+        "Documentation",
+        "imported",
+        "Enhancement",
+        "SymPy Gamma"
+      ],
+      "assignees": [],
+      "linked_prs": [],
+      "comments": 14,
+      "status": "stale",
+      "reason": "claimed by @mvnnn 130 months ago, no open PR",
+      "notes": [
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6395,
+      "title": "use the old plotting module as an optional backend for the new one",
+      "url": "https://github.com/sympy/sympy/issues/6395",
+      "created_at": "2012-06-17T01:25:48+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "plotting",
+        "Enhancement"
+      ],
+      "assignees": [],
+      "linked_prs": [],
+      "comments": 4,
+      "status": "stale",
+      "reason": "claimed by @Nibba2018 82 months ago, no open PR",
+      "notes": []
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6386,
+      "title": "Merge DeferredVector and MatrixSymbol",
+      "url": "https://github.com/sympy/sympy/issues/6386",
+      "created_at": "2012-06-11T07:22:24+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug",
+        "matrices.expressions"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 18561,
+          "url": "https://github.com/sympy/sympy/pull/18561",
+          "state": "OPEN",
+          "author": "sylee957",
+          "repo": "sympy/sympy",
+          "created_at": "2020-02-03T20:35:54+00:00",
+          "updated_at": "2022-10-26T18:46:31+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 8,
+      "status": "stale",
+      "reason": "open PR #18561 by @sylee957 looks abandoned (last activity 49 months ago)",
+      "notes": []
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6257,
+      "title": "Function to sort a substitution dictionary to remove ambiguity",
+      "url": "https://github.com/sympy/sympy/issues/6257",
+      "created_at": "2012-03-17T17:28:45+00:00",
+      "labels": [
+        "Easy to Fix",
+        "core",
+        "imported",
+        "Enhancement"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 11372,
+          "url": "https://github.com/sympy/sympy/pull/11372",
+          "state": "OPEN",
+          "author": "rpisarev",
+          "repo": "sympy/sympy",
+          "created_at": "2016-07-10T13:58:20+00:00",
+          "updated_at": "2022-10-26T18:40:22+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 18043,
+          "url": "https://github.com/sympy/sympy/pull/18043",
+          "state": "MERGED",
+          "author": "Psycho-Pirate",
+          "repo": "sympy/sympy",
+          "created_at": "2019-12-13T18:32:38+00:00",
+          "updated_at": "2020-02-02T16:57:55+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 256,
+          "url": "https://github.com/alkahest-cas/alkahest/pull/256",
+          "state": "MERGED",
+          "author": "AregGevorgyan",
+          "repo": "alkahest-cas/alkahest",
+          "created_at": "2026-07-30T03:38:45+00:00",
+          "updated_at": "2026-07-31T02:12:37+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 11,
+      "status": "stale",
+      "reason": "open PR #11372 by @rpisarev looks abandoned (last activity 49 months ago)",
+      "notes": [
+        "merged PR(s) #18043 reference this (may be partly fixed)"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 5839,
+      "title": "Some Poly docstrings should be moved out of the internals",
+      "url": "https://github.com/sympy/sympy/issues/5839",
+      "created_at": "2011-10-18T04:54:44+00:00",
+      "labels": [
+        "Easy to Fix",
+        "Documentation",
+        "imported",
+        "Bug",
+        "polys"
+      ],
+      "assignees": [
+        "asmeurer"
+      ],
+      "linked_prs": [
+        {
+          "number": 22720,
+          "url": "https://github.com/sympy/sympy/pull/22720",
+          "state": "OPEN",
+          "author": "xmmark",
+          "repo": "sympy/sympy",
+          "created_at": "2021-12-20T03:15:28+00:00",
+          "updated_at": "2021-12-22T01:13:21+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 5,
+      "status": "stale",
+      "reason": "open PR #22720 by @xmmark looks abandoned (last activity 60 months ago)",
+      "notes": [
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 5090,
+      "title": "Don't use assert in the library code when an exception would be better",
+      "url": "https://github.com/sympy/sympy/issues/5090",
+      "created_at": "2010-07-20T17:52:42+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug",
+        "Code quality"
+      ],
+      "assignees": [
+        "asmeurer"
+      ],
+      "linked_prs": [
+        {
+          "number": 11852,
+          "url": "https://github.com/sympy/sympy/pull/11852",
+          "state": "MERGED",
+          "author": "mjeromin",
+          "repo": "sympy/sympy",
+          "created_at": "2016-11-15T15:03:03+00:00",
+          "updated_at": "2017-10-14T20:07:59+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 12485,
+          "url": "https://github.com/sympy/sympy/pull/12485",
+          "state": "MERGED",
+          "author": "amiller27",
+          "repo": "sympy/sympy",
+          "created_at": "2017-04-03T14:34:34+00:00",
+          "updated_at": "2019-09-26T18:49:52+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 23390,
+          "url": "https://github.com/sympy/sympy/pull/23390",
+          "state": "CLOSED",
+          "author": "chehakmalhotra",
+          "repo": "sympy/sympy",
+          "created_at": "2022-04-19T12:23:10+00:00",
+          "updated_at": "2026-03-28T15:39:53+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 23394,
+          "url": "https://github.com/sympy/sympy/pull/23394",
+          "state": "CLOSED",
+          "author": "chehakmalhotra",
+          "repo": "sympy/sympy",
+          "created_at": "2022-04-19T16:09:51+00:00",
+          "updated_at": "2022-04-19T17:39:51+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 23396,
+          "url": "https://github.com/sympy/sympy/pull/23396",
+          "state": "CLOSED",
+          "author": "chehakmalhotra",
+          "repo": "sympy/sympy",
+          "created_at": "2022-04-19T17:41:04+00:00",
+          "updated_at": "2022-05-10T22:51:26+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26529,
+          "url": "https://github.com/sympy/sympy/pull/26529",
+          "state": "CLOSED",
+          "author": "NickHarder",
+          "repo": "sympy/sympy",
+          "created_at": "2024-04-23T00:21:53+00:00",
+          "updated_at": "2024-04-23T00:28:39+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26530,
+          "url": "https://github.com/sympy/sympy/pull/26530",
+          "state": "MERGED",
+          "author": "NickHarder",
+          "repo": "sympy/sympy",
+          "created_at": "2024-04-23T00:34:01+00:00",
+          "updated_at": "2024-04-24T22:12:40+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26535,
+          "url": "https://github.com/sympy/sympy/pull/26535",
+          "state": "CLOSED",
+          "author": "ethandeguire",
+          "repo": "sympy/sympy",
+          "created_at": "2024-04-23T21:59:15+00:00",
+          "updated_at": "2024-04-23T22:05:37+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26536,
+          "url": "https://github.com/sympy/sympy/pull/26536",
+          "state": "MERGED",
+          "author": "ethandeguire",
+          "repo": "sympy/sympy",
+          "created_at": "2024-04-23T22:05:47+00:00",
+          "updated_at": "2024-04-25T20:20:32+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 27979,
+          "url": "https://github.com/sympy/sympy/pull/27979",
+          "state": "MERGED",
+          "author": "vprayag2005",
+          "repo": "sympy/sympy",
+          "created_at": "2025-04-22T08:21:02+00:00",
+          "updated_at": "2025-04-22T13:30:43+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 27981,
+          "url": "https://github.com/sympy/sympy/pull/27981",
+          "state": "MERGED",
+          "author": "vprayag2005",
+          "repo": "sympy/sympy",
+          "created_at": "2025-04-23T06:38:49+00:00",
+          "updated_at": "2025-05-15T15:04:07+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 18,
+      "status": "stale",
+      "reason": "assigned to @asmeurer 155 months ago, no open PR",
+      "notes": [
+        "merged PR(s) #11852, #12485, #26530, #26536, #27979, #27981 reference this (may be partly fixed)",
+        "5 earlier attempt(s) closed: #23390, #23394, #23396, #26529, #26535",
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 2806,
+      "title": "Clean up Sphinx documentation",
+      "url": "https://github.com/sympy/sympy/issues/2806",
+      "created_at": "2014-01-19T21:52:23+00:00",
+      "labels": [
+        "Easy to Fix",
+        "Documentation"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 2807,
+          "url": "https://github.com/sympy/sympy/pull/2807",
+          "state": "CLOSED",
+          "author": "asmeurer",
+          "repo": "sympy/sympy",
+          "created_at": "2014-01-19T23:59:16+00:00",
+          "updated_at": "2020-04-25T07:13:55+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 10330,
+          "url": "https://github.com/sympy/sympy/pull/10330",
+          "state": "CLOSED",
+          "author": "Shekharrajak",
+          "repo": "sympy/sympy",
+          "created_at": "2015-12-29T19:44:38+00:00",
+          "updated_at": "2020-04-26T07:30:52+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28552,
+          "url": "https://github.com/sympy/sympy/pull/28552",
+          "state": "CLOSED",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-05T17:10:56+00:00",
+          "updated_at": "2025-11-05T17:38:18+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 7,
+      "status": "stale",
+      "reason": "claimed by @Psycho-Pirate 83 months ago, no open PR",
+      "notes": [
+        "3 earlier attempt(s) closed: #2807, #10330, #28552",
+        "3 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 20031,
+      "title": "Issues with Geometric random variables",
+      "url": "https://github.com/sympy/sympy/issues/20031",
+      "created_at": "2020-09-01T14:51:30+00:00",
+      "labels": [
+        "Easy to Fix",
+        "stats"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 20052,
+          "url": "https://github.com/sympy/sympy/pull/20052",
+          "state": "CLOSED",
+          "author": "safiya03",
+          "repo": "sympy/sympy",
+          "created_at": "2020-09-05T19:59:16+00:00",
+          "updated_at": "2020-12-05T06:48:43+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 20058,
+          "url": "https://github.com/sympy/sympy/pull/20058",
+          "state": "CLOSED",
+          "author": "sidhu1012",
+          "repo": "sympy/sympy",
+          "created_at": "2020-09-08T08:24:20+00:00",
+          "updated_at": "2020-11-30T12:33:55+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 20512,
+          "url": "https://github.com/sympy/sympy/pull/20512",
+          "state": "OPEN",
+          "author": "czgdp1807",
+          "repo": "sympy/sympy",
+          "created_at": "2020-11-30T10:01:45+00:00",
+          "updated_at": "2022-10-26T22:09:55+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 24995,
+          "url": "https://github.com/sympy/sympy/pull/24995",
+          "state": "OPEN",
+          "author": "akshaypkbhat",
+          "repo": "sympy/sympy",
+          "created_at": "2023-03-30T20:49:34+00:00",
+          "updated_at": "2023-04-05T17:17:23+00:00",
+          "is_draft": true
+        },
+        {
+          "number": 26155,
+          "url": "https://github.com/sympy/sympy/pull/26155",
+          "state": "CLOSED",
+          "author": "geodome",
+          "repo": "sympy/sympy",
+          "created_at": "2024-02-01T07:07:59+00:00",
+          "updated_at": "2024-02-01T08:34:32+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26156,
+          "url": "https://github.com/sympy/sympy/pull/26156",
+          "state": "CLOSED",
+          "author": "geodome",
+          "repo": "sympy/sympy",
+          "created_at": "2024-02-01T08:27:20+00:00",
+          "updated_at": "2024-02-01T09:09:29+00:00",
+          "is_draft": true
+        },
+        {
+          "number": 26157,
+          "url": "https://github.com/sympy/sympy/pull/26157",
+          "state": "CLOSED",
+          "author": "geodome",
+          "repo": "sympy/sympy",
+          "created_at": "2024-02-01T09:06:53+00:00",
+          "updated_at": "2025-04-14T11:18:27+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 27861,
+          "url": "https://github.com/sympy/sympy/pull/27861",
+          "state": "CLOSED",
+          "author": "Akhil-Baki",
+          "repo": "sympy/sympy",
+          "created_at": "2025-03-31T12:06:45+00:00",
+          "updated_at": "2025-04-14T11:16:53+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28517,
+          "url": "https://github.com/sympy/sympy/pull/28517",
+          "state": "OPEN",
+          "author": "Skyiesac",
+          "repo": "sympy/sympy",
+          "created_at": "2025-10-30T18:07:24+00:00",
+          "updated_at": "2025-12-06T13:02:21+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28548,
+          "url": "https://github.com/sympy/sympy/pull/28548",
+          "state": "CLOSED",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-05T16:27:40+00:00",
+          "updated_at": "2025-11-05T17:37:35+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28549,
+          "url": "https://github.com/sympy/sympy/pull/28549",
+          "state": "CLOSED",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-05T16:33:19+00:00",
+          "updated_at": "2025-11-05T17:38:32+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28555,
+          "url": "https://github.com/sympy/sympy/pull/28555",
+          "state": "OPEN",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-06T09:15:36+00:00",
+          "updated_at": "2026-04-10T14:34:07+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28701,
+          "url": "https://github.com/sympy/sympy/pull/28701",
+          "state": "CLOSED",
+          "author": "shuvro-git",
+          "repo": "sympy/sympy",
+          "created_at": "2025-12-05T12:15:48+00:00",
+          "updated_at": "2025-12-06T12:43:00+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28779,
+          "url": "https://github.com/sympy/sympy/pull/28779",
+          "state": "OPEN",
+          "author": "DavidAGInnovation",
+          "repo": "sympy/sympy",
+          "created_at": "2025-12-17T01:29:09+00:00",
+          "updated_at": "2026-02-15T03:31:55+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30795,
+          "url": "https://github.com/sympy/sympy/pull/30795",
+          "state": "OPEN",
+          "author": "hemang3156",
+          "repo": "sympy/sympy",
+          "created_at": "2026-10-21T19:49:19+00:00",
+          "updated_at": "2026-10-23T01:03:28+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 46,
+      "status": "claimed",
+      "reason": "open PR #30795 by @hemang3156, 40 days ago (+5 more)",
+      "notes": [
+        "9 earlier attempt(s) closed: #20052, #20058, #26155, #26156, #26157, #27861, #28548, #28549, #28701"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 15877,
+      "title": "Add support for configuration of the MathML printers",
+      "url": "https://github.com/sympy/sympy/issues/15877",
+      "created_at": "2019-01-29T09:13:01+00:00",
+      "labels": [
+        "Easy to Fix",
+        "printing",
+        "printing.mathml"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 15891,
+          "url": "https://github.com/sympy/sympy/pull/15891",
+          "state": "MERGED",
+          "author": "oscargus",
+          "repo": "sympy/sympy",
+          "created_at": "2019-01-31T10:24:48+00:00",
+          "updated_at": "2019-02-16T09:42:49+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 15901,
+          "url": "https://github.com/sympy/sympy/pull/15901",
+          "state": "MERGED",
+          "author": "shiksha11",
+          "repo": "sympy/sympy",
+          "created_at": "2019-02-02T10:48:13+00:00",
+          "updated_at": "2019-02-08T15:13:17+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 15906,
+          "url": "https://github.com/sympy/sympy/pull/15906",
+          "state": "MERGED",
+          "author": "bavishhh",
+          "repo": "sympy/sympy",
+          "created_at": "2019-02-02T18:31:35+00:00",
+          "updated_at": "2019-02-03T05:01:36+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26062,
+          "url": "https://github.com/sympy/sympy/pull/26062",
+          "state": "CLOSED",
+          "author": "ParamThakkar123",
+          "repo": "sympy/sympy",
+          "created_at": "2024-01-11T14:55:02+00:00",
+          "updated_at": "2026-01-16T17:42:34+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30013,
+          "url": "https://github.com/sympy/sympy/pull/30013",
+          "state": "CLOSED",
+          "author": "Probablism",
+          "repo": "sympy/sympy",
+          "created_at": "2026-07-04T17:55:39+00:00",
+          "updated_at": "2026-10-22T14:13:36+00:00",
+          "is_draft": true
+        },
+        {
+          "number": 30944,
+          "url": "https://github.com/sympy/sympy/pull/30944",
+          "state": "OPEN",
+          "author": "sundeep8967",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-04T19:40:27+00:00",
+          "updated_at": "2026-11-27T10:45:42+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 85,
+      "status": "claimed",
+      "reason": "open PR #30944 by @sundeep8967, 26 days ago",
+      "notes": [
+        "merged PR(s) #15891, #15901, #15906 reference this (may be partly fixed)",
+        "2 earlier attempt(s) closed: #26062, #30013"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 15859,
+      "title": "pdf method of MarginalDistribution syntactically incorrect",
+      "url": "https://github.com/sympy/sympy/issues/15859",
+      "created_at": "2019-01-27T11:26:35+00:00",
+      "labels": [
+        "Easy to Fix",
+        "stats",
+        "Could Close"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 26132,
+          "url": "https://github.com/sympy/sympy/pull/26132",
+          "state": "OPEN",
+          "author": "Nsdevil",
+          "repo": "sympy/sympy",
+          "created_at": "2024-01-28T13:44:37+00:00",
+          "updated_at": "2024-01-28T13:49:26+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29024,
+          "url": "https://github.com/sympy/sympy/pull/29024",
+          "state": "OPEN",
+          "author": "vidhiii1711",
+          "repo": "sympy/sympy",
+          "created_at": "2026-01-27T08:43:04+00:00",
+          "updated_at": "2026-02-03T12:38:07+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31302,
+          "url": "https://github.com/sympy/sympy/pull/31302",
+          "state": "OPEN",
+          "author": "Hiak-Harsha",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-24T08:25:34+00:00",
+          "updated_at": "2026-11-24T08:30:52+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 14,
+      "status": "claimed",
+      "reason": "open PR #31302 by @Hiak-Harsha, 7 days ago (+2 more)",
+      "notes": []
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 15795,
+      "title": "Legendre functions for non-integer arguments",
+      "url": "https://github.com/sympy/sympy/issues/15795",
+      "created_at": "2019-01-17T10:57:24+00:00",
+      "labels": [
+        "Easy to Fix",
+        "functions"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 26113,
+          "url": "https://github.com/sympy/sympy/pull/26113",
+          "state": "CLOSED",
+          "author": "QuantumshWu",
+          "repo": "sympy/sympy",
+          "created_at": "2024-01-24T03:34:59+00:00",
+          "updated_at": "2024-01-25T11:12:31+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26117,
+          "url": "https://github.com/sympy/sympy/pull/26117",
+          "state": "OPEN",
+          "author": "harshkasat",
+          "repo": "sympy/sympy",
+          "created_at": "2024-01-24T17:54:11+00:00",
+          "updated_at": "2024-02-23T14:56:56+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26246,
+          "url": "https://github.com/sympy/sympy/pull/26246",
+          "state": "CLOSED",
+          "author": "mohakmalviya",
+          "repo": "sympy/sympy",
+          "created_at": "2024-02-18T23:00:29+00:00",
+          "updated_at": "2024-02-18T23:04:02+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26247,
+          "url": "https://github.com/sympy/sympy/pull/26247",
+          "state": "MERGED",
+          "author": "mohakmalviya",
+          "repo": "sympy/sympy",
+          "created_at": "2024-02-18T23:23:39+00:00",
+          "updated_at": "2024-02-23T16:03:26+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30542,
+          "url": "https://github.com/sympy/sympy/pull/30542",
+          "state": "OPEN",
+          "author": "shkusaid",
+          "repo": "sympy/sympy",
+          "created_at": "2026-09-19T17:35:51+00:00",
+          "updated_at": "2026-11-28T16:31:32+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 12,
+      "status": "claimed",
+      "reason": "open PR #30542 by @shkusaid, 2 months ago (+1 more)",
+      "notes": [
+        "merged PR(s) #26247 reference this (may be partly fixed)",
+        "2 earlier attempt(s) closed: #26113, #26246"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 15331,
+      "title": "Create SVG images to replace beam ascii art",
+      "url": "https://github.com/sympy/sympy/issues/15331",
+      "created_at": "2018-10-03T01:20:08+00:00",
+      "labels": [
+        "Easy to Fix",
+        "Documentation",
+        "physics.continuum_mechanics"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 18817,
+          "url": "https://github.com/sympy/sympy/pull/18817",
+          "state": "CLOSED",
+          "author": "death-angel-141",
+          "repo": "sympy/sympy",
+          "created_at": "2020-03-10T15:17:45+00:00",
+          "updated_at": "2020-08-08T05:58:43+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29993,
+          "url": "https://github.com/sympy/sympy/pull/29993",
+          "state": "CLOSED",
+          "author": "Harsha-032",
+          "repo": "sympy/sympy",
+          "created_at": "2026-07-01T03:53:24+00:00",
+          "updated_at": "2026-10-22T14:13:16+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 1,
+          "url": "https://github.com/Aadiverse07/sympy/pull/1",
+          "state": "OPEN",
+          "author": "Aadiverse07",
+          "repo": "Aadiverse07/sympy",
+          "created_at": "2026-11-22T16:11:37+00:00",
+          "updated_at": "2026-11-22T17:21:31+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31253,
+          "url": "https://github.com/sympy/sympy/pull/31253",
+          "state": "OPEN",
+          "author": "Aadiverse07",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-22T16:25:15+00:00",
+          "updated_at": "2026-11-24T15:25:45+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31274,
+          "url": "https://github.com/sympy/sympy/pull/31274",
+          "state": "OPEN",
+          "author": "mri75231-cry",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-23T07:06:22+00:00",
+          "updated_at": "2026-11-23T07:06:34+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 45,
+      "status": "claimed",
+      "reason": "open PR #31274 by @mri75231-cry, 8 days ago (+1 more)",
+      "notes": [
+        "mentioned in open PR Aadiverse07/sympy#1 (other repo)",
+        "2 earlier attempt(s) closed: #18817, #29993"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 14718,
+      "title": "Leading underscores and `latex()`",
+      "url": "https://github.com/sympy/sympy/issues/14718",
+      "created_at": "2018-05-15T13:53:42+00:00",
+      "labels": [
+        "Easy to Fix",
+        "printing"
+      ],
+      "assignees": [
+        "oscargus"
+      ],
+      "linked_prs": [
+        {
+          "number": 15939,
+          "url": "https://github.com/sympy/sympy/pull/15939",
+          "state": "OPEN",
+          "author": "oscargus",
+          "repo": "sympy/sympy",
+          "created_at": "2019-02-07T15:36:36+00:00",
+          "updated_at": "2022-10-26T18:43:26+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 19984,
+          "url": "https://github.com/sympy/sympy/pull/19984",
+          "state": "CLOSED",
+          "author": "rijusougata13",
+          "repo": "sympy/sympy",
+          "created_at": "2020-08-19T15:13:08+00:00",
+          "updated_at": "2020-08-20T18:07:30+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 19985,
+          "url": "https://github.com/sympy/sympy/pull/19985",
+          "state": "CLOSED",
+          "author": "rijusougata13",
+          "repo": "sympy/sympy",
+          "created_at": "2020-08-19T15:17:55+00:00",
+          "updated_at": "2020-08-19T19:27:02+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 19987,
+          "url": "https://github.com/sympy/sympy/pull/19987",
+          "state": "CLOSED",
+          "author": "rijusougata13",
+          "repo": "sympy/sympy",
+          "created_at": "2020-08-19T20:46:09+00:00",
+          "updated_at": "2022-05-02T23:03:10+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 27972,
+          "url": "https://github.com/sympy/sympy/pull/27972",
+          "state": "OPEN",
+          "author": "carterjbuell",
+          "repo": "sympy/sympy",
+          "created_at": "2025-04-19T23:46:55+00:00",
+          "updated_at": "2025-04-20T00:14:31+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28447,
+          "url": "https://github.com/sympy/sympy/pull/28447",
+          "state": "OPEN",
+          "author": "victoria4055",
+          "repo": "sympy/sympy",
+          "created_at": "2025-10-02T18:06:41+00:00",
+          "updated_at": "2026-02-15T09:44:31+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29151,
+          "url": "https://github.com/sympy/sympy/pull/29151",
+          "state": "OPEN",
+          "author": "graphpilled",
+          "repo": "sympy/sympy",
+          "created_at": "2026-02-13T12:25:14+00:00",
+          "updated_at": "2026-02-14T09:35:32+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29202,
+          "url": "https://github.com/sympy/sympy/pull/29202",
+          "state": "OPEN",
+          "author": "Flamki",
+          "repo": "sympy/sympy",
+          "created_at": "2026-02-20T14:51:14+00:00",
+          "updated_at": "2026-02-24T19:15:51+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29521,
+          "url": "https://github.com/sympy/sympy/pull/29521",
+          "state": "CLOSED",
+          "author": "avijitdutta1230000-crypto",
+          "repo": "sympy/sympy",
+          "created_at": "2026-03-25T08:59:04+00:00",
+          "updated_at": "2026-03-27T01:14:59+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30381,
+          "url": "https://github.com/sympy/sympy/pull/30381",
+          "state": "OPEN",
+          "author": "jie694",
+          "repo": "sympy/sympy",
+          "created_at": "2026-09-01T14:37:46+00:00",
+          "updated_at": "2026-09-01T14:37:54+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 28,
+      "status": "claimed",
+      "reason": "open PR #30381 by @jie694, 3 months ago (+5 more)",
+      "notes": [
+        "4 earlier attempt(s) closed: #19984, #19985, #19987, #29521"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 13961,
+      "title": "nonlinsolve returns duplicate solution",
+      "url": "https://github.com/sympy/sympy/issues/13961",
+      "created_at": "2018-01-19T10:44:02+00:00",
+      "labels": [
+        "Easy to Fix",
+        "solvers.solveset",
+        "Could Close"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 21223,
+          "url": "https://github.com/sympy/sympy/pull/21223",
+          "state": "MERGED",
+          "author": "MaqOwais",
+          "repo": "sympy/sympy",
+          "created_at": "2021-04-01T19:32:17+00:00",
+          "updated_at": "2021-04-05T13:25:54+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 21925,
+          "url": "https://github.com/sympy/sympy/pull/21925",
+          "state": "MERGED",
+          "author": "oscargus",
+          "repo": "sympy/sympy",
+          "created_at": "2021-08-21T22:37:07+00:00",
+          "updated_at": "2021-09-08T08:44:21+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26342,
+          "url": "https://github.com/sympy/sympy/pull/26342",
+          "state": "CLOSED",
+          "author": "OmPrakashSingh1704",
+          "repo": "sympy/sympy",
+          "created_at": "2024-03-10T13:45:24+00:00",
+          "updated_at": "2024-03-25T01:46:24+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29495,
+          "url": "https://github.com/sympy/sympy/pull/29495",
+          "state": "OPEN",
+          "author": "ajinesh703",
+          "repo": "sympy/sympy",
+          "created_at": "2026-03-22T19:41:29+00:00",
+          "updated_at": "2026-10-23T17:21:40+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 18,
+      "status": "claimed",
+      "reason": "open PR #29495 by @ajinesh703, 8 months ago",
+      "notes": [
+        "merged PR(s) #21223, #21925 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #26342"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 12623,
+      "title": "Weird results for 2nd order ode",
+      "url": "https://github.com/sympy/sympy/issues/12623",
+      "created_at": "2017-05-05T23:17:15+00:00",
+      "labels": [
+        "Easy to Fix",
+        "solvers.dsolve"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 18831,
+          "url": "https://github.com/sympy/sympy/pull/18831",
+          "state": "CLOSED",
+          "author": "Psycho-Pirate",
+          "repo": "sympy/sympy",
+          "created_at": "2020-03-11T18:10:29+00:00",
+          "updated_at": "2020-03-12T00:04:45+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 18836,
+          "url": "https://github.com/sympy/sympy/pull/18836",
+          "state": "MERGED",
+          "author": "Psycho-Pirate",
+          "repo": "sympy/sympy",
+          "created_at": "2020-03-12T00:27:16+00:00",
+          "updated_at": "2020-03-12T10:47:43+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 26311,
+          "url": "https://github.com/sympy/sympy/pull/26311",
+          "state": "OPEN",
+          "author": "invigorzz313",
+          "repo": "sympy/sympy",
+          "created_at": "2024-03-05T19:37:48+00:00",
+          "updated_at": "2024-03-09T09:12:52+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 8,
+      "status": "claimed",
+      "reason": "claimed by @yasirgitub 17 days ago: \"Hi! Is this issue still open for contribution? I'd love to \u2026\"",
+      "notes": [
+        "merged PR(s) #18836 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #18831",
+        "3 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 11166,
+      "title": "Clean up periodic_argument",
+      "url": "https://github.com/sympy/sympy/issues/11166",
+      "created_at": "2016-05-25T17:30:19+00:00",
+      "labels": [
+        "Easy to Fix",
+        "Documentation",
+        "integrals",
+        "functions"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 11176,
+          "url": "https://github.com/sympy/sympy/pull/11176",
+          "state": "CLOSED",
+          "author": "arihantparsoya",
+          "repo": "sympy/sympy",
+          "created_at": "2016-05-28T09:47:38+00:00",
+          "updated_at": "2016-06-09T07:10:57+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 13059,
+          "url": "https://github.com/sympy/sympy/pull/13059",
+          "state": "CLOSED",
+          "author": "asmeurer",
+          "repo": "sympy/sympy",
+          "created_at": "2017-07-27T21:49:27+00:00",
+          "updated_at": "2020-12-06T09:21:25+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28684,
+          "url": "https://github.com/sympy/sympy/pull/28684",
+          "state": "MERGED",
+          "author": "B-CantCode",
+          "repo": "sympy/sympy",
+          "created_at": "2025-12-01T18:29:09+00:00",
+          "updated_at": "2026-08-30T15:55:53+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29930,
+          "url": "https://github.com/sympy/sympy/pull/29930",
+          "state": "MERGED",
+          "author": "vamshikrishnaramasamy",
+          "repo": "sympy/sympy",
+          "created_at": "2026-06-22T20:59:57+00:00",
+          "updated_at": "2026-10-01T00:19:29+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30440,
+          "url": "https://github.com/sympy/sympy/pull/30440",
+          "state": "OPEN",
+          "author": "shkusaid",
+          "repo": "sympy/sympy",
+          "created_at": "2026-09-08T09:43:36+00:00",
+          "updated_at": "2026-11-28T10:04:39+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 11,
+      "status": "claimed",
+      "reason": "open PR #30440 by @shkusaid, 2 months ago",
+      "notes": [
+        "merged PR(s) #28684, #29930 reference this (may be partly fixed)",
+        "2 earlier attempt(s) closed: #11176, #13059"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 10655,
+      "title": "init_printing should change latex color if qtconsole background is black",
+      "url": "https://github.com/sympy/sympy/issues/10655",
+      "created_at": "2016-02-22T17:34:46+00:00",
+      "labels": [
+        "Easy to Fix",
+        "printing",
+        "IPython"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 10729,
+          "url": "https://github.com/sympy/sympy/pull/10729",
+          "state": "CLOSED",
+          "author": "sampadsaha5",
+          "repo": "sympy/sympy",
+          "created_at": "2016-03-04T22:11:57+00:00",
+          "updated_at": "2016-03-31T01:53:07+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 17244,
+          "url": "https://github.com/sympy/sympy/pull/17244",
+          "state": "MERGED",
+          "author": "oscargus",
+          "repo": "sympy/sympy",
+          "created_at": "2019-07-23T14:36:09+00:00",
+          "updated_at": "2019-09-29T23:03:45+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 11840,
+          "url": "https://github.com/ipython/ipython/pull/11840",
+          "state": "MERGED",
+          "author": "oscargus",
+          "repo": "ipython/ipython",
+          "created_at": "2019-07-30T15:37:51+00:00",
+          "updated_at": "2019-08-12T12:46:19+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 25374,
+          "url": "https://github.com/sympy/sympy/pull/25374",
+          "state": "OPEN",
+          "author": "asmeurer",
+          "repo": "sympy/sympy",
+          "created_at": "2023-07-16T17:01:48+00:00",
+          "updated_at": "2025-01-07T05:43:34+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31442,
+          "url": "https://github.com/sympy/sympy/pull/31442",
+          "state": "OPEN",
+          "author": "pethapixels-create",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-30T22:17:16+00:00",
+          "updated_at": "2026-11-30T22:17:21+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 16,
+      "status": "claimed",
+      "reason": "open PR #31442 by @pethapixels-create, 10h ago (+1 more)",
+      "notes": [
+        "merged PR(s) #17244 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #10729"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 10456,
+      "title": "Reorganize documentation to separate API references from prose.",
+      "url": "https://github.com/sympy/sympy/issues/10456",
+      "created_at": "2016-01-24T16:54:14+00:00",
+      "labels": [
+        "Easy to Fix",
+        "Documentation"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 10341,
+          "url": "https://github.com/sympy/sympy/pull/10341",
+          "state": "MERGED",
+          "author": "tokencolour",
+          "repo": "sympy/sympy",
+          "created_at": "2015-12-31T10:19:38+00:00",
+          "updated_at": "2016-01-27T03:48:39+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28550,
+          "url": "https://github.com/sympy/sympy/pull/28550",
+          "state": "CLOSED",
+          "author": "FazeelUsmani",
+          "repo": "sympy/sympy",
+          "created_at": "2025-11-05T16:41:30+00:00",
+          "updated_at": "2025-11-11T09:37:51+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 11,
+      "status": "claimed",
+      "reason": "claimed by @yasirgitub 17 days ago: \"Hi! Is this documentation reorganization issue still open f\u2026\"",
+      "notes": [
+        "merged PR(s) #10341 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #28550",
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 10070,
+      "title": "Vector package needs printers",
+      "url": "https://github.com/sympy/sympy/issues/10070",
+      "created_at": "2015-10-29T16:58:25+00:00",
+      "labels": [
+        "Easy to Fix",
+        "printing",
+        "vector"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 10059,
+          "url": "https://github.com/sympy/sympy/pull/10059",
+          "state": "MERGED",
+          "author": "SilentFlame",
+          "repo": "sympy/sympy",
+          "created_at": "2015-10-28T19:22:15+00:00",
+          "updated_at": "2015-10-29T16:58:33+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 10103,
+          "url": "https://github.com/sympy/sympy/pull/10103",
+          "state": "CLOSED",
+          "author": "manipalsingh013",
+          "repo": "sympy/sympy",
+          "created_at": "2015-11-02T23:24:03+00:00",
+          "updated_at": "2015-12-17T17:42:05+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 10116,
+          "url": "https://github.com/sympy/sympy/pull/10116",
+          "state": "OPEN",
+          "author": "kevalds51",
+          "repo": "sympy/sympy",
+          "created_at": "2015-11-04T19:25:56+00:00",
+          "updated_at": "2022-10-26T18:40:03+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 10,
+      "status": "claimed",
+      "reason": "claimed by @yasirgitub 17 days ago: \"Hi! Is this still open? I'm a new contributor and would lov\u2026\"",
+      "notes": [
+        "merged PR(s) #10059 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #10103",
+        "@kevalds51 released it 133 months ago",
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 9339,
+      "title": "Better message for NameError in lambdify",
+      "url": "https://github.com/sympy/sympy/issues/9339",
+      "created_at": "2015-04-23T19:18:58+00:00",
+      "labels": [
+        "Easy to Fix",
+        "utilities.lambdify",
+        "Could Close"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 9957,
+          "url": "https://github.com/sympy/sympy/pull/9957",
+          "state": "CLOSED",
+          "author": "pankajbhanu",
+          "repo": "sympy/sympy",
+          "created_at": "2015-10-04T13:24:51+00:00",
+          "updated_at": "2026-02-15T08:02:40+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 12127,
+          "url": "https://github.com/sympy/sympy/pull/12127",
+          "state": "CLOSED",
+          "author": "omarkhursheed",
+          "repo": "sympy/sympy",
+          "created_at": "2017-02-04T23:21:37+00:00",
+          "updated_at": "2020-04-02T17:08:56+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 28992,
+          "url": "https://github.com/sympy/sympy/pull/28992",
+          "state": "CLOSED",
+          "author": "fares-shaaban",
+          "repo": "sympy/sympy",
+          "created_at": "2026-01-22T23:08:21+00:00",
+          "updated_at": "2026-02-14T09:52:54+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30657,
+          "url": "https://github.com/sympy/sympy/pull/30657",
+          "state": "OPEN",
+          "author": "anshurajbisoyi98-ctrl",
+          "repo": "sympy/sympy",
+          "created_at": "2026-10-03T17:25:36+00:00",
+          "updated_at": "2026-11-26T08:26:12+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 12,
+      "status": "claimed",
+      "reason": "open PR #30657 by @anshurajbisoyi98-ctrl, 58 days ago",
+      "notes": [
+        "3 earlier attempt(s) closed: #9957, #12127, #28992"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 7801,
+      "title": "Support ConTeXt as latex printing",
+      "url": "https://github.com/sympy/sympy/issues/7801",
+      "created_at": "2014-07-28T14:03:10+00:00",
+      "labels": [
+        "Easy to Fix",
+        "printing"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 31352,
+          "url": "https://github.com/sympy/sympy/pull/31352",
+          "state": "OPEN",
+          "author": "vamshi10296",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-26T10:41:06+00:00",
+          "updated_at": "2026-11-26T10:46:39+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 10,
+      "status": "claimed",
+      "reason": "open PR #31352 by @vamshi10296, 4 days ago",
+      "notes": []
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 7044,
+      "title": "XFAIL should include the expected error",
+      "url": "https://github.com/sympy/sympy/issues/7044",
+      "created_at": "2013-07-13T13:10:10+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug",
+        "Testing"
+      ],
+      "assignees": [
+        "mattpap"
+      ],
+      "linked_prs": [
+        {
+          "number": 27976,
+          "url": "https://github.com/sympy/sympy/pull/27976",
+          "state": "MERGED",
+          "author": "vprayag2005",
+          "repo": "sympy/sympy",
+          "created_at": "2025-04-21T08:09:47+00:00",
+          "updated_at": "2025-04-21T16:11:53+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31009,
+          "url": "https://github.com/sympy/sympy/pull/31009",
+          "state": "OPEN",
+          "author": "C-Sree-Raghav",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-09T11:50:34+00:00",
+          "updated_at": "2026-11-10T04:38:30+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 3,
+      "status": "claimed",
+      "reason": "open PR #31009 by @C-Sree-Raghav, 21 days ago",
+      "notes": [
+        "merged PR(s) #27976 reference this (may be partly fixed)"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6588,
+      "title": "Docstring formatting for section titles",
+      "url": "https://github.com/sympy/sympy/issues/6588",
+      "created_at": "2012-11-01T03:22:14+00:00",
+      "labels": [
+        "Easy to Fix",
+        "Documentation",
+        "imported",
+        "Bug"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 7297,
+          "url": "https://github.com/sympy/sympy/pull/7297",
+          "state": "MERGED",
+          "author": "nevertooserious",
+          "repo": "sympy/sympy",
+          "created_at": "2014-03-18T05:04:51+00:00",
+          "updated_at": "2014-06-22T23:27:31+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 10267,
+          "url": "https://github.com/sympy/sympy/pull/10267",
+          "state": "CLOSED",
+          "author": "Shekharrajak",
+          "repo": "sympy/sympy",
+          "created_at": "2015-12-16T00:19:33+00:00",
+          "updated_at": "2016-03-01T18:07:15+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 29543,
+          "url": "https://github.com/sympy/sympy/pull/29543",
+          "state": "CLOSED",
+          "author": "avijitdutta1230000-crypto",
+          "repo": "sympy/sympy",
+          "created_at": "2026-03-26T13:10:39+00:00",
+          "updated_at": "2026-10-20T19:29:48+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31431,
+          "url": "https://github.com/sympy/sympy/pull/31431",
+          "state": "OPEN",
+          "author": "pethapixels-create",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-30T14:59:24+00:00",
+          "updated_at": "2026-11-30T14:59:33+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 10,
+      "status": "claimed",
+      "reason": "open PR #31431 by @pethapixels-create, 17h ago",
+      "notes": [
+        "merged PR(s) #7297 reference this (may be partly fixed)",
+        "2 earlier attempt(s) closed: #10267, #29543"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 6572,
+      "title": "Remove \"#doctest: +SKIP\" comments on valid docstrings",
+      "url": "https://github.com/sympy/sympy/issues/6572",
+      "created_at": "2012-11-01T00:10:12+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug",
+        "Testing"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 11625,
+          "url": "https://github.com/sympy/sympy/pull/11625",
+          "state": "CLOSED",
+          "author": "mickyaero",
+          "repo": "sympy/sympy",
+          "created_at": "2016-09-18T20:01:02+00:00",
+          "updated_at": "2017-10-21T19:50:29+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30385,
+          "url": "https://github.com/sympy/sympy/pull/30385",
+          "state": "MERGED",
+          "author": "shkusaid",
+          "repo": "sympy/sympy",
+          "created_at": "2026-09-01T21:09:27+00:00",
+          "updated_at": "2026-09-05T13:24:37+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30402,
+          "url": "https://github.com/sympy/sympy/pull/30402",
+          "state": "MERGED",
+          "author": "shkusaid",
+          "repo": "sympy/sympy",
+          "created_at": "2026-09-03T10:20:14+00:00",
+          "updated_at": "2026-09-05T07:02:02+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30446,
+          "url": "https://github.com/sympy/sympy/pull/30446",
+          "state": "CLOSED",
+          "author": "shkTalha33",
+          "repo": "sympy/sympy",
+          "created_at": "2026-09-08T19:56:32+00:00",
+          "updated_at": "2026-09-09T13:15:07+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30690,
+          "url": "https://github.com/sympy/sympy/pull/30690",
+          "state": "MERGED",
+          "author": "ShriyansBharuka",
+          "repo": "sympy/sympy",
+          "created_at": "2026-10-07T08:04:32+00:00",
+          "updated_at": "2026-10-07T21:48:45+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31234,
+          "url": "https://github.com/sympy/sympy/pull/31234",
+          "state": "CLOSED",
+          "author": "draarivpatel-ui",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-22T01:09:33+00:00",
+          "updated_at": "2026-11-27T22:57:46+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31235,
+          "url": "https://github.com/sympy/sympy/pull/31235",
+          "state": "MERGED",
+          "author": "dearPriyank",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-22T09:02:45+00:00",
+          "updated_at": "2026-11-22T10:52:13+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31441,
+          "url": "https://github.com/sympy/sympy/pull/31441",
+          "state": "OPEN",
+          "author": "pethapixels-create",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-30T22:14:31+00:00",
+          "updated_at": "2026-11-30T22:14:35+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 7,
+      "status": "claimed",
+      "reason": "open PR #31441 by @pethapixels-create, 10h ago",
+      "notes": [
+        "merged PR(s) #30385, #30402, #30690, #31235 reference this (may be partly fixed)",
+        "3 earlier attempt(s) closed: #11625, #30446, #31234"
+      ]
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 5315,
+      "title": "Module names are imported with from sympy import *",
+      "url": "https://github.com/sympy/sympy/issues/5315",
+      "created_at": "2011-03-18T15:20:07+00:00",
+      "labels": [
+        "Easy to Fix",
+        "imported",
+        "Bug",
+        "Code quality"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 16517,
+          "url": "https://github.com/sympy/sympy/pull/16517",
+          "state": "CLOSED",
+          "author": "oscargus",
+          "repo": "sympy/sympy",
+          "created_at": "2019-03-31T14:27:36+00:00",
+          "updated_at": "2020-01-09T01:18:36+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31436,
+          "url": "https://github.com/sympy/sympy/pull/31436",
+          "state": "OPEN",
+          "author": "akashdeep62992-star",
+          "repo": "sympy/sympy",
+          "created_at": "2026-11-30T18:36:17+00:00",
+          "updated_at": "2026-12-01T08:42:25+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 12,
+      "status": "claimed",
+      "reason": "open PR #31436 by @akashdeep62992-star, 14h ago",
+      "notes": [
+        "1 earlier attempt(s) closed: #16517"
+      ]
+    }
+  ]
+}

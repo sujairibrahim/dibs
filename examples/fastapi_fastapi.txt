@@ -1,0 +1,2 @@
+No open issues in fastapi/fastapi with labels: good first issue. Nothing to call
+dibs on.

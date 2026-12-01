@@ -1,0 +1,743 @@
+{
+  "repo": "matplotlib/matplotlib",
+  "labels": [
+    "Difficulty: Easy",
+    "\ud83c\udf31 Good first issue"
+  ],
+  "classifier": "keyword",
+  "counts": {
+    "free": 0,
+    "claimed": 1,
+    "stale": 9
+  },
+  "issues": [
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 22803,
+      "title": "[Bug]: Large file size when using fill_between()",
+      "url": "https://github.com/matplotlib/matplotlib/issues/22803",
+      "created_at": "2022-04-08T15:05:54+00:00",
+      "labels": [
+        "Difficulty: Medium",
+        "\ud83c\udf31 Good first issue"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 122,
+          "url": "https://github.com/RatInABox-Lab/RatInABox/pull/122",
+          "state": "MERGED",
+          "author": "colleenjg",
+          "repo": "RatInABox-Lab/RatInABox",
+          "created_at": "2025-01-16T13:14:00+00:00",
+          "updated_at": "2025-02-05T03:32:35+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30875,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30875",
+          "state": "CLOSED",
+          "author": "DavidAGInnovation",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-12-17T17:27:27+00:00",
+          "updated_at": "2025-12-17T18:23:55+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31022,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31022",
+          "state": "CLOSED",
+          "author": "definus6-dev",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-01-23T16:21:49+00:00",
+          "updated_at": "2026-01-24T03:01:45+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31354,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31354",
+          "state": "CLOSED",
+          "author": "ghost",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-23T18:34:11+00:00",
+          "updated_at": "2026-03-23T18:53:49+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31359,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31359",
+          "state": "CLOSED",
+          "author": "ghost",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-24T01:19:38+00:00",
+          "updated_at": "2026-08-14T00:39:43+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31361,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31361",
+          "state": "OPEN",
+          "author": "saitejaponnam12",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-24T05:17:31+00:00",
+          "updated_at": "2026-03-29T07:51:35+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31795,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31795",
+          "state": "CLOSED",
+          "author": "evanscastonguay",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-05-31T12:23:48+00:00",
+          "updated_at": "2026-05-31T12:40:28+00:00",
+          "is_draft": true
+        },
+        {
+          "number": 31796,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31796",
+          "state": "CLOSED",
+          "author": "evanscastonguay",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-05-31T13:26:30+00:00",
+          "updated_at": "2026-06-01T17:28:57+00:00",
+          "is_draft": true
+        }
+      ],
+      "comments": 42,
+      "status": "stale",
+      "reason": "open PR #31361 by @saitejaponnam12 looks abandoned (last activity 8 months ago)",
+      "notes": [
+        "6 earlier attempt(s) closed: #30875, #31022, #31354, #31359, #31795, #31796",
+        "3 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 20355,
+      "title": "PowerNorm should have a scale...",
+      "url": "https://github.com/matplotlib/matplotlib/issues/20355",
+      "created_at": "2021-06-03T14:54:41+00:00",
+      "labels": [
+        "\ud83c\udf31 Good first issue",
+        "topic: color/colorbar",
+        "Maintenance",
+        "topic: collections and mappables"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 20532,
+          "url": "https://github.com/matplotlib/matplotlib/pull/20532",
+          "state": "OPEN",
+          "author": "yacth",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2021-06-27T17:22:45+00:00",
+          "updated_at": "2026-08-24T02:01:12+00:00",
+          "is_draft": true
+        },
+        {
+          "number": 30542,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30542",
+          "state": "CLOSED",
+          "author": "rxchitrx",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-09-10T10:55:46+00:00",
+          "updated_at": "2025-12-08T16:59:33+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30862,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30862",
+          "state": "OPEN",
+          "author": "Sreekanth-M8",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-12-15T16:44:42+00:00",
+          "updated_at": "2026-03-20T22:41:21+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31612,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31612",
+          "state": "CLOSED",
+          "author": "64johnlee",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-05-05T00:16:29+00:00",
+          "updated_at": "2026-05-05T01:29:37+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 21,
+      "status": "stale",
+      "reason": "open PR #20532 by @yacth looks abandoned (last activity 3 months ago)",
+      "notes": [
+        "2 earlier attempt(s) closed: #30542, #31612",
+        "4 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 20243,
+      "title": "matplotlib eventplot not shows all the binary data for big number of events",
+      "url": "https://github.com/matplotlib/matplotlib/issues/20243",
+      "created_at": "2021-05-16T20:38:34+00:00",
+      "labels": [
+        "backend: agg",
+        "Difficulty: Hard",
+        "\ud83c\udf31 Good first issue"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 30053,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30053",
+          "state": "CLOSED",
+          "author": "ebubekir-pulat",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-05-14T11:47:24+00:00",
+          "updated_at": "2025-12-19T06:46:31+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31856,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31856",
+          "state": "CLOSED",
+          "author": "EdenRochmanSharabi",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-06-08T07:57:44+00:00",
+          "updated_at": "2026-06-08T12:53:42+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31981,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31981",
+          "state": "CLOSED",
+          "author": "Zish19",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-07-02T06:35:14+00:00",
+          "updated_at": "2026-07-22T06:18:58+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 13,
+      "status": "stale",
+      "reason": "claimed by @Shubham-21-coder 3 months ago, no open PR",
+      "notes": [
+        "3 earlier attempt(s) closed: #30053, #31856, #31981",
+        "3 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 18050,
+      "title": "WXCairo backend not rendering nicely on retina",
+      "url": "https://github.com/matplotlib/matplotlib/issues/18050",
+      "created_at": "2020-07-24T15:09:10+00:00",
+      "labels": [
+        "OS: Apple",
+        "GUI: wx",
+        "Difficulty: Medium",
+        "\ud83c\udf31 Good first issue",
+        "topic: dpi and resolution"
+      ],
+      "assignees": [],
+      "linked_prs": [],
+      "comments": 10,
+      "status": "stale",
+      "reason": "claimed by @jmoraleda 31 months ago, no open PR",
+      "notes": [
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 17775,
+      "title": "clone more legend settings when regenerating in Qt figure options dialog",
+      "url": "https://github.com/matplotlib/matplotlib/issues/17775",
+      "created_at": "2020-06-27T00:09:01+00:00",
+      "labels": [
+        "Difficulty: Medium",
+        "\ud83c\udf31 Good first issue"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 17794,
+          "url": "https://github.com/matplotlib/matplotlib/pull/17794",
+          "state": "CLOSED",
+          "author": "dsandeep0138",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2020-06-29T19:51:38+00:00",
+          "updated_at": "2022-09-09T09:51:46+00:00",
+          "is_draft": true
+        },
+        {
+          "number": 30127,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30127",
+          "state": "OPEN",
+          "author": "onkyponky",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-06-02T04:50:56+00:00",
+          "updated_at": "2026-08-20T18:01:34+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31553,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31553",
+          "state": "CLOSED",
+          "author": "thesanatt",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-04-23T07:29:04+00:00",
+          "updated_at": "2026-05-29T06:54:16+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31615,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31615",
+          "state": "CLOSED",
+          "author": "64johnlee",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-05-05T00:43:40+00:00",
+          "updated_at": "2026-05-05T01:30:20+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31776,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31776",
+          "state": "CLOSED",
+          "author": "ankit-taneja-nsit",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-05-29T06:36:40+00:00",
+          "updated_at": "2026-06-04T17:21:29+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31934,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31934",
+          "state": "CLOSED",
+          "author": "M-ndak",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-06-22T07:22:17+00:00",
+          "updated_at": "2026-08-22T08:49:46+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 32014,
+          "url": "https://github.com/matplotlib/matplotlib/pull/32014",
+          "state": "CLOSED",
+          "author": "jhkr1",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-07-08T00:15:51+00:00",
+          "updated_at": "2026-07-08T03:50:12+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 32015,
+          "url": "https://github.com/matplotlib/matplotlib/pull/32015",
+          "state": "CLOSED",
+          "author": "jhkr1",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-07-08T00:39:41+00:00",
+          "updated_at": "2026-11-16T07:02:03+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 6,
+      "status": "stale",
+      "reason": "open PR #30127 by @onkyponky looks abandoned (last activity 3 months ago)",
+      "notes": [
+        "7 earlier attempt(s) closed: #17794, #31553, #31615, #31776, #31934, #32014, #32015",
+        "4 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 17479,
+      "title": "Add thumbnails for tutorials/gallery where missing",
+      "url": "https://github.com/matplotlib/matplotlib/issues/17479",
+      "created_at": "2020-05-21T21:50:20+00:00",
+      "labels": [
+        "Documentation",
+        "\ud83c\udf31 Good first issue"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 30888,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30888",
+          "state": "CLOSED",
+          "author": "sumashree29",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-12-21T11:56:22+00:00",
+          "updated_at": "2025-12-22T17:19:09+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30905,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30905",
+          "state": "CLOSED",
+          "author": "sumashree29",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-12-29T06:06:08+00:00",
+          "updated_at": "2025-12-30T01:46:52+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30940,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30940",
+          "state": "CLOSED",
+          "author": "rareya",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-01-07T10:59:18+00:00",
+          "updated_at": "2026-01-07T11:59:28+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31224,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31224",
+          "state": "CLOSED",
+          "author": "subhash-0000",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-02T09:47:45+00:00",
+          "updated_at": "2026-05-02T07:32:40+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31275,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31275",
+          "state": "MERGED",
+          "author": "MohitPal2005",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-11T06:27:21+00:00",
+          "updated_at": "2026-04-10T22:19:18+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31308,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31308",
+          "state": "MERGED",
+          "author": "AMAN194701",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-15T06:01:43+00:00",
+          "updated_at": "2026-03-18T00:21:05+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31321,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31321",
+          "state": "OPEN",
+          "author": "AMAN194701",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-18T01:48:02+00:00",
+          "updated_at": "2026-04-01T14:35:01+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31365,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31365",
+          "state": "MERGED",
+          "author": "buddy0452004",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-24T12:41:15+00:00",
+          "updated_at": "2026-04-22T19:42:14+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31367,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31367",
+          "state": "CLOSED",
+          "author": "monika-2906-git",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-24T17:36:48+00:00",
+          "updated_at": "2026-03-30T19:12:18+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31377,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31377",
+          "state": "CLOSED",
+          "author": "abhinavjha98",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-25T07:01:36+00:00",
+          "updated_at": "2026-05-11T23:38:48+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31380,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31380",
+          "state": "CLOSED",
+          "author": "mashfiqmahi",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-25T08:19:59+00:00",
+          "updated_at": "2026-03-25T13:52:01+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31450,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31450",
+          "state": "OPEN",
+          "author": "ayeshakhalid13",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-04-04T14:15:51+00:00",
+          "updated_at": "2026-08-20T19:31:04+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31502,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31502",
+          "state": "CLOSED",
+          "author": "gulatikrishav",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-04-15T19:15:12+00:00",
+          "updated_at": "2026-11-11T20:42:29+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31686,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31686",
+          "state": "CLOSED",
+          "author": "adit24dhaya",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-05-16T11:46:07+00:00",
+          "updated_at": "2026-05-16T12:04:27+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31687,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31687",
+          "state": "CLOSED",
+          "author": "adit24dhaya",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-05-16T11:50:34+00:00",
+          "updated_at": "2026-05-16T12:04:27+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31909,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31909",
+          "state": "OPEN",
+          "author": "LiJzd",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-06-16T11:33:30+00:00",
+          "updated_at": "2026-07-22T14:45:53+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31986,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31986",
+          "state": "OPEN",
+          "author": "harshitnagar22",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-07-02T15:25:42+00:00",
+          "updated_at": "2026-08-05T08:50:48+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 32092,
+          "url": "https://github.com/matplotlib/matplotlib/pull/32092",
+          "state": "CLOSED",
+          "author": "vtino17",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-07-22T08:16:26+00:00",
+          "updated_at": "2026-07-22T09:54:41+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 78,
+      "status": "stale",
+      "reason": "open PR #31450 by @ayeshakhalid13 looks abandoned (last activity 3 months ago)",
+      "notes": [
+        "merged PR(s) #31275, #31308, #31365 reference this (may be partly fixed)",
+        "11 earlier attempt(s) closed: #30888, #30905, #30940, #31224, #31367, #31377, #31380, #31502, #31686, #31687, #32092",
+        "8 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 11797,
+      "title": "About linestyles: tuple not accepted in rc param file and other inconsistencies",
+      "url": "https://github.com/matplotlib/matplotlib/issues/11797",
+      "created_at": "2018-07-29T22:06:50+00:00",
+      "labels": [
+        "API: consistency",
+        "topic: rcparams",
+        "\ud83c\udf31 Good first issue",
+        "keep"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 12442,
+          "url": "https://github.com/matplotlib/matplotlib/pull/12442",
+          "state": "MERGED",
+          "author": "anntzer",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2018-10-08T11:43:58+00:00",
+          "updated_at": "2018-10-27T20:21:36+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31047,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31047",
+          "state": "OPEN",
+          "author": "maederan201",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-01-28T21:06:57+00:00",
+          "updated_at": "2026-02-01T18:37:29+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 10,
+      "status": "stale",
+      "reason": "open PR #31047 by @maederan201 looks abandoned (last activity 10 months ago)",
+      "notes": [
+        "merged PR(s) #12442 reference this (may be partly fixed)",
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 11109,
+      "title": "ENH: Add legend toggle to figure options dialog box",
+      "url": "https://github.com/matplotlib/matplotlib/issues/11109",
+      "created_at": "2018-04-23T12:04:59+00:00",
+      "labels": [
+        "New feature",
+        "Difficulty: Medium",
+        "\ud83c\udf31 Good first issue"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 30128,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30128",
+          "state": "OPEN",
+          "author": "ritvi-alagusankar",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-06-02T12:31:06+00:00",
+          "updated_at": "2025-09-23T18:14:43+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 30587,
+          "url": "https://github.com/matplotlib/matplotlib/pull/30587",
+          "state": "OPEN",
+          "author": "YQ157",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2025-09-19T15:54:22+00:00",
+          "updated_at": "2025-09-23T10:44:42+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 32015,
+          "url": "https://github.com/matplotlib/matplotlib/pull/32015",
+          "state": "CLOSED",
+          "author": "jhkr1",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-07-08T00:39:41+00:00",
+          "updated_at": "2026-11-16T07:02:03+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 16,
+      "status": "stale",
+      "reason": "open PR #30128 by @ritvi-alagusankar looks abandoned (last activity 14 months ago)",
+      "notes": [
+        "1 earlier attempt(s) closed: #32015",
+        "2 people asked to work on it"
+      ]
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 6724,
+      "title": "Inconsistent behavior of backends when rendering latex colors",
+      "url": "https://github.com/matplotlib/matplotlib/issues/6724",
+      "created_at": "2016-07-11T19:43:03+00:00",
+      "labels": [
+        "Difficulty: Medium",
+        "Difficulty: Hard",
+        "\ud83c\udf31 Good first issue",
+        "topic: text/usetex",
+        "keep"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 31234,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31234",
+          "state": "OPEN",
+          "author": "MaddieM4",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-04T14:32:28+00:00",
+          "updated_at": "2026-04-10T21:31:04+00:00",
+          "is_draft": true
+        },
+        {
+          "number": 31292,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31292",
+          "state": "OPEN",
+          "author": "MaddieM4",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-12T20:17:13+00:00",
+          "updated_at": "2026-03-13T21:33:20+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 6,
+      "status": "stale",
+      "reason": "open PR #31234 by @MaddieM4 looks abandoned (last activity 7 months ago)",
+      "notes": []
+    },
+    {
+      "repo": "matplotlib/matplotlib",
+      "number": 17402,
+      "title": "SymLog scale has too few ticks",
+      "url": "https://github.com/matplotlib/matplotlib/issues/17402",
+      "created_at": "2020-05-13T19:26:05+00:00",
+      "labels": [
+        "Difficulty: Medium",
+        "\ud83c\udf31 Good first issue"
+      ],
+      "assignees": [],
+      "linked_prs": [
+        {
+          "number": 21178,
+          "url": "https://github.com/matplotlib/matplotlib/pull/21178",
+          "state": "MERGED",
+          "author": "rwpenney",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2021-09-26T09:00:23+00:00",
+          "updated_at": "2022-02-16T05:26:21+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 27310,
+          "url": "https://github.com/matplotlib/matplotlib/pull/27310",
+          "state": "OPEN",
+          "author": "schtandard",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2023-11-12T19:23:26+00:00",
+          "updated_at": "2026-11-05T17:58:34+00:00",
+          "is_draft": false
+        },
+        {
+          "number": 31381,
+          "url": "https://github.com/matplotlib/matplotlib/pull/31381",
+          "state": "CLOSED",
+          "author": "saitejaponnam12",
+          "repo": "matplotlib/matplotlib",
+          "created_at": "2026-03-25T16:40:44+00:00",
+          "updated_at": "2026-04-01T13:46:49+00:00",
+          "is_draft": false
+        }
+      ],
+      "comments": 9,
+      "status": "claimed",
+      "reason": "open PR #27310 by @schtandard, 37 months ago",
+      "notes": [
+        "merged PR(s) #21178 reference this (may be partly fixed)",
+        "1 earlier attempt(s) closed: #31381"
+      ]
+    }
+  ]
+}

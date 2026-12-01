@@ -55,7 +55,7 @@ def decide(
     closed = [f"#{p.number}" for p in same_repo if p.state == "CLOSED"]
     merged = [f"#{p.number}" for p in same_repo if p.state == "MERGED"]
     if merged:
-        notes.append(f"merged PR {', '.join(merged)} references this (may be partly fixed)")
+        notes.append(f"merged PR(s) {', '.join(merged)} reference this (may be partly fixed)")
     if closed:
         notes.append(f"{len(closed)} earlier attempt(s) closed: {', '.join(closed)}")
 

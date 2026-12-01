@@ -1,0 +1,290 @@
+             sympy/sympy  ·  labels: Easy to Fix, good first issue              
+┏━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃     # ┃ Status  ┃ Title                        ┃ Why                         ┃
+┡━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ 23161 │ FREE    │ misc nits                    │ no claim, but check the     │
+│       │         │                              │ merged PR first             │
+│       │         │                              │ merged PR(s) #23220         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #30595   │
+│ 12910 │ FREE    │ Run the tests with the cache │ no claim, but check the     │
+│       │         │ off                          │ merged PR first             │
+│       │         │                              │ merged PR(s) #17704, #17805 │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed)               │
+│  6271 │ FREE    │ KroneckerDelta contains      │ no assignee, open PR or     │
+│       │         │ secondquant-specific stuff   │ claim comment               │
+│       │         │                              │ 1 earlier attempt(s)        │
+│       │         │                              │ closed: #29931              │
+│  5916 │ FREE    │ Make sure all the built-in   │ no claim, but check the     │
+│       │         │ __methods__ are defined      │ merged PR first             │
+│       │         │                              │ merged PR(s) #20064         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed)               │
+│  5899 │ FREE    │ Flesh out the SymPy Papers   │ no assignee, open PR or     │
+│       │         │ wiki page                    │ claim comment               │
+│  5113 │ FREE    │ use ordered_iter or iterable │ no claim, but check the     │
+│       │         │ instead of checking for      │ merged PR first             │
+│       │         │ literal container            │ merged PR(s) #7451, #21941  │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #7431    │
+│ 18081 │ STALE   │ Incorrect result for         │ open PR #29412 by           │
+│       │         │ Intersection; `diophantine`  │ @Adarshsharath looks        │
+│       │         │ should handle simple cases   │ abandoned (last activity 8  │
+│       │         │ with no solutions            │ months ago)                 │
+│       │         │                              │ merged PR(s) #18200         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 3 earlier    │
+│       │         │                              │ attempt(s) closed: #22315,  │
+│       │         │                              │ #28587, #31304              │
+│ 15166 │ STALE   │ Don't change the case of     │ open PR #26441 by @aquazod  │
+│       │         │ autolev variables            │ looks abandoned (last       │
+│       │         │                              │ activity 9 months ago)      │
+│       │         │                              │ 2 earlier attempt(s)        │
+│       │         │                              │ closed: #16580, #16584; 3   │
+│       │         │                              │ people asked to work on it  │
+│ 13520 │ STALE   │ To see issues good to start  │ claimed by @tosalonijain    │
+│       │         │ with, click "Easy to Fix" 🡪  │ 110 months ago, no open PR  │
+│       │         │                              │ 1 earlier attempt(s)        │
+│       │         │                              │ closed: #29945              │
+│ 12602 │ STALE   │ count_roots is extremely     │ claimed by @MohamedElhagry  │
+│       │         │ slow with Python ground      │ 33 months ago, no open PR   │
+│       │         │ types                        │ merged PR(s) #12644, #12656 │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 2 earlier    │
+│       │         │                              │ attempt(s) closed: #26037,  │
+│       │         │                              │ #30358; 2 people asked to   │
+│       │         │                              │ work on it                  │
+│ 12463 │ STALE   │ dummify argument in lambdify │ open PR #29614 by           │
+│       │         │ should be smarter            │ @vasanthkumargr looks       │
+│       │         │                              │ abandoned (last activity 8  │
+│       │         │                              │ months ago)                 │
+│       │         │                              │ merged PR(s) #14691, #14713 │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 4 earlier    │
+│       │         │                              │ attempt(s) closed: #11457,  │
+│       │         │                              │ #12468, #23723, #27804; 3   │
+│       │         │                              │ people asked to work on it  │
+│ 12267 │ STALE   │ Codegen: sign function in    │ open PR #29610 by           │
+│       │         │ Fortran                      │ @vasanthkumargr looks       │
+│       │         │                              │ abandoned (last activity 8  │
+│       │         │                              │ months ago)                 │
+│       │         │                              │ merged PR(s) #12307         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 3 earlier    │
+│       │         │                              │ attempt(s) closed: #12298,  │
+│       │         │                              │ #12351, #12357              │
+│ 11345 │ STALE   │ Add Support for ellipsis in  │ open PR #29735 by           │
+│       │         │ slicing matrices.            │ @getharshil looks abandoned │
+│       │         │                              │ (last activity 7 months     │
+│       │         │                              │ ago)                        │
+│       │         │                              │ merged PR(s) #13773         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 3 earlier    │
+│       │         │                              │ attempt(s) closed: #11392,  │
+│       │         │                              │ #13797, #20595; 6 people    │
+│       │         │                              │ asked to work on it         │
+│ 11024 │ STALE   │ dsolve should allow to pass  │ open PR #11040 by @certik   │
+│       │         │ in iterator for arbitrary    │ looks abandoned (last       │
+│       │         │ constants                    │ activity 49 months ago)     │
+│       │         │                              │ merged PR(s) #16012, #31228 │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #30857;  │
+│       │         │                              │ 4 people asked to work on   │
+│       │         │                              │ it                          │
+│ 10243 │ STALE   │ Run the examples during      │ claimed by @tokencolour 133 │
+│       │         │ automated testing or at      │ months ago, no open PR      │
+│       │         │ release                      │ merged PR(s) #10316         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #28551   │
+│ 10190 │ STALE   │ Make atan work with          │ open PR #10320 by           │
+│       │         │ rs_series                    │ @tokencolour looks          │
+│       │         │                              │ abandoned (last activity 49 │
+│       │         │                              │ months ago)                 │
+│       │         │                              │ merged PR(s) #27669         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 3 earlier    │
+│       │         │                              │ attempt(s) closed: #13657,  │
+│       │         │                              │ #13660, #16551; 3 people    │
+│       │         │                              │ asked to work on it         │
+│  6751 │ STALE   │ Make sure classes play nice  │ claimed by @shiprabanga 155 │
+│       │         │ with potential subclasses    │ months ago, no open PR      │
+│       │         │                              │ merged PR(s) #11002         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed)               │
+│  6702 │ STALE   │ Automate construction of     │ open PR #19863 by           │
+│       │         │ continuous distribution      │ @brandondavid looks         │
+│       │         │ classes/docstrings           │ abandoned (last activity 49 │
+│       │         │                              │ months ago)                 │
+│  6698 │ STALE   │ Apply 2to3 "idioms" fixer to │ claimed by @librarianmage   │
+│       │         │ code base                    │ 56 months ago, no open PR   │
+│  6518 │ STALE   │ Advertise SymPy Gamma on the │ claimed by @mvnnn 130       │
+│       │         │ website and at SymPy Live    │ months ago, no open PR      │
+│       │         │                              │ 2 people asked to work on   │
+│       │         │                              │ it                          │
+│  6395 │ STALE   │ use the old plotting module  │ claimed by @Nibba2018 82    │
+│       │         │ as an optional backend for   │ months ago, no open PR      │
+│       │         │ the new one                  │                             │
+│  6386 │ STALE   │ Merge DeferredVector and     │ open PR #18561 by @sylee957 │
+│       │         │ MatrixSymbol                 │ looks abandoned (last       │
+│       │         │                              │ activity 49 months ago)     │
+│  6257 │ STALE   │ Function to sort a           │ open PR #11372 by @rpisarev │
+│       │         │ substitution dictionary to   │ looks abandoned (last       │
+│       │         │ remove ambiguity             │ activity 49 months ago)     │
+│       │         │                              │ merged PR(s) #18043         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed)               │
+│  5839 │ STALE   │ Some Poly docstrings should  │ open PR #22720 by @xmmark   │
+│       │         │ be moved out of the          │ looks abandoned (last       │
+│       │         │ internals                    │ activity 60 months ago)     │
+│       │         │                              │ 2 people asked to work on   │
+│       │         │                              │ it                          │
+│  5090 │ STALE   │ Don't use assert in the      │ assigned to @asmeurer 155   │
+│       │         │ library code when an         │ months ago, no open PR      │
+│       │         │ exception would be better    │ merged PR(s) #11852,        │
+│       │         │                              │ #12485, #26530, #26536,     │
+│       │         │                              │ #27979, #27981 reference    │
+│       │         │                              │ this (may be partly fixed); │
+│       │         │                              │ 5 earlier attempt(s)        │
+│       │         │                              │ closed: #23390, #23394,     │
+│       │         │                              │ #23396, #26529, #26535; 2   │
+│       │         │                              │ people asked to work on it  │
+│  2806 │ STALE   │ Clean up Sphinx              │ claimed by @Psycho-Pirate   │
+│       │         │ documentation                │ 83 months ago, no open PR   │
+│       │         │                              │ 3 earlier attempt(s)        │
+│       │         │                              │ closed: #2807, #10330,      │
+│       │         │                              │ #28552; 3 people asked to   │
+│       │         │                              │ work on it                  │
+│ 20031 │ CLAIMED │ Issues with Geometric random │ open PR #30795 by           │
+│       │         │ variables                    │ @hemang3156, 40 days ago    │
+│       │         │                              │ (+5 more)                   │
+│       │         │                              │ 9 earlier attempt(s)        │
+│       │         │                              │ closed: #20052, #20058,     │
+│       │         │                              │ #26155, #26156, #26157,     │
+│       │         │                              │ #27861, #28548, #28549,     │
+│       │         │                              │ #28701                      │
+│ 15877 │ CLAIMED │ Add support for              │ open PR #30944 by           │
+│       │         │ configuration of the MathML  │ @sundeep8967, 26 days ago   │
+│       │         │ printers                     │ merged PR(s) #15891,        │
+│       │         │                              │ #15901, #15906 reference    │
+│       │         │                              │ this (may be partly fixed); │
+│       │         │                              │ 2 earlier attempt(s)        │
+│       │         │                              │ closed: #26062, #30013      │
+│ 15859 │ CLAIMED │ pdf method of                │ open PR #31302 by           │
+│       │         │ MarginalDistribution         │ @Hiak-Harsha, 7 days ago    │
+│       │         │ syntactically incorrect      │ (+2 more)                   │
+│ 15795 │ CLAIMED │ Legendre functions for       │ open PR #30542 by           │
+│       │         │ non-integer arguments        │ @shkusaid, 2 months ago (+1 │
+│       │         │                              │ more)                       │
+│       │         │                              │ merged PR(s) #26247         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 2 earlier    │
+│       │         │                              │ attempt(s) closed: #26113,  │
+│       │         │                              │ #26246                      │
+│ 15331 │ CLAIMED │ Create SVG images to replace │ open PR #31274 by           │
+│       │         │ beam ascii art               │ @mri75231-cry, 8 days ago   │
+│       │         │                              │ (+1 more)                   │
+│       │         │                              │ mentioned in open PR        │
+│       │         │                              │ Aadiverse07/sympy#1 (other  │
+│       │         │                              │ repo); 2 earlier attempt(s) │
+│       │         │                              │ closed: #18817, #29993      │
+│ 14718 │ CLAIMED │ Leading underscores and      │ open PR #30381 by @jie694,  │
+│       │         │ `latex()`                    │ 3 months ago (+5 more)      │
+│       │         │                              │ 4 earlier attempt(s)        │
+│       │         │                              │ closed: #19984, #19985,     │
+│       │         │                              │ #19987, #29521              │
+│ 13961 │ CLAIMED │ nonlinsolve returns          │ open PR #29495 by           │
+│       │         │ duplicate solution           │ @ajinesh703, 8 months ago   │
+│       │         │                              │ merged PR(s) #21223, #21925 │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #26342   │
+│ 12623 │ CLAIMED │ Weird results for 2nd order  │ claimed by @yasirgitub 17   │
+│       │         │ ode                          │ days ago: "Hi! Is this      │
+│       │         │                              │ issue still open for        │
+│       │         │                              │ contribution? I'd love to   │
+│       │         │                              │ …"                          │
+│       │         │                              │ merged PR(s) #18836         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #18831;  │
+│       │         │                              │ 3 people asked to work on   │
+│       │         │                              │ it                          │
+│ 11166 │ CLAIMED │ Clean up periodic_argument   │ open PR #30440 by           │
+│       │         │                              │ @shkusaid, 2 months ago     │
+│       │         │                              │ merged PR(s) #28684, #29930 │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 2 earlier    │
+│       │         │                              │ attempt(s) closed: #11176,  │
+│       │         │                              │ #13059                      │
+│ 10655 │ CLAIMED │ init_printing should change  │ open PR #31442 by           │
+│       │         │ latex color if qtconsole     │ @pethapixels-create, 10h    │
+│       │         │ background is black          │ ago (+1 more)               │
+│       │         │                              │ merged PR(s) #17244         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #10729   │
+│ 10456 │ CLAIMED │ Reorganize documentation to  │ claimed by @yasirgitub 17   │
+│       │         │ separate API references from │ days ago: "Hi! Is this      │
+│       │         │ prose.                       │ documentation               │
+│       │         │                              │ reorganization issue still  │
+│       │         │                              │ open f…"                    │
+│       │         │                              │ merged PR(s) #10341         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #28550;  │
+│       │         │                              │ 2 people asked to work on   │
+│       │         │                              │ it                          │
+│ 10070 │ CLAIMED │ Vector package needs         │ claimed by @yasirgitub 17   │
+│       │         │ printers                     │ days ago: "Hi! Is this      │
+│       │         │                              │ still open? I'm a new       │
+│       │         │                              │ contributor and would lov…" │
+│       │         │                              │ merged PR(s) #10059         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 1 earlier    │
+│       │         │                              │ attempt(s) closed: #10103;  │
+│       │         │                              │ @kevalds51 released it 133  │
+│       │         │                              │ months ago; 2 people asked  │
+│       │         │                              │ to work on it               │
+│  9339 │ CLAIMED │ Better message for NameError │ open PR #30657 by           │
+│       │         │ in lambdify                  │ @anshurajbisoyi98-ctrl, 58  │
+│       │         │                              │ days ago                    │
+│       │         │                              │ 3 earlier attempt(s)        │
+│       │         │                              │ closed: #9957, #12127,      │
+│       │         │                              │ #28992                      │
+│  7801 │ CLAIMED │ Support ConTeXt as latex     │ open PR #31352 by           │
+│       │         │ printing                     │ @vamshi10296, 4 days ago    │
+│  7044 │ CLAIMED │ XFAIL should include the     │ open PR #31009 by           │
+│       │         │ expected error               │ @C-Sree-Raghav, 21 days ago │
+│       │         │                              │ merged PR(s) #27976         │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed)               │
+│  6588 │ CLAIMED │ Docstring formatting for     │ open PR #31431 by           │
+│       │         │ section titles               │ @pethapixels-create, 17h    │
+│       │         │                              │ ago                         │
+│       │         │                              │ merged PR(s) #7297          │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 2 earlier    │
+│       │         │                              │ attempt(s) closed: #10267,  │
+│       │         │                              │ #29543                      │
+│  6572 │ CLAIMED │ Remove "#doctest: +SKIP"     │ open PR #31441 by           │
+│       │         │ comments on valid docstrings │ @pethapixels-create, 10h    │
+│       │         │                              │ ago                         │
+│       │         │                              │ merged PR(s) #30385,        │
+│       │         │                              │ #30402, #30690, #31235      │
+│       │         │                              │ reference this (may be      │
+│       │         │                              │ partly fixed); 3 earlier    │
+│       │         │                              │ attempt(s) closed: #11625,  │
+│       │         │                              │ #30446, #31234              │
+│  5315 │ CLAIMED │ Module names are imported    │ open PR #31436 by           │
+│       │         │ with from sympy import *     │ @akashdeep62992-star, 14h   │
+│       │         │                              │ ago                         │
+│       │         │                              │ 1 earlier attempt(s)        │
+│       │         │                              │ closed: #16517              │
+└───────┴─────────┴──────────────────────────────┴─────────────────────────────┘
+                              classifier: keyword                               
+6 free  ·  20 stale  ·  18 claimed  (of 44 open labelled issues)
