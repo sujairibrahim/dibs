@@ -1,5 +1,10 @@
 # dibs
 
+[![CI](https://github.com/sujairibrahim/dibs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sujairibrahim/dibs/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Python 3.10 | 3.11 | 3.12 | 3.13](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue.svg)](pyproject.toml)
+[![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
+
 **Find "good first issues" that nobody has called dibs on yet.**
 
 `dibs` scans a GitHub repo's beginner-friendly issues and tells you which ones are **actually free**,
@@ -29,11 +34,15 @@ The other tools answer "what's labelled?". `dibs` answers "what can I actually s
 
 ## Install
 
+Requires Python 3.10 or newer. `dibs` isn't on PyPI yet, so install it from GitHub:
+
 ```bash
-git clone <this repo> && cd dibs
-python -m venv .venv && source .venv/bin/activate
-pip install -e ".[dev]"
+pipx install git+https://github.com/sujairibrahim/dibs
+# or, inside a virtual environment:
+pip install git+https://github.com/sujairibrahim/dibs
 ```
+
+To pin a release, add a tag: `pip install git+https://github.com/sujairibrahim/dibs@v0.1.0`.
 
 `dibs` needs a GitHub token for the GraphQL API. It uses `GITHUB_TOKEN` or `GH_TOKEN` if set, and
 otherwise runs `gh auth token`, so if you're logged in with the GitHub CLI, there's nothing to do.
@@ -45,7 +54,7 @@ dibs scan sympy/sympy                      # auto-detects beginner labels
 dibs scan sympy/sympy --only free          # just the free ones
 dibs scan scikit-learn/scikit-learn --label "good first issue" --label Easy
 dibs scan matplotlib/matplotlib --limit 20 --json > out.json
-dibs scan owner/repo --classifier keyword  # force the regex baseline
+dibs scan owner/repo --classifier patterns # never call an LLM, even if a key is set
 dibs clear-cache
 ```
 
@@ -147,8 +156,8 @@ were held out. I hand-labelled 200 of their comments; 103 of them are claims.
 
 | Classifier | Precision | Recall | F1 |
 |---|---:|---:|---:|
-| keyword v0.1 | 0.94 | 0.33 | 0.49 |
-| **patterns v0.2** | **0.97** | **0.87** | **0.92** |
+| keyword baseline (first prototype) | 0.94 | 0.33 | 0.49 |
+| **patterns (shipped in 0.1.0)** | **0.97** | **0.87** | **0.92** |
 
 On the 120 randomly drawn comments in that set, the old classifier scored P 0.92 / R 0.32 and the
 new one P 0.97 / R 0.84. There's also a check with no hand labels: among the 660 held-out comments
@@ -202,9 +211,18 @@ Verdicts checked by hand against the issue pages on 1 Dec 2026:
 ## Development
 
 ```bash
-pytest          # offline: fixtures + one recorded GraphQL response, no network
+git clone https://github.com/sujairibrahim/dibs && cd dibs
+python -m venv .venv && source .venv/bin/activate
+pip install -e ".[dev]"
+pre-commit install   # ruff, ruff-format and file hygiene on every commit
+
+pytest --cov         # offline: fixtures + one recorded GraphQL response, no network
 ruff check . && ruff format --check .
+mypy
 ```
+
+CI runs the same checks on Python 3.10–3.13 for every push and pull request. See
+[CONTRIBUTING.md](CONTRIBUTING.md) for the workflow, commit style and how to add claim patterns.
 
 ```
 src/dibs/
@@ -231,6 +249,13 @@ research/     corpus builder, hand-labelled eval set, evaluation and analysis sc
 - **Small web UI** on top of the JSON output.
 - Read more than the last 30 comments on very long threads, and spot "not actionable" maintainer
   comments.
+
+## Contributing
+
+Contributions are welcome: bug reports, wrong verdicts (there's an issue template for those),
+new claim patterns with evidence, and code. Start with [CONTRIBUTING.md](CONTRIBUTING.md). This
+project follows the [Contributor Covenant](CODE_OF_CONDUCT.md). For security problems, see
+[SECURITY.md](SECURITY.md); for questions, see [SUPPORT.md](SUPPORT.md).
 
 ## License
 
