@@ -151,8 +151,8 @@ def decide(
         else:
             stale_assignee = a
     if fresh_assignee:
-        when = f", {ago(fresh_assignee.assigned_at, now)}" if fresh_assignee.assigned_at else ""
-        return Verdict(Status.CLAIMED, f"assigned to @{fresh_assignee.login}{when}", notes)
+        since = f", {ago(fresh_assignee.assigned_at, now)}" if fresh_assignee.assigned_at else ""
+        return Verdict(Status.CLAIMED, f"assigned to @{fresh_assignee.login}{since}", notes)
 
     # most recent claim comment (or a maintainer's grant)
     latest = max(claims.values(), key=lambda c: c.when, default=None)
@@ -167,7 +167,7 @@ def decide(
             f"open PR #{p.number} by @{p.author} looks abandoned (last activity {ago(last, now)})",
             notes,
         )
-    if stale_assignee:
+    if stale_assignee and stale_assignee.assigned_at:
         return Verdict(
             Status.STALE,
             f"assigned to @{stale_assignee.login} {ago(stale_assignee.assigned_at, now)}, "
