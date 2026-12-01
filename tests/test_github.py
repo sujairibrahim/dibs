@@ -69,3 +69,4 @@ def test_cache_avoids_second_request(tmp_path, transport):
     c.fetch_issues("acme/widgets", ["x"])
     c.fetch_issues("acme/widgets", ["x"])
     assert len(transport.calls) == 1
+    cache.close()

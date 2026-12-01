@@ -135,6 +135,9 @@ def scan(
     except (GitHubError, RuntimeError) as e:
         err.print(f"[red]error:[/] {e}")
         raise typer.Exit(1) from e
+    finally:
+        if cache is not None:
+            cache.close()
 
     if not report.labels:
         err.print(f"[yellow]No beginner-style labels found in {repo}. Try --label.[/]")
@@ -151,7 +154,9 @@ def scan(
 @app.command("clear-cache")
 def clear_cache() -> None:
     """Delete everything in the local cache."""
-    n = Cache().clear()
+    cache = Cache()
+    n = cache.clear()
+    cache.close()
     console.print(f"Removed {n} cached responses.")
 
 
